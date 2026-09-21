@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspirant Control Room | Central Command Cockpit</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Chart.js for responsive analytics -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="/dashboard">
+            <span class="logo-badge">🎓</span>
+            Aspirant Analytics AI
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#appNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="appNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="/dashboard">Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link active" href="/control-room">Control Room</a></li>
+                <li class="nav-item"><a class="nav-link" href="/digital-twin">Digital Twin</a></li>
+                <li class="nav-item"><a class="nav-link" href="/what-if">What-If</a></li>
+                <li class="nav-item"><a class="nav-link" href="/target-score">Target Score</a></li>
+                <li class="nav-item"><a class="nav-link" href="/strategy-lab">Strategy Lab</a></li>
+                <li class="nav-item"><a class="nav-link" href="/study-plan">Study Plan</a></li>
+                <li class="nav-item"><a class="nav-link" href="/forgetting-risk">Forgetting Risk</a></li>
+                <li class="nav-item ms-lg-2"><a class="btn btn-outline-olive btn-sm" href="/report">📄 Audit Report</a></li>
+                <li class="nav-item ms-lg-2"><a class="nav-link logout-btn" href="/logout">Logout</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-4">
+
+    <!-- COCKPIT HEADER -->
+    <div class="welcome-box">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="badge-olive">🕹️ Central Command Cockpit</span>
+                    <span class="badge-pill">🔥 {{ gamification.streak }} Day Streak</span>
+                    <span class="badge-pill">⭐ {{ gamification.points }} Prep Points</span>
+                </div>
+                <h1 class="welcome-title mb-1">
+                    Aspirant Control Room: <span>{{ user_name }}</span>
+                </h1>
+                <p class="welcome-text mb-3">
+                    Target Exam: <strong>{{ profile.target_exam }}</strong> • Timeline: <strong>{{ profile.days_remaining }} Days Remaining</strong>
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                    <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#profileModal">
+                        ✏️ Calibrate My Current Metrics
+                    </button>
+                    <a href="/report" class="btn btn-outline-olive btn-sm">
+                        🖨️ Export Audit Report
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 text-lg-end">
+                <div class="p-3 rounded-4 border bg-light text-center">
+                    <small class="text-muted text-uppercase fw-bold d-block mb-1" style="letter-spacing: 0.04em;">Overall Readiness Score</small>
+                    <div class="d-flex justify-content-center align-items-baseline gap-1">
+                        <span class="display-5 fw-bold" style="color: var(--primary-olive);">{{ readiness_score }}</span>
+                        <span class="text-muted fw-bold">/ 100</span>
+                    </div>
+                    {% if readiness_score >= 80 %}
+                    <span class="badge-risk-low mt-1">High Exam Readiness</span>
+                    {% elif readiness_score >= 65 %}
+                    <span class="badge-risk-med mt-1">On Track (Moderate)</span>
+                    {% else %}
+                    <span class="badge-risk-high mt-1">Needs Immediate Acceleration</span>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRIMARY METRIC COCKPIT ROW -->
+    <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+            <div class="stat-card">
+                <div>
+                    <div class="stat-icon">🔮</div>
+                    <div class="stat-title">Estimated Score</div>
+                    <div class="stat-value">{{ predicted_score }}</div>
+                </div>
+                <div class="stat-hint">Linear Model Prediction</div>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="stat-card">
+                <div>
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-title">Target Score</div>
+                    <div class="stat-value">{{ profile.target_score }}</div>
+                </div>
+                <div class="stat-hint">
+                    Gap: <strong class="{% if score_gap > 0 %}text-danger{% else %}text-success{% endif %}">
+                        {{ "+" if score_gap > 0 else "" }}{{ score_gap }} pts
+                    </strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="stat-card">
+                <div>
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-title">Current Accuracy</div>
+                    <div class="stat-value">{{ profile.accuracy }}%</div>
+                </div>
+                <div class="stat-hint">Status: {{ twin.accuracy_status }}</div>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="stat-card">
+                <div>
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-title">Daily Study Time</div>
+                    <div class="stat-value">{{ profile.study_hours }} <span class="fs-6 text-muted">hrs/d</span></div>
+                </div>
+                <div class="stat-hint">Weekly Mocks: {{ profile.mock_tests }} tests</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ANALYTICS ROW -->
+    <div class="row g-4 mb-4">
+        <!-- Readiness Levers Chart -->
+        <div class="col-lg-7">
+            <div class="app-card h-100">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div>
+                        <h4 class="fw-bold mb-1">📊 5-Pillar Preparation Radar</h4>
+                        <p class="text-muted small mb-0">Your profile metrics compared against 1,000 peer aspirant benchmarks</p>
+                    </div>
+                    <span class="badge-olive">{{ twin.archetype }}</span>
+                </div>
+                <div style="height: 330px; position: relative;">
+                    <canvas id="controlRadarChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tactical Insights & Diagnostics -->
+        <div class="col-lg-5">
+            <div class="app-card h-100 d-flex flex-column justify-content-between">
+                <div>
+                    <h4 class="fw-bold mb-3">🔍 Performance Diagnostics</h4>
+                    
+                    <div class="p-3 bg-light rounded-3 border mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="small fw-bold">Strongest Lever</span>
+                            <span class="badge-olive">⚡ {{ twin.strongest_factor }}</span>
+                        </div>
+                        <small class="text-muted">Currently your greatest competitive advantage in mock exams.</small>
+                    </div>
+
+                    <div class="p-3 bg-light rounded-3 border mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="small fw-bold">Critical Bottleneck</span>
+                            <span class="badge-risk-high">⚠️ {{ twin.weakest_factor }}</span>
+                        </div>
+                        <small class="text-muted">Targeted improvement here will produce the highest score gain.</small>
+                    </div>
+
+                    <div class="p-3 bg-light rounded-3 border mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="small fw-bold">Forgetting Risk State</span>
+                            <span class="{% if risk.risk_level == 'Low' %}badge-risk-low{% elif risk.risk_level == 'Medium' %}badge-risk-med{% else %}badge-risk-high{% endif %}">
+                                {{ risk.risk_level }} Risk
+                            </span>
+                        </div>
+                        <small class="text-muted">Recommended: <strong>{{ risk.revision_frequency }}</strong></small>
+                    </div>
+                </div>
+
+                <div class="p-3 rounded-3 mt-2 border" style="background: var(--primary-olive-subtle); color: var(--primary-olive-dark);">
+                    <strong>💡 AI Action Recommendation:</strong>
+                    <div class="small mt-1">{{ twin.recommendations[0] }}</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- QUICK LAUNCHPAD TO 6 ENGINES -->
+    <div class="app-card mb-4">
+        <h4 class="fw-bold mb-1">🚀 Direct Engine Launchpad</h4>
+        <p class="text-muted small mb-4">Access dedicated analysis engines to optimize each phase of your preparation</p>
+
+        <div class="row g-3">
+            <div class="col-md-4 col-sm-6">
+                <a href="/digital-twin" class="feature-card text-decoration-none">
+                    <div class="feature-icon">🔮</div>
+                    <h6 class="fw-bold mb-1">Digital Twin</h6>
+                    <small class="text-muted">Calibrate your full behavioral archetype and compare with peers.</small>
+                </a>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <a href="/what-if" class="feature-card text-decoration-none">
+                    <div class="feature-icon">🧪</div>
+                    <h6 class="fw-bold mb-1">What-If Simulator</h6>
+                    <small class="text-muted">Test preparation levers to see real-time score improvements.</small>
+                </a>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <a href="/target-score" class="feature-card text-decoration-none">
+                    <div class="feature-icon">🎯</div>
+                    <h6 class="fw-bold mb-1">Target Backtracker</h6>
+                    <small class="text-muted">Reverse-engineer study requirements for your target score.</small>
+                </a>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <a href="/strategy-lab" class="feature-card text-decoration-none">
+                    <div class="feature-icon">♟️</div>
+                    <h6 class="fw-bold mb-1">Exam Strategy Lab</h6>
+                    <small class="text-muted">Design 3-pass exam attempt tactics and error review protocols.</small>
+                </a>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <a href="/study-plan" class="feature-card text-decoration-none">
+                    <div class="feature-icon">🧠</div>
+                    <h6 class="fw-bold mb-1">Study Prescription</h6>
+                    <small class="text-muted">Generate a clock-based daily schedule and weekly timetable.</small>
+                </a>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <a href="/forgetting-risk" class="feature-card text-decoration-none">
+                    <div class="feature-icon">🔄</div>
+                    <h6 class="fw-bold mb-1">Forgetting Risk</h6>
+                    <small class="text-muted">Schedule Day 1, 3, 7, 14 spaced reviews to maximize memory.</small>
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- CALIBRATION MODAL -->
+<div class="modal fade" id="profileModal" tabindex="-1" aria-labelledby="profileModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow">
+            <div class="modal-header border-bottom">
+                <h5 class="modal-title fw-bold" id="profileModalLabel">⚙️ Calibrate Current Preparation Metrics</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form id="profileForm">
+                <div class="modal-body p-4">
+                    <div class="mb-3">
+                        <label class="form-label" for="target_exam">Target Examination</label>
+                        <input type="text" class="form-control" id="target_exam" value="{{ profile.target_exam }}" required>
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <label class="form-label" for="current_score">Current Score (0-100)</label>
+                            <input type="number" step="0.1" min="0" max="100" class="form-control" id="current_score" value="{{ profile.current_score }}" required>
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label" for="target_score">Target Score (0-100)</label>
+                            <input type="number" step="0.1" min="0" max="100" class="form-control" id="target_score" value="{{ profile.target_score }}" required>
+                        </div>
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <label class="form-label" for="study_hours">Daily Study Hours</label>
+                            <input type="number" step="0.5" min="0" max="24" class="form-control" id="study_hours" value="{{ profile.study_hours }}" required>
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label" for="accuracy">Question Accuracy (%)</label>
+                            <input type="number" step="0.1" min="0" max="100" class="form-control" id="accuracy" value="{{ profile.accuracy }}" required>
+                        </div>
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-6">
+                            <label class="form-label" for="mock_tests">Weekly Mock Tests</label>
+                            <input type="number" step="1" min="0" max="20" class="form-control" id="mock_tests" value="{{ profile.mock_tests }}" required>
+                        </div>
+                        <div class="col-6">
+                            <label class="form-label" for="consistency">Consistency (%)</label>
+                            <input type="number" step="0.1" min="0" max="100" class="form-control" id="consistency" value="{{ profile.consistency }}" required>
+                        </div>
+                    </div>
+                    <div class="mb-2">
+                        <label class="form-label" for="days_remaining">Days Remaining Until Exam</label>
+                        <input type="number" step="1" min="1" max="365" class="form-control" id="days_remaining" value="{{ profile.days_remaining }}" required>
+                    </div>
+                </div>
+                <div class="modal-footer border-top p-3">
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary btn-sm">💾 Save & Recalibrate</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container text-center">
+        <h4>🎓 Aspirant Analytics AI</h4>
+        <p class="mb-0">Logged in as {{ user_email }} • Central Command Cockpit</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// RADAR CHART
+const radarCtx = document.getElementById('controlRadarChart');
+new Chart(radarCtx, {
+    type: 'radar',
+    data: {
+        labels: ['Study Volume', 'Accuracy', 'Mock Frequency', 'Consistency', 'Score Level'],
+        datasets: [
+            {
+                label: 'Your Current Preparation',
+                data: [
+                    {{ twin.radar_scores['Study Volume'] }},
+                    {{ twin.radar_scores['Accuracy'] }},
+                    {{ twin.radar_scores['Mock Frequency'] }},
+                    {{ twin.radar_scores['Consistency'] }},
+                    {{ twin.radar_scores['Score Level'] }}
+                ],
+                backgroundColor: 'rgba(85, 107, 47, 0.25)',
+                borderColor: '#556b2f',
+                pointBackgroundColor: '#556b2f',
+                borderWidth: 2
+            },
+            {
+                label: 'Peer Aspirant Average',
+                data: [
+                    {{ twin.peer_radar_averages['Study Volume'] }},
+                    {{ twin.peer_radar_averages['Accuracy'] }},
+                    {{ twin.peer_radar_averages['Mock Frequency'] }},
+                    {{ twin.peer_radar_averages['Consistency'] }},
+                    {{ twin.peer_radar_averages['Score Level'] }}
+                ],
+                backgroundColor: 'rgba(180, 190, 170, 0.15)',
+                borderColor: '#a0af93',
+                pointBackgroundColor: '#a0af93',
+                borderWidth: 1.5,
+                borderDash: [4, 4]
+            }
+        ]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: {
+            r: {
+                min: 0,
+                max: 100,
+                ticks: { display: false, stepSize: 20 },
+                grid: { color: 'rgba(0,0,0,0.06)' },
+                angleLines: { color: 'rgba(0,0,0,0.08)' },
+                pointLabels: {
+                    font: { size: 12, weight: '600' },
+                    color: '#333'
+                }
+            }
+        },
+        plugins: {
+            legend: {
+                position: 'bottom',
+                labels: { boxWidth: 14, font: { size: 12 } }
+            }
+        }
+    }
+});
+
+// CALIBRATION FORM HANDLER
+document.getElementById('profileForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const payload = {
+        target_exam: document.getElementById('target_exam').value,
+        current_score: parseFloat(document.getElementById('current_score').value),
+        target_score: parseFloat(document.getElementById('target_score').value),
+        study_hours: parseFloat(document.getElementById('study_hours').value),
+        accuracy: parseFloat(document.getElementById('accuracy').value),
+        mock_tests: parseFloat(document.getElementById('mock_tests').value),
+        consistency: parseFloat(document.getElementById('consistency').value),
+        days_remaining: parseInt(document.getElementById('days_remaining').value)
+    };
+
+    try {
+        const res = await fetch('/api/profile', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (data.success) {
+            // Also log to progress history
+            await fetch('/api/log-progress', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    predicted_score: {{ predicted_score }},
+                    study_hours: payload.study_hours,
+                    accuracy: payload.accuracy,
+                    mock_tests: payload.mock_tests,
+                    consistency: payload.consistency,
+                    source: 'Control Room Calibration'
+                })
+            });
+            window.location.reload();
+        } else {
+            alert(data.error || 'Failed to update profile.');
+        }
+    } catch (err) {
+        alert('Connection error while updating profile.');
+    }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forgetting Risk | Aspirant Analytics AI</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+    <style>
+
+        body {
+            background: #f5f7ef;
+            font-family: Arial, sans-serif;
+        }
+
+        .container-box {
+            max-width: 950px;
+            margin: 45px auto;
+        }
+
+        .main-card {
+            background: white;
+            border-radius: 22px;
+            padding: 35px;
+            border: 1px solid #dfe6d5;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .title {
+            color: #30382a;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #70786a;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #30382a;
+        }
+
+        .form-control {
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        .btn-olive {
+            background: #66754a;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 12px 28px;
+        }
+
+        .btn-olive:hover {
+            background: #52613a;
+            color: white;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin-top: 25px;
+            color: #66754a;
+            font-weight: bold;
+        }
+
+        .error-box {
+            display: none;
+            margin-top: 20px;
+        }
+
+        .result {
+            display: none;
+            margin-top: 30px;
+        }
+
+        .risk-card {
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .risk-title {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .risk-score {
+            font-size: 50px;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .risk-message {
+            font-size: 17px;
+        }
+
+        .low {
+            background: #e8f5e9;
+            border: 2px solid #81a684;
+        }
+
+        .medium {
+            background: #fff8e1;
+            border: 2px solid #c9a227;
+        }
+
+        .high {
+            background: #ffebee;
+            border: 2px solid #c96b6b;
+        }
+
+        .info-card {
+            background: white;
+            border: 1px solid #dfe6d5;
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 15px;
+        }
+
+        .info-title {
+            color: #4f6038;
+            font-weight: bold;
+        }
+
+        .recommendation {
+            background: #f5f7ef;
+            border-left: 5px solid #66754a;
+            border-radius: 10px;
+            padding: 13px 15px;
+            margin-top: 10px;
+        }
+
+        .revision-day {
+            background: #f5f7ef;
+            border-left: 4px solid #66754a;
+            border-radius: 10px;
+            padding: 12px 15px;
+            margin-top: 10px;
+        }
+
+        .revision-day strong {
+            color: #4f6038;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="container-box">
+
+
+    <!-- HEADER -->
+
+    <div class="text-center mb-5">
+
+        <h1 class="title">
+            🔄 Forgetting-Risk Predictor
+        </h1>
+
+        <p class="subtitle">
+            Predict how likely you are to forget studied material and know when to revise.
+        </p>
+
+    </div>
+
+
+    <!-- MAIN CARD -->
+
+    <div class="main-card">
+
+
+        <!-- INPUT FORM -->
+
+        <form id="riskForm">
+
+
+            <div class="row">
+
+
+                <!-- CURRENT SCORE -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        📊 Current Score
+                    </label>
+
+                    <input
+                        type="number"
+                        id="currentScore"
+                        class="form-control"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        placeholder="Example: 66"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- STUDY HOURS -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        📚 Study Hours Per Day
+                    </label>
+
+                    <input
+                        type="number"
+                        id="studyHours"
+                        class="form-control"
+                        min="0"
+                        max="24"
+                        step="0.5"
+                        placeholder="Example: 4"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- ACCURACY -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        🎯 Topic Accuracy (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="accuracy"
+                        class="form-control"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        placeholder="Example: 70"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- MOCK TESTS -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        📝 Mock Tests Per Week
+                    </label>
+
+                    <input
+                        type="number"
+                        id="mockTests"
+                        class="form-control"
+                        min="0"
+                        max="50"
+                        placeholder="Example: 3"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CONSISTENCY -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        🔄 Study Consistency (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="consistency"
+                        class="form-control"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        placeholder="Example: 75"
+                        required
+                    >
+
+                </div>
+
+
+            </div>
+
+
+            <div class="text-center">
+
+                <button
+                    type="submit"
+                    class="btn btn-olive"
+                >
+                    🔮 Predict Forgetting Risk
+                </button>
+
+            </div>
+
+
+        </form>
+
+
+        <!-- LOADING -->
+
+        <div id="loading" class="loading">
+
+            ⏳ AI is calculating your forgetting risk...
+
+        </div>
+
+
+        <!-- ERROR -->
+
+        <div
+            id="errorBox"
+            class="alert alert-danger error-box">
+        </div>
+
+
+        <!-- RESULTS -->
+
+        <div id="result" class="result">
+
+
+            <!-- RISK CARD -->
+
+            <div
+                id="riskCard"
+                class="risk-card">
+
+                <div
+                    id="riskTitle"
+                    class="risk-title">
+                </div>
+
+                <div
+                    id="riskScore"
+                    class="risk-score">
+                </div>
+
+                <div
+                    id="riskMessage"
+                    class="risk-message">
+                </div>
+
+            </div>
+
+
+            <!-- REVISION FREQUENCY -->
+
+            <div class="info-card">
+
+                <h5 class="info-title">
+                    📅 Recommended Revision Frequency
+                </h5>
+
+                <p
+                    id="revisionFrequency"
+                    class="mb-0">
+                    -
+                </p>
+
+            </div>
+
+
+            <!-- REASONS -->
+
+            <div class="info-card">
+
+                <h5 class="info-title">
+                    ⚠️ Risk Factors
+                </h5>
+
+                <div id="reasons"></div>
+
+            </div>
+
+
+            <!-- RECOMMENDATIONS -->
+
+            <div class="info-card">
+
+                <h5 class="info-title">
+                    🧠 AI Recommendations
+                </h5>
+
+                <div id="recommendations"></div>
+
+            </div>
+
+
+            <!-- SPACED REVISION PLAN -->
+
+            <div class="info-card">
+
+                <h5 class="info-title">
+                    🔄 Spaced Revision Plan
+                </h5>
+
+                <div id="revisionPlan"></div>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+<script>
+
+
+document.getElementById("riskForm").addEventListener(
+    "submit",
+    async function(event) {
+
+        event.preventDefault();
+
+
+        // =====================================================
+        // GET INPUTS
+        // =====================================================
+
+        const currentScore =
+            parseFloat(
+                document.getElementById("currentScore").value
+            );
+
+        const studyHours =
+            parseFloat(
+                document.getElementById("studyHours").value
+            );
+
+        const accuracy =
+            parseFloat(
+                document.getElementById("accuracy").value
+            );
+
+        const mockTests =
+            parseFloat(
+                document.getElementById("mockTests").value
+            );
+
+        const consistency =
+            parseFloat(
+                document.getElementById("consistency").value
+            );
+
+
+        const loading =
+            document.getElementById("loading");
+
+        const resultBox =
+            document.getElementById("result");
+
+        const errorBox =
+            document.getElementById("errorBox");
+
+        const riskCard =
+            document.getElementById("riskCard");
+
+
+        // =====================================================
+        // RESET
+        // =====================================================
+
+        loading.style.display = "block";
+
+        resultBox.style.display = "none";
+
+        errorBox.style.display = "none";
+
+
+        // =====================================================
+        // SEND DATA TO FLASK
+        // =====================================================
+
+        try {
+
+            const response =
+                await fetch(
+                    "/api/forgetting-risk",
+                    {
+                        method: "POST",
+
+                        headers: {
+                            "Content-Type":
+                                "application/json"
+                        },
+
+                        body: JSON.stringify({
+
+                            current_score:
+                                currentScore,
+
+                            study_hours:
+                                studyHours,
+
+                            accuracy:
+                                accuracy,
+
+                            mock_tests:
+                                mockTests,
+
+                            consistency:
+                                consistency
+
+                        })
+                    }
+                );
+
+
+            const data =
+                await response.json();
+
+
+            loading.style.display = "none";
+
+
+            // =====================================================
+            // ERROR
+            // =====================================================
+
+            if (!response.ok || data.error) {
+
+                errorBox.textContent =
+                    data.error ||
+                    "Unable to calculate forgetting risk.";
+
+                errorBox.style.display =
+                    "block";
+
+                return;
+
+            }
+
+
+            // =====================================================
+            // GET RESULT
+            // =====================================================
+
+            const result =
+                data.result;
+
+
+            // =====================================================
+            // SHOW RESULT
+            // =====================================================
+
+            resultBox.style.display =
+                "block";
+
+
+            // =====================================================
+            // RISK LEVEL
+            // =====================================================
+
+            const riskLevel =
+                String(
+                    result.risk_level ||
+                    "Medium"
+                ).toLowerCase();
+
+
+            riskCard.className =
+                "risk-card";
+
+
+            if (
+                riskLevel.includes("low")
+            ) {
+
+                riskCard.classList.add("low");
+
+                document.getElementById(
+                    "riskTitle"
+                ).textContent =
+                    "🟢 LOW FORGETTING RISK";
+
+            }
+
+            else if (
+                riskLevel.includes("high")
+            ) {
+
+                riskCard.classList.add("high");
+
+                document.getElementById(
+                    "riskTitle"
+                ).textContent =
+                    "🔴 HIGH FORGETTING RISK";
+
+            }
+
+            else {
+
+                riskCard.classList.add("medium");
+
+                document.getElementById(
+                    "riskTitle"
+                ).textContent =
+                    "🟡 MEDIUM FORGETTING RISK";
+
+            }
+
+
+            // =====================================================
+            // RISK SCORE
+            // =====================================================
+
+            const riskPoints =
+                result.risk_points ??
+                result.risk_score ??
+                result.risk ??
+                0;
+
+
+            document.getElementById(
+                "riskScore"
+            ).textContent =
+                riskPoints + "% Risk";
+
+
+            // =====================================================
+            // MESSAGE
+            // =====================================================
+
+            document.getElementById(
+                "riskMessage"
+            ).textContent =
+                result.retention_message ||
+                result.message ||
+                "Review this topic regularly to maintain strong memory retention.";
+
+
+            // =====================================================
+            // REVISION FREQUENCY
+            // =====================================================
+
+            document.getElementById(
+                "revisionFrequency"
+            ).textContent =
+                result.revision_frequency ||
+                "Revise this topic regularly using spaced repetition.";
+
+
+            // =====================================================
+            // REASONS
+            // =====================================================
+
+            const reasonsBox =
+                document.getElementById(
+                    "reasons"
+                );
+
+
+            reasonsBox.innerHTML = "";
+
+
+            let reasons =
+                result.reasons || [];
+
+
+            if (!Array.isArray(reasons)) {
+
+                reasons =
+                    [reasons];
+
+            }
+
+
+            if (reasons.length === 0) {
+
+                reasons.push(
+                    "No major forgetting-risk factors detected."
+                );
+
+            }
+
+
+            reasons.forEach(
+                function(reason) {
+
+                    const div =
+                        document.createElement(
+                            "div"
+                        );
+
+
+                    div.className =
+                        "recommendation";
+
+
+                    div.textContent =
+                        "⚠️ " + reason;
+
+
+                    reasonsBox.appendChild(
+                        div
+                    );
+
+                }
+            );
+
+
+            // =====================================================
+            // RECOMMENDATIONS
+            // =====================================================
+
+            const recommendationBox =
+                document.getElementById(
+                    "recommendations"
+                );
+
+
+            recommendationBox.innerHTML =
+                "";
+
+
+            let recommendations =
+                result.recommendations || [];
+
+
+            if (!Array.isArray(recommendations)) {
+
+                recommendations =
+                    [recommendations];
+
+            }
+
+
+            if (recommendations.length === 0) {
+
+                recommendations.push(
+                    "Continue regular revision and practice."
+                );
+
+            }
+
+
+            recommendations.forEach(
+                function(item) {
+
+                    const div =
+                        document.createElement(
+                            "div"
+                        );
+
+
+                    div.className =
+                        "recommendation";
+
+
+                    div.textContent =
+                        "✅ " + item;
+
+
+                    recommendationBox.appendChild(
+                        div
+                    );
+
+                }
+            );
+
+
+            // =====================================================
+            // SPACED REVISION PLAN
+            // =====================================================
+
+            const revisionPlanBox =
+                document.getElementById(
+                    "revisionPlan"
+                );
+
+
+            revisionPlanBox.innerHTML =
+                "";
+
+
+            const revisionPlan =
+                result.spaced_revision_plan ||
+                result.revision_plan;
+
+
+            // =====================================================
+            // OBJECT REVISION PLAN
+            // SORT DAYS CHRONOLOGICALLY
+            // Day 1 → Day 2 → Day 4 → Day 7 → Day 14
+            // =====================================================
+
+            if (
+                revisionPlan &&
+                typeof revisionPlan === "object" &&
+                !Array.isArray(revisionPlan)
+            ) {
+
+
+                Object.entries(revisionPlan)
+
+                    .sort(
+                        function(a, b) {
+
+                            const dayA =
+                                parseInt(
+                                    String(a[0])
+                                        .replace(/\D/g, "")
+                                ) || 0;
+
+
+                            const dayB =
+                                parseInt(
+                                    String(b[0])
+                                        .replace(/\D/g, "")
+                                ) || 0;
+
+
+                            return dayA - dayB;
+
+                        }
+                    )
+
+                    .forEach(
+                        function([day, plan]) {
+
+                            const div =
+                                document.createElement(
+                                    "div"
+                                );
+
+
+                            div.className =
+                                "revision-day";
+
+
+                            div.innerHTML =
+                                `<strong>📌 ${day}</strong><br>${plan}`;
+
+
+                            revisionPlanBox.appendChild(
+                                div
+                            );
+
+                        }
+                    );
+
+            }
+
+
+            // =====================================================
+            // ARRAY REVISION PLAN
+            // =====================================================
+
+            else if (
+                Array.isArray(revisionPlan)
+            ) {
+
+
+                revisionPlan.forEach(
+                    function(plan) {
+
+                        const div =
+                            document.createElement(
+                                "div"
+                            );
+
+
+                        div.className =
+                            "revision-day";
+
+
+                        div.textContent =
+                            "📌 " + plan;
+
+
+                        revisionPlanBox.appendChild(
+                            div
+                        );
+
+                    }
+                );
+
+            }
+
+
+            // =====================================================
+            // NO REVISION PLAN
+            // =====================================================
+
+            else {
+
+
+                const div =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                div.className =
+                    "revision-day";
+
+
+                div.textContent =
+                    "Follow a spaced revision schedule based on your risk level.";
+
+
+                revisionPlanBox.appendChild(
+                    div
+                );
+
+            }
+
+
+            // =====================================================
+            // SCROLL TO RESULT
+            // =====================================================
+
+            resultBox.scrollIntoView({
+                behavior: "smooth"
+            });
+
+
+        }
+
+
+        // =====================================================
+        // CONNECTION ERROR
+        // =====================================================
+
+        catch (error) {
+
+
+            console.error(error);
+
+
+            loading.style.display =
+                "none";
+
+
+            errorBox.textContent =
+                "Unable to connect to Flask. Make sure python app.py is running.";
+
+
+            errorBox.style.display =
+                "block";
+
+        }
+
+
+    }
+
+);
+
+</script>
+
+
+</body>
+
+</html>

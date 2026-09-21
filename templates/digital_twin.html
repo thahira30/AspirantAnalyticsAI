@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspirant Digital Twin | Aspirant Analytics AI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="/dashboard">
+            <span class="logo-badge">🎓</span>
+            Aspirant Analytics AI
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#twinNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="twinNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="/dashboard">Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link" href="/control-room">Control Room</a></li>
+                <li class="nav-item"><a class="nav-link active" href="/digital-twin">Digital Twin</a></li>
+                <li class="nav-item"><a class="nav-link" href="/what-if">What-If</a></li>
+                <li class="nav-item"><a class="nav-link" href="/target-score">Target Score</a></li>
+                <li class="nav-item"><a class="nav-link" href="/strategy-lab">Strategy Lab</a></li>
+                <li class="nav-item"><a class="nav-link" href="/study-plan">Study Plan</a></li>
+                <li class="nav-item"><a class="nav-link" href="/forgetting-risk">Forgetting Risk</a></li>
+                <li class="nav-item ms-lg-2"><a class="btn btn-outline-olive btn-sm" href="/report">📄 Audit Report</a></li>
+                <li class="nav-item ms-lg-2"><a class="nav-link logout-btn" href="/logout">Logout</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-4">
+
+    <!-- HEADER -->
+    <div class="text-center mb-4">
+        <span class="badge-olive mb-2">Behavioral Modeling & Benchmarking</span>
+        <h1 class="fw-bold">🔮 Aspirant Digital Twin</h1>
+        <p class="text-muted mx-auto" style="max-width: 650px;">
+            A real-time mathematical replica of your preparation habits. Analyze your performance archetype, compare against 1,000 aspirants, and diagnose skill gaps.
+        </p>
+    </div>
+
+    <!-- CALIBRATION FORM -->
+    <div class="app-card mb-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="fw-bold mb-0">⚙️ Calibrate Your Twin's Input Levers</h4>
+            <span class="small text-muted">Adjust any parameter and click Recalibrate</span>
+        </div>
+
+        <form id="twinForm">
+            <div class="row g-3">
+                <div class="col-md-4 col-sm-6">
+                    <label class="form-label" for="current_score">Current Score (0-100)</label>
+                    <input type="number" step="0.1" min="0" max="100" class="form-control" id="current_score" value="66" required>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <label class="form-label" for="study_hours">Daily Study Hours (0-24)</label>
+                    <input type="number" step="0.5" min="0" max="24" class="form-control" id="study_hours" value="5" required>
+                </div>
+
+                <div class="col-md-4 col-sm-6">
+                    <label class="form-label" for="accuracy">Question Accuracy (%)</label>
+                    <input type="number" step="0.1" min="0" max="100" class="form-control" id="accuracy" value="75" required>
+                </div>
+
+                <div class="col-md-6 col-sm-6">
+                    <label class="form-label" for="mock_tests">Weekly Mock Tests</label>
+                    <input type="number" step="1" min="0" max="20" class="form-control" id="mock_tests" value="3" required>
+                </div>
+
+                <div class="col-md-6 col-sm-12">
+                    <label class="form-label" for="consistency">Preparation Consistency (%)</label>
+                    <input type="number" step="0.1" min="0" max="100" class="form-control" id="consistency" value="80" required>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-end gap-2 mt-4">
+                <button type="submit" class="btn btn-primary">
+                    🔄 Recalibrate Digital Twin
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- TWIN DASHBOARD DISPLAY -->
+    <div id="twinResults">
+        <div class="row g-4 mb-4">
+            <!-- ARCHETYPE & SUMMARY CARD -->
+            <div class="col-lg-5">
+                <div class="app-card h-100 text-center d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="fs-1 mb-2">🧠</div>
+                        <span class="badge-olive mb-2" id="twinArchetype">Disciplined Grinder</span>
+                        <h2 class="fw-bold mt-2 mb-1" id="twinScoreDisplay">66.0</h2>
+                        <small class="text-muted text-uppercase fw-bold d-block mb-3">Current Score Level</small>
+
+                        <div class="p-3 bg-light rounded-3 border mb-3 text-start">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span class="small fw-bold">Performance Tier:</span>
+                                <strong id="twinPerformanceLevel" class="text-success">Average</strong>
+                            </div>
+                            <div class="d-flex justify-content-between mb-1">
+                                <span class="small fw-bold">Overall Readiness Score:</span>
+                                <strong id="twinReadiness">71.0 / 100</strong>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <span class="small fw-bold">Peer Percentile Rank:</span>
+                                <strong id="twinPercentile">Better than 54.2%</strong>
+                            </div>
+                        </div>
+
+                        <div class="row g-2 text-center">
+                            <div class="col-6">
+                                <div class="p-2 border rounded bg-white">
+                                    <small class="text-muted d-block">Peer Average</small>
+                                    <strong id="twinPeerAvg" style="color: var(--primary-olive);">65.4</strong>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-2 border rounded bg-white">
+                                    <small class="text-muted d-block">Peer Difference</small>
+                                    <strong id="twinPeerDiff" class="text-success">+0.6</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 pt-3 border-top text-start">
+                        <small class="text-muted d-block fw-bold mb-1">Pillar Status Ratings:</small>
+                        <div class="d-flex flex-wrap gap-1">
+                            <span class="badge bg-light text-dark border" id="badgeStudy">Study: Good</span>
+                            <span class="badge bg-light text-dark border" id="badgeAccuracy">Accuracy: Good</span>
+                            <span class="badge bg-light text-dark border" id="badgeMocks">Mocks: Moderate</span>
+                            <span class="badge bg-light text-dark border" id="badgeConsistency">Consistency: Good</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RADAR COMPARISON CHART -->
+            <div class="col-lg-7">
+                <div class="app-card h-100">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h5 class="fw-bold mb-0">📊 5-Pillar Radar Diagnostic</h5>
+                        <small class="text-muted">Twin vs 1,000 Aspirants</small>
+                    </div>
+                    <div style="height: 340px; position: relative;">
+                        <canvas id="twinRadarChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DIAGNOSTICS & RECOMMENDATIONS -->
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="app-card h-100">
+                    <h5 class="fw-bold mb-3">⚡ Strengths & Critical Bottlenecks</h5>
+                    <div class="mb-3 p-3 bg-light rounded-3 border">
+                        <div class="text-success fw-bold mb-1">✓ Primary Competitive Strength:</div>
+                        <h6 class="fw-bold mb-1" id="twinStrongest">Consistency</h6>
+                        <small class="text-muted">Your study discipline provides high momentum. Maintain this foundation while elevating speed.</small>
+                    </div>
+
+                    <div class="p-3 bg-light rounded-3 border">
+                        <div class="text-danger fw-bold mb-1">⚠ Critical Bottleneck to Address:</div>
+                        <h6 class="fw-bold mb-1" id="twinWeakest">Study Hours</h6>
+                        <small class="text-muted">Increasing daily hours here is mathematically proven to yield the highest score return on your time.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="app-card h-100">
+                    <h5 class="fw-bold mb-3">🤖 AI Prescriptive Recommendations</h5>
+                    <div id="twinRecommendationsList">
+                        <!-- Populated by JS -->
+                    </div>
+                    <div class="mt-3 text-end">
+                        <a href="/strategy-lab" class="btn btn-outline-olive btn-sm">Take Action in Strategy Lab →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container text-center">
+        <h4>🎓 Aspirant Analytics AI</h4>
+        <p class="mb-0">Calibrated Virtual Behavioral Modeling • College Project Edition</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+let radarChartInstance = null;
+
+function renderRadarChart(userScores, peerScores) {
+    const ctx = document.getElementById('twinRadarChart');
+    if (radarChartInstance) {
+        radarChartInstance.destroy();
+    }
+    radarChartInstance = new Chart(ctx, {
+        type: 'radar',
+        data: {
+            labels: ['Study Volume', 'Accuracy', 'Mock Frequency', 'Consistency', 'Score Level'],
+            datasets: [
+                {
+                    label: 'Your Digital Twin',
+                    data: [
+                        userScores['Study Volume'],
+                        userScores['Accuracy'],
+                        userScores['Mock Frequency'],
+                        userScores['Consistency'],
+                        userScores['Score Level']
+                    ],
+                    backgroundColor: 'rgba(85, 107, 47, 0.25)',
+                    borderColor: '#556b2f',
+                    pointBackgroundColor: '#556b2f',
+                    pointBorderColor: '#fff',
+                    pointRadius: 4,
+                    borderWidth: 2
+                },
+                {
+                    label: 'Peer Aspirant Average',
+                    data: [
+                        peerScores['Study Volume'],
+                        peerScores['Accuracy'],
+                        peerScores['Mock Frequency'],
+                        peerScores['Consistency'],
+                        peerScores['Score Level']
+                    ],
+                    backgroundColor: 'rgba(180, 190, 170, 0.15)',
+                    borderColor: '#a0af93',
+                    pointBackgroundColor: '#a0af93',
+                    pointRadius: 3,
+                    borderWidth: 1.5,
+                    borderDash: [4, 4]
+                }
+            ]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                r: {
+                    min: 0,
+                    max: 100,
+                    ticks: { display: false, stepSize: 20 },
+                    grid: { color: 'rgba(0,0,0,0.06)' },
+                    angleLines: { color: 'rgba(0,0,0,0.08)' },
+                    pointLabels: {
+                        font: { size: 12, weight: '600' },
+                        color: '#333'
+                    }
+                }
+            },
+            plugins: {
+                legend: {
+                    position: 'bottom',
+                    labels: { boxWidth: 14, font: { size: 12 } }
+                }
+            }
+        }
+    });
+}
+
+async function calibrateTwin() {
+    const payload = {
+        current_score: parseFloat(document.getElementById('current_score').value),
+        study_hours: parseFloat(document.getElementById('study_hours').value),
+        accuracy: parseFloat(document.getElementById('accuracy').value),
+        mock_tests: parseFloat(document.getElementById('mock_tests').value),
+        consistency: parseFloat(document.getElementById('consistency').value)
+    };
+
+    try {
+        const response = await fetch('/api/digital-twin', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+
+        const data = await response.json();
+        if (!data.success) {
+            alert(data.error || 'Failed to calibrate twin.');
+            return;
+        }
+
+        const res = data.result;
+
+        // Populate DOM
+        document.getElementById('twinScoreDisplay').textContent = res.current_score;
+        document.getElementById('twinArchetype').textContent = res.archetype || 'Balanced Contender';
+        document.getElementById('twinPerformanceLevel').textContent = res.performance_level;
+        document.getElementById('twinReadiness').textContent = (res.readiness_score || 70) + ' / 100';
+        document.getElementById('twinPercentile').textContent = 'Better than ' + (res.peer_percentile || 50) + '%';
+        document.getElementById('twinPeerAvg').textContent = res.peer_average;
+        
+        const diff = res.difference_from_average;
+        document.getElementById('twinPeerDiff').textContent = (diff >= 0 ? '+' : '') + diff;
+        document.getElementById('twinPeerDiff').className = diff >= 0 ? 'text-success' : 'text-danger';
+
+        document.getElementById('badgeStudy').textContent = 'Study: ' + res.study_status;
+        document.getElementById('badgeAccuracy').textContent = 'Accuracy: ' + res.accuracy_status;
+        document.getElementById('badgeMocks').textContent = 'Mocks: ' + res.mock_status;
+        document.getElementById('badgeConsistency').textContent = 'Consistency: ' + res.consistency_status;
+
+        document.getElementById('twinStrongest').textContent = res.strongest_factor;
+        document.getElementById('twinWeakest').textContent = res.weakest_factor;
+
+        // Recommendations
+        const recContainer = document.getElementById('twinRecommendationsList');
+        recContainer.innerHTML = '';
+        if (res.recommendations && res.recommendations.length > 0) {
+            res.recommendations.forEach(r => {
+                const item = document.createElement('div');
+                item.className = 'p-3 bg-light rounded-3 border mb-2 small';
+                item.innerHTML = '📌 ' + r;
+                recContainer.appendChild(item);
+            });
+        }
+
+        // Radar chart
+        const userRadar = res.radar_scores || {
+            'Study Volume': (payload.study_hours / 10) * 100,
+            'Accuracy': payload.accuracy,
+            'Mock Frequency': (payload.mock_tests / 6) * 100,
+            'Consistency': payload.consistency,
+            'Score Level': payload.current_score
+        };
+        const peerRadar = res.peer_radar_averages || {
+            'Study Volume': 52.8,
+            'Accuracy': 74.5,
+            'Mock Frequency': 46.2,
+            'Consistency': 75.1,
+            'Score Level': 65.4
+        };
+        renderRadarChart(userRadar, peerRadar);
+
+    } catch (err) {
+        console.error(err);
+        alert('Could not connect to /api/digital-twin.');
+    }
+}
+
+document.getElementById('twinForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    calibrateTwin();
+});
+
+// Initial calibration on load
+window.addEventListener('DOMContentLoaded', () => {
+    calibrateTwin();
+});
+</script>
+</body>
+</html>

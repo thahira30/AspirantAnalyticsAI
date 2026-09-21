@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Target Score Backtracker | Aspirant Analytics AI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        .milestone-step {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 20px;
+        }
+        .milestone-step::before {
+            content: '';
+            position: absolute;
+            left: 6px;
+            top: 6px;
+            bottom: -20px;
+            width: 2px;
+            background: var(--border-color);
+        }
+        .milestone-step:last-child::before {
+            display: none;
+        }
+        .milestone-dot {
+            position: absolute;
+            left: 0;
+            top: 4px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--primary-olive);
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 2px var(--primary-olive);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="/dashboard">
+            <span class="logo-badge">🎓</span>
+            Aspirant Analytics AI
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#targetNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="targetNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="/dashboard">Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link" href="/control-room">Control Room</a></li>
+                <li class="nav-item"><a class="nav-link" href="/digital-twin">Digital Twin</a></li>
+                <li class="nav-item"><a class="nav-link" href="/what-if">What-If</a></li>
+                <li class="nav-item"><a class="nav-link active" href="/target-score">Target Score</a></li>
+                <li class="nav-item"><a class="nav-link" href="/strategy-lab">Strategy Lab</a></li>
+                <li class="nav-item"><a class="nav-link" href="/study-plan">Study Plan</a></li>
+                <li class="nav-item"><a class="nav-link" href="/forgetting-risk">Forgetting Risk</a></li>
+                <li class="nav-item ms-lg-2"><a class="btn btn-outline-olive btn-sm" href="/report">📄 Audit Report</a></li>
+                <li class="nav-item ms-lg-2"><a class="nav-link logout-btn" href="/logout">Logout</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-4">
+
+    <!-- HEADER -->
+    <div class="text-center mb-4">
+        <span class="badge-olive mb-2">Reverse Engineering & Milestone Planning</span>
+        <h1 class="fw-bold">🎯 Target Score Backtracker</h1>
+        <p class="text-muted mx-auto" style="max-width: 680px;">
+            Set your desired exam target score and available preparation timeline. The AI backtracks parameter requirements and generates 4 weekly milestone checkpoints.
+        </p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+        <!-- FORM COLUMN -->
+        <div class="col-lg-10">
+            <div class="app-card">
+                <form id="targetForm">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label" for="current_score">📊 Current Mock Score</label>
+                            <input type="number" class="form-control" id="current_score" name="current_score"
+                                   placeholder="Example: 55" min="0" max="100" step="0.1" value="55" required>
+                            <div class="form-text">Your latest baseline or diagnostic exam score.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label" for="target_score">🎯 Target Score</label>
+                            <input type="number" class="form-control" id="target_score" name="target_score"
+                                   placeholder="Example: 85" min="0" max="100" step="0.1" value="85" required>
+                            <div class="form-text">Must be higher than your current score.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label" for="days">⏳ Available Timeline (Days)</label>
+                            <input type="number" class="form-control" id="days" name="days"
+                                   placeholder="Example: 30" min="1" max="365" value="30" required>
+                            <div class="form-text">Days remaining until your exam or milestone test.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label" for="study_hours">📚 Current Study Hours / Day</label>
+                            <input type="number" class="form-control" id="study_hours" name="study_hours"
+                                   placeholder="Example: 4.5" min="0" max="24" step="0.5" value="4.5" required>
+                            <div class="form-text">Average productive study hours per day.</div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label" for="accuracy">🎯 Current Accuracy (%)</label>
+                            <input type="number" class="form-control" id="accuracy" name="accuracy"
+                                   placeholder="Example: 68" min="0" max="100" step="1" value="68" required>
+                            <div class="form-text">Percentage of correct questions attempted.</div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label" for="mock_tests">📝 Mock Tests / Week</label>
+                            <input type="number" class="form-control" id="mock_tests" name="mock_tests"
+                                   placeholder="Example: 2" min="0" max="20" step="1" value="2" required>
+                            <div class="form-text">Full or sectional test papers completed weekly.</div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label" for="consistency">🔄 Habit Consistency (%)</label>
+                            <input type="number" class="form-control" id="consistency" name="consistency"
+                                   placeholder="Example: 75" min="0" max="100" step="1" value="75" required>
+                            <div class="form-text">Percentage of study days adhered to without breaks.</div>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 text-center">
+                        <button type="submit" class="btn btn-olive px-5 py-2 fw-semibold">
+                            🎯 Backtrack Target Plan & Milestones
+                        </button>
+                    </div>
+                </form>
+
+                <!-- LOADING -->
+                <div id="loading" class="text-center py-4" style="display: none;">
+                    <div class="spinner-border text-olive" role="status" style="color: var(--primary-olive);">
+                        <span class="visually-hidden">Calculating...</span>
+                    </div>
+                    <div class="mt-2 fw-semibold text-olive">AI is calculating your parameter backtrack and milestones...</div>
+                </div>
+
+                <!-- RESULT BOX -->
+                <div id="result" class="mt-4 pt-4 border-top" style="display: none;">
+                    
+                    <!-- FEASIBILITY HEADER BANNER -->
+                    <div class="p-3 rounded-3 mb-4 d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3"
+                         id="feasibilityBanner" style="background: var(--bg-card-subtle); border: 1px solid var(--border-color);">
+                        <div>
+                            <div class="text-muted small text-uppercase fw-bold">Plan Feasibility Assessment</div>
+                            <h4 class="fw-bold mb-1" id="feasibilityStatus">-</h4>
+                            <p class="mb-0 text-muted small" id="feasibilityNote">-</p>
+                        </div>
+                        <div class="text-md-end">
+                            <span class="badge px-3 py-2 fs-6" id="feasibilityBadge">Feasibility</span>
+                            <div class="small text-muted mt-1">Daily Pace: <strong id="dailyResult" class="text-dark">0</strong> pts/day</div>
+                        </div>
+                    </div>
+
+                    <!-- SCORE OVERVIEW CARDS -->
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-4">
+                            <div class="p-3 bg-light rounded-3 text-center border">
+                                <div class="text-muted small">Current Baseline</div>
+                                <div class="fs-3 fw-bold text-dark" id="currentResult">55</div>
+                                <div class="small text-muted">Initial Score</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4">
+                            <div class="p-3 bg-light rounded-3 text-center border">
+                                <div class="text-muted small">Target Goal</div>
+                                <div class="fs-3 fw-bold" style="color: var(--primary-olive);" id="targetResult">85</div>
+                                <div class="small text-muted">Aspirational Score</div>
+                            </div>
+                        </div>
+                        <div class="col-sm-4">
+                            <div class="p-3 bg-light rounded-3 text-center border">
+                                <div class="text-muted small">Required Net Gain</div>
+                                <div class="fs-3 fw-bold text-success" id="improvementResult">+30.0</div>
+                                <div class="small text-muted">Total Score Gap</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RECOMMENDED PARAMETER ADJUSTMENTS -->
+                    <h5 class="fw-bold mb-3">🛠️ Required Parameter Adjustments</h5>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-3 col-6">
+                            <div class="p-3 border rounded-3 text-center h-100 bg-white">
+                                <div class="text-muted small mb-1">📚 Daily Study</div>
+                                <div class="fs-4 fw-bold" id="studyHoursResult">-</div>
+                                <div class="small" id="studyChangeBadge">-</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="p-3 border rounded-3 text-center h-100 bg-white">
+                                <div class="text-muted small mb-1">🎯 Question Accuracy</div>
+                                <div class="fs-4 fw-bold" id="accuracyResult">-</div>
+                                <div class="small" id="accuracyChangeBadge">-</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="p-3 border rounded-3 text-center h-100 bg-white">
+                                <div class="text-muted small mb-1">📝 Mocks / Week</div>
+                                <div class="fs-4 fw-bold" id="mockResult">-</div>
+                                <div class="small" id="mockChangeBadge">-</div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-6">
+                            <div class="p-3 border rounded-3 text-center h-100 bg-white">
+                                <div class="text-muted small mb-1">🔄 Consistency</div>
+                                <div class="fs-4 fw-bold" id="consistencyResult">-</div>
+                                <div class="small" id="consistencyChangeBadge">-</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4 WEEKLY MILESTONES -->
+                    <h5 class="fw-bold mb-3">📅 Structured 4-Milestone Roadmap</h5>
+                    <div class="p-3 bg-light rounded-3 border mb-4">
+                        <div id="milestonesContainer">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- AI STRATEGIC RECOMMENDATION -->
+                    <h5 class="fw-bold mb-3">🤖 AI Strategic Guidance</h5>
+                    <div class="p-3 rounded-3 mb-4" style="background: var(--bg-card-subtle); border-left: 4px solid var(--primary-olive);">
+                        <p class="mb-2 fw-semibold" id="messageResult">-</p>
+                        <ul class="mb-0 ps-3 small text-muted" id="recommendationsList">
+                            <!-- Populated dynamically -->
+                        </ul>
+                    </div>
+
+                    <!-- TRANSPARENT DATA SCIENCE NOTICE -->
+                    <div class="p-3 bg-white rounded-3 border">
+                        <div class="d-flex align-items-center gap-2 mb-1">
+                            <span class="badge bg-secondary">Model Notice</span>
+                            <span class="small fw-semibold text-muted">Estimation Methodology & Limits</span>
+                        </div>
+                        <p class="small text-muted mb-0">
+                            Estimates are derived by backward parameter solving on the Linear Regression model (trained on 1,000 aspirant records, R² = 0.715, MAE = ±4.11). Results are indicative benchmarks to help structure daily pacing and do not guarantee official exam outcomes.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.getElementById("targetForm").addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const loading = document.getElementById("loading");
+    const resultBox = document.getElementById("result");
+
+    loading.style.display = "block";
+    resultBox.style.display = "none";
+
+    const current_score = parseFloat(document.getElementById("current_score").value);
+    const target_score = parseFloat(document.getElementById("target_score").value);
+    const days = parseInt(document.getElementById("days").value);
+    const study_hours = parseFloat(document.getElementById("study_hours").value);
+    const accuracy = parseFloat(document.getElementById("accuracy").value);
+    const mock_tests = parseFloat(document.getElementById("mock_tests").value);
+    const consistency = parseFloat(document.getElementById("consistency").value);
+
+    if (target_score <= current_score) {
+        loading.style.display = "none";
+        alert("Target score must be higher than your current score.");
+        return;
+    }
+
+    try {
+        const response = await fetch("/api/target-score", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                current_score,
+                target_score,
+                days,
+                study_hours,
+                accuracy,
+                mock_tests,
+                consistency
+            })
+        });
+
+        const data = await response.json();
+        loading.style.display = "none";
+
+        if (!response.ok || data.error) {
+            alert(data.error || "Unable to calculate target plan.");
+            return;
+        }
+
+        resultBox.style.display = "block";
+        const result = data.result;
+
+        // Basic stats
+        document.getElementById("currentResult").textContent = current_score;
+        document.getElementById("targetResult").textContent = target_score;
+        const diff = (target_score - current_score).toFixed(1);
+        document.getElementById("improvementResult").textContent = "+" + diff;
+        document.getElementById("dailyResult").textContent = result.daily_improvement ?? (diff / days).toFixed(2);
+
+        // Feasibility
+        const statusEl = document.getElementById("feasibilityStatus");
+        const noteEl = document.getElementById("feasibilityNote");
+        const badgeEl = document.getElementById("feasibilityBadge");
+
+        statusEl.textContent = result.feasibility_status || "Calculated";
+        noteEl.textContent = result.feasibility_note || "Plan ready for execution.";
+
+        const badgeClass = result.feasibility_badge || "success";
+        badgeEl.className = `badge px-3 py-2 fs-6 bg-${badgeClass}`;
+        badgeEl.textContent = result.feasibility_status || "Feasible";
+
+        // Required values & deltas
+        const reqHours = result.recommended_study_hours ?? result.required_study_hours ?? study_hours;
+        document.getElementById("studyHoursResult").textContent = reqHours + " hrs";
+        const hDiff = (reqHours - study_hours).toFixed(1);
+        document.getElementById("studyChangeBadge").innerHTML = hDiff > 0
+            ? `<span class="badge bg-warning text-dark">+${hDiff} hrs/day</span>`
+            : `<span class="badge bg-success">Current adequate</span>`;
+
+        const reqAcc = result.recommended_accuracy ?? result.required_accuracy ?? accuracy;
+        document.getElementById("accuracyResult").textContent = reqAcc + "%";
+        const aDiff = (reqAcc - accuracy).toFixed(0);
+        document.getElementById("accuracyChangeBadge").innerHTML = aDiff > 0
+            ? `<span class="badge bg-warning text-dark">+${aDiff}% accuracy</span>`
+            : `<span class="badge bg-success">Current adequate</span>`;
+
+        const reqMocks = result.recommended_mock_tests ?? result.required_mock_tests ?? mock_tests;
+        document.getElementById("mockResult").textContent = reqMocks + " tests";
+        const mDiff = (reqMocks - mock_tests).toFixed(0);
+        document.getElementById("mockChangeBadge").innerHTML = mDiff > 0
+            ? `<span class="badge bg-warning text-dark">+${mDiff} mocks/wk</span>`
+            : `<span class="badge bg-success">Current adequate</span>`;
+
+        const reqCons = result.recommended_consistency ?? result.required_consistency ?? consistency;
+        document.getElementById("consistencyResult").textContent = reqCons + "%";
+        const cDiff = (reqCons - consistency).toFixed(0);
+        document.getElementById("consistencyChangeBadge").innerHTML = cDiff > 0
+            ? `<span class="badge bg-warning text-dark">+${cDiff}% consistency</span>`
+            : `<span class="badge bg-success">Current adequate</span>`;
+
+        // Milestones
+        const milestonesCont = document.getElementById("milestonesContainer");
+        milestonesCont.innerHTML = "";
+        if (result.milestones && result.milestones.length > 0) {
+            result.milestones.forEach((m, idx) => {
+                const div = document.createElement("div");
+                div.className = "milestone-step";
+                div.innerHTML = `
+                    <div class="milestone-dot"></div>
+                    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center">
+                        <h6 class="fw-bold mb-1 text-dark">${m.phase}</h6>
+                        <span class="badge bg-light text-dark border">Target: ~${m.target_score} pts</span>
+                    </div>
+                    <p class="small text-muted mb-0">${m.focus}</p>
+                `;
+                milestonesCont.appendChild(div);
+            });
+        }
+
+        // Recommendations
+        document.getElementById("messageResult").textContent =
+            result.message || result.ai_message || "Follow the recommended preparation plan consistently.";
+
+        const recList = document.getElementById("recommendationsList");
+        recList.innerHTML = "";
+        if (result.recommendations && result.recommendations.length > 0) {
+            result.recommendations.forEach(r => {
+                const li = document.createElement("li");
+                li.textContent = r;
+                recList.appendChild(li);
+            });
+        }
+
+    } catch (err) {
+        console.error(err);
+        loading.style.display = "none";
+        alert("Unable to connect to the server. Make sure Flask is running.");
+    }
+});
+</script>
+
+</body>
+</html>

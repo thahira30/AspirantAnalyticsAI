@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Study Prescription | Aspirant Analytics AI</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+    <style>
+
+        body {
+            background: #f5f7ef;
+            font-family: Arial, sans-serif;
+        }
+
+        .container-box {
+            max-width: 1000px;
+            margin: 45px auto;
+        }
+
+        .main-card {
+            background: white;
+            border-radius: 22px;
+            padding: 35px;
+            border: 1px solid #dfe6d5;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .title {
+            color: #30382a;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #70786a;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #30382a;
+        }
+
+        .form-control {
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        .btn-olive {
+            background: #66754a;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 12px 28px;
+        }
+
+        .btn-olive:hover {
+            background: #52613a;
+            color: white;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin-top: 25px;
+            color: #66754a;
+            font-weight: bold;
+        }
+
+        .error-box {
+            display: none;
+            margin-top: 20px;
+        }
+
+        .result {
+            display: none;
+            margin-top: 30px;
+        }
+
+        .goal-card {
+            background: #eef2e7;
+            border: 2px solid #aebc96;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .goal-title {
+            color: #4f6038;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .goal-text {
+            color: #606958;
+            font-size: 17px;
+            margin-top: 10px;
+        }
+
+        .stat-card {
+            background: white;
+            border: 1px solid #dfe6d5;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            height: 100%;
+        }
+
+        .stat-icon {
+            font-size: 30px;
+        }
+
+        .stat-title {
+            color: #70786a;
+            margin-top: 8px;
+        }
+
+        .stat-value {
+            color: #4f6038;
+            font-size: 27px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .info-card {
+            background: white;
+            border: 1px solid #dfe6d5;
+            border-radius: 15px;
+            padding: 22px;
+            margin-top: 18px;
+        }
+
+        .info-title {
+            color: #4f6038;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .recommendation {
+            background: #f5f7ef;
+            border-left: 5px solid #66754a;
+            border-radius: 10px;
+            padding: 13px 15px;
+            margin-top: 10px;
+        }
+
+        .plan-item {
+            background: #f5f7ef;
+            border-left: 4px solid #66754a;
+            border-radius: 10px;
+            padding: 14px 16px;
+            margin-top: 10px;
+        }
+
+        .plan-item strong {
+            color: #4f6038;
+        }
+
+        .ai-message {
+            background: #eef2e7;
+            border-radius: 15px;
+            padding: 20px;
+            color: #4f6038;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="container-box">
+
+
+    <!-- HEADER -->
+
+    <div class="text-center mb-5">
+
+        <h1 class="title">
+            🧠 AI Study Prescription
+        </h1>
+
+        <p class="subtitle">
+            Get a personalized study plan based on your current preparation.
+        </p>
+
+    </div>
+
+
+    <!-- MAIN CARD -->
+
+    <div class="main-card">
+
+
+        <!-- INPUT FORM -->
+
+        <form id="studyForm">
+
+
+            <div class="row">
+
+
+                <!-- CURRENT SCORE -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        📊 Current Score
+                    </label>
+
+                    <input
+                        type="number"
+                        id="currentScore"
+                        class="form-control"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        placeholder="Example: 66"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- STUDY HOURS -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        📚 Current Study Hours Per Day
+                    </label>
+
+                    <input
+                        type="number"
+                        id="studyHours"
+                        class="form-control"
+                        min="0"
+                        max="24"
+                        step="0.5"
+                        placeholder="Example: 4"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- ACCURACY -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        🎯 Accuracy (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="accuracy"
+                        class="form-control"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        placeholder="Example: 70"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- MOCK TESTS -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        📝 Mock Tests Per Week
+                    </label>
+
+                    <input
+                        type="number"
+                        id="mockTests"
+                        class="form-control"
+                        min="0"
+                        max="50"
+                        placeholder="Example: 3"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CONSISTENCY -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        🔄 Study Consistency (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="consistency"
+                        class="form-control"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        placeholder="Example: 75"
+                        required
+                    >
+
+                </div>
+
+
+            </div>
+
+
+            <div class="text-center">
+
+                <button
+                    type="submit"
+                    class="btn btn-olive"
+                >
+                    🧠 Generate AI Study Prescription
+                </button>
+
+            </div>
+
+
+        </form>
+
+
+        <!-- LOADING -->
+
+        <div id="loading" class="loading">
+
+            ⏳ AI is analyzing your preparation...
+
+        </div>
+
+
+        <!-- ERROR -->
+
+        <div
+            id="errorBox"
+            class="alert alert-danger error-box">
+        </div>
+
+
+        <!-- RESULTS -->
+
+        <div id="result" class="result">
+
+
+            <!-- MAIN GOAL -->
+
+            <div class="goal-card">
+
+                <div class="goal-title">
+                    🎯 <span id="mainGoal">-</span>
+                </div>
+
+                <div
+                    id="performance"
+                    class="goal-text">
+                </div>
+
+            </div>
+
+
+            <!-- STATS -->
+
+            <div class="row mt-4">
+
+
+                <div class="col-md-4 mb-3">
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            ⏰
+                        </div>
+
+                        <div class="stat-title">
+                            Recommended Daily Study
+                        </div>
+
+                        <div
+                            id="recommendedHours"
+                            class="stat-value">
+                            -
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4 mb-3">
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            📝
+                        </div>
+
+                        <div class="stat-title">
+                            Mock Tests Per Week
+                        </div>
+
+                        <div
+                            id="recommendedMocks"
+                            class="stat-value">
+                            -
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4 mb-3">
+
+                    <div class="stat-card">
+
+                        <div class="stat-icon">
+                            🎯
+                        </div>
+
+                        <div class="stat-title">
+                            Current Score
+                        </div>
+
+                        <div
+                            id="scoreValue"
+                            class="stat-value">
+                            -
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- PRIORITIES -->
+
+            <div class="info-card">
+
+                <h5 class="info-title">
+                    🎯 Priority Areas
+                </h5>
+
+                <div id="priorities"></div>
+
+            </div>
+
+
+            <!-- RECOMMENDATIONS -->
+
+            <div class="info-card">
+
+                <h5 class="info-title">
+                    💡 AI Recommendations
+                </h5>
+
+                <div id="recommendations"></div>
+
+            </div>
+
+
+            <!-- DAILY PLAN -->
+
+            <div class="info-card">
+
+                <h5 class="info-title">
+                    📅 Daily Study Plan
+                </h5>
+
+                <div id="dailyPlan"></div>
+
+            </div>
+
+
+            <!-- WEEKLY PLAN -->
+
+            <div class="info-card">
+
+                <h5 class="info-title">
+                    📆 Weekly Study Plan
+                </h5>
+
+                <div id="weeklyPlan"></div>
+
+            </div>
+
+
+            <!-- AI MESSAGE -->
+
+            <div class="info-card">
+
+                <h5 class="info-title">
+                    🤖 AI Study Coach
+                </h5>
+
+                <div
+                    id="aiMessage"
+                    class="ai-message">
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+<script>
+
+
+document.getElementById("studyForm").addEventListener(
+    "submit",
+    async function(event) {
+
+        event.preventDefault();
+
+
+        // =====================================================
+        // GET INPUTS
+        // =====================================================
+
+        const currentScore =
+            parseFloat(
+                document.getElementById("currentScore").value
+            );
+
+        const studyHours =
+            parseFloat(
+                document.getElementById("studyHours").value
+            );
+
+        const accuracy =
+            parseFloat(
+                document.getElementById("accuracy").value
+            );
+
+        const mockTests =
+            parseFloat(
+                document.getElementById("mockTests").value
+            );
+
+        const consistency =
+            parseFloat(
+                document.getElementById("consistency").value
+            );
+
+
+        const loading =
+            document.getElementById("loading");
+
+        const resultBox =
+            document.getElementById("result");
+
+        const errorBox =
+            document.getElementById("errorBox");
+
+
+        // =====================================================
+        // RESET
+        // =====================================================
+
+        loading.style.display = "block";
+
+        resultBox.style.display = "none";
+
+        errorBox.style.display = "none";
+
+
+        // =====================================================
+        // SEND DATA TO FLASK
+        // =====================================================
+
+        try {
+
+            const response =
+                await fetch(
+                    "/api/study-prescription",
+                    {
+                        method: "POST",
+
+                        headers: {
+                            "Content-Type":
+                                "application/json"
+                        },
+
+                        body: JSON.stringify({
+
+                            current_score:
+                                currentScore,
+
+                            study_hours:
+                                studyHours,
+
+                            accuracy:
+                                accuracy,
+
+                            mock_tests:
+                                mockTests,
+
+                            consistency:
+                                consistency
+
+                        })
+                    }
+                );
+
+
+            const data =
+                await response.json();
+
+
+            loading.style.display = "none";
+
+
+            // =====================================================
+            // ERROR
+            // =====================================================
+
+            if (!response.ok || data.error) {
+
+                errorBox.textContent =
+                    data.error ||
+                    "Unable to generate study prescription.";
+
+                errorBox.style.display =
+                    "block";
+
+                return;
+
+            }
+
+
+            // =====================================================
+            // GET RESULT
+            // =====================================================
+
+            const result =
+                data.result;
+
+
+            resultBox.style.display =
+                "block";
+
+
+            // =====================================================
+            // MAIN GOAL
+            // =====================================================
+
+            document.getElementById(
+                "mainGoal"
+            ).textContent =
+                result.main_goal ||
+                "Improve Overall Performance";
+
+
+            // =====================================================
+            // PERFORMANCE
+            // =====================================================
+
+            document.getElementById(
+                "performance"
+            ).textContent =
+                result.performance ||
+                "Your personalized preparation plan is ready.";
+
+
+            // =====================================================
+            // RECOMMENDED HOURS
+            // =====================================================
+
+            document.getElementById(
+                "recommendedHours"
+            ).textContent =
+                (result.recommended_hours ?? "-") +
+                " hours";
+
+
+            // =====================================================
+            // RECOMMENDED MOCK TESTS
+            // =====================================================
+
+            document.getElementById(
+                "recommendedMocks"
+            ).textContent =
+                (result.recommended_mock_tests ?? "-");
+
+
+            // =====================================================
+            // CURRENT SCORE
+            // =====================================================
+
+            document.getElementById(
+                "scoreValue"
+            ).textContent =
+                currentScore + "%";
+
+
+            // =====================================================
+            // PRIORITIES
+            // =====================================================
+
+            const prioritiesBox =
+                document.getElementById(
+                    "priorities"
+                );
+
+
+            prioritiesBox.innerHTML = "";
+
+
+            let priorities =
+                result.priorities || [];
+
+
+            if (!Array.isArray(priorities)) {
+
+                priorities =
+                    [priorities];
+
+            }
+
+
+            if (priorities.length === 0) {
+
+                priorities.push(
+                    "Maintain balanced preparation."
+                );
+
+            }
+
+
+            priorities.forEach(
+                function(item) {
+
+                    const div =
+                        document.createElement(
+                            "div"
+                        );
+
+
+                    div.className =
+                        "recommendation";
+
+
+                    div.textContent =
+                        "🎯 " + item;
+
+
+                    prioritiesBox.appendChild(
+                        div
+                    );
+
+                }
+            );
+
+
+            // =====================================================
+            // RECOMMENDATIONS
+            // =====================================================
+
+            const recommendationsBox =
+                document.getElementById(
+                    "recommendations"
+                );
+
+
+            recommendationsBox.innerHTML =
+                "";
+
+
+            let recommendations =
+                result.recommendations || [];
+
+
+            if (!Array.isArray(recommendations)) {
+
+                recommendations =
+                    [recommendations];
+
+            }
+
+
+            if (recommendations.length === 0) {
+
+                recommendations.push(
+                    "Continue regular study and revision."
+                );
+
+            }
+
+
+            recommendations.forEach(
+                function(item) {
+
+                    const div =
+                        document.createElement(
+                            "div"
+                        );
+
+
+                    div.className =
+                        "recommendation";
+
+
+                    div.textContent =
+                        "✅ " + item;
+
+
+                    recommendationsBox.appendChild(
+                        div
+                    );
+
+                }
+            );
+
+
+            // =====================================================
+            // DAILY PLAN
+            // =====================================================
+
+            const dailyPlanBox =
+                document.getElementById(
+                    "dailyPlan"
+                );
+
+
+            dailyPlanBox.innerHTML =
+                "";
+
+
+            const dailyPlan =
+                result.daily_plan;
+
+
+            if (
+                dailyPlan &&
+                typeof dailyPlan === "object" &&
+                !Array.isArray(dailyPlan)
+            ) {
+
+
+                Object.entries(dailyPlan)
+                    .forEach(
+                        function([time, task]) {
+
+                            const div =
+                                document.createElement(
+                                    "div"
+                                );
+
+
+                            div.className =
+                                "plan-item";
+
+
+                            div.innerHTML =
+                                `<strong>📌 ${time}</strong><br>${task}`;
+
+
+                            dailyPlanBox.appendChild(
+                                div
+                            );
+
+                        }
+                    );
+
+            }
+
+
+            else if (
+                Array.isArray(dailyPlan)
+            ) {
+
+
+                dailyPlan.forEach(
+                    function(item) {
+
+                        const div =
+                            document.createElement(
+                                "div"
+                            );
+
+
+                        div.className =
+                            "plan-item";
+
+
+                        div.textContent =
+                            "📌 " + item;
+
+
+                        dailyPlanBox.appendChild(
+                            div
+                        );
+
+                    }
+                );
+
+            }
+
+
+            else {
+
+                const div =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                div.className =
+                    "plan-item";
+
+
+                div.textContent =
+                    "Follow the recommended daily study schedule.";
+
+                dailyPlanBox.appendChild(
+                    div
+                );
+
+            }
+
+
+            // =====================================================
+            // WEEKLY PLAN
+            // =====================================================
+
+            const weeklyPlanBox =
+                document.getElementById(
+                    "weeklyPlan"
+                );
+
+
+            weeklyPlanBox.innerHTML =
+                "";
+
+
+            const weeklyPlan =
+                result.weekly_plan;
+
+
+            if (
+                weeklyPlan &&
+                typeof weeklyPlan === "object" &&
+                !Array.isArray(weeklyPlan)
+            ) {
+
+
+                const dayOrder = [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                    "Sunday"
+                ];
+
+
+                Object.entries(weeklyPlan)
+
+                    .sort(
+                        function(a, b) {
+
+                            const indexA =
+                                dayOrder.indexOf(a[0]);
+
+                            const indexB =
+                                dayOrder.indexOf(b[0]);
+
+
+                            return indexA - indexB;
+
+                        }
+                    )
+
+                    .forEach(
+                        function([day, plan]) {
+
+                            const div =
+                                document.createElement(
+                                    "div"
+                                );
+
+
+                            div.className =
+                                "plan-item";
+
+
+                            div.innerHTML =
+                                `<strong>📌 ${day}</strong><br>${plan}`;
+
+
+                            weeklyPlanBox.appendChild(
+                                div
+                            );
+
+                        }
+                    );
+
+            }
+
+
+            else if (
+                Array.isArray(weeklyPlan)
+            ) {
+
+
+                weeklyPlan.forEach(
+                    function(item) {
+
+                        const div =
+                            document.createElement(
+                                "div"
+                            );
+
+
+                        div.className =
+                            "plan-item";
+
+
+                        div.textContent =
+                            "📌 " + item;
+
+
+                        weeklyPlanBox.appendChild(
+                            div
+                        );
+
+                    }
+                );
+
+            }
+
+
+            else {
+
+                const div =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                div.className =
+                    "plan-item";
+
+
+                div.textContent =
+                    "Follow the recommended weekly study schedule.";
+
+                weeklyPlanBox.appendChild(
+                    div
+                );
+
+            }
+
+
+            // =====================================================
+            // AI MESSAGE
+            // =====================================================
+
+            document.getElementById(
+                "aiMessage"
+            ).textContent =
+                result.ai_message ||
+                "Stay consistent, revise regularly, and analyze your mock-test performance every week.";
+
+
+            // =====================================================
+            // SCROLL TO RESULTS
+            // =====================================================
+
+            resultBox.scrollIntoView({
+                behavior: "smooth"
+            });
+
+
+        }
+
+
+        // =====================================================
+        // CONNECTION ERROR
+        // =====================================================
+
+        catch (error) {
+
+            console.error(error);
+
+
+            loading.style.display =
+                "none";
+
+
+            errorBox.textContent =
+                "Unable to connect to Flask. Make sure python app.py is running.";
+
+
+            errorBox.style.display =
+                "block";
+
+        }
+
+    }
+
+);
+
+</script>
+
+
+</body>
+
+</html>

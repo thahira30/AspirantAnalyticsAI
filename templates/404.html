@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Aspirant Analytics AI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #f0f4ea 0%, #f6f8f1 100%);
+        }
+        .error-card {
+            max-width: 500px;
+            text-align: center;
+            background: white;
+            padding: 50px 35px;
+            border-radius: var(--radius-xl);
+            border: 1px solid var(--border-subtle);
+            box-shadow: var(--shadow-lg);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container p-3">
+    <div class="error-card mx-auto">
+        <div style="font-size: 4rem; margin-bottom: 10px;">🧭</div>
+        <h1 class="fw-bold" style="color: var(--primary-olive); font-size: 3rem; margin-bottom: 5px;">404</h1>
+        <h3 class="fw-bold mb-3">Topic / Page Not Found</h3>
+        <p class="text-muted mb-4" style="line-height: 1.6;">
+            The exam preparation page or resource you requested doesn't seem to exist or may have moved.
+        </p>
+        <div class="d-flex justify-content-center gap-2">
+            <a href="/dashboard" class="btn btn-primary">📊 Return to Dashboard</a>
+            <a href="/control-room" class="btn btn-outline-olive">🕹️ Control Room</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

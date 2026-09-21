@@ -1,0 +1,1001 @@
+aspirant_id,name,exam,score,accuracy,study_hours,mock_tests,consistency,mathematics,reasoning,english,general_knowledge,revision_days,weak_subject
+1,Aspirant 1,UPSC,68.1,74.3,6.1,0,89.5,54.6,72.3,70.2,45.6,2,General Knowledge
+2,Aspirant 2,SSC CHSL,52.7,66.2,3.4,2,100.0,36.3,53.7,62.9,46.9,4,Mathematics
+3,Aspirant 3,Railway,71.2,70.0,7.0,2,70.5,69.3,77.2,57.1,45.6,3,General Knowledge
+4,Aspirant 4,SSC CHSL,71.7,82.6,7.4,5,68.5,67.5,72.3,80.6,60.6,4,General Knowledge
+5,Aspirant 5,SSC CGL,52.0,75.0,1.6,1,60.5,50.8,66.6,44.8,43.6,4,General Knowledge
+6,Aspirant 6,UPSC,63.4,79.1,2.9,3,78.9,60.9,73.1,60.9,59.1,5,General Knowledge
+7,Aspirant 7,SSC CGL,69.1,83.0,5.8,4,78.8,79.6,71.8,63.3,56.2,8,General Knowledge
+8,Aspirant 8,UPSC,63.3,70.5,4.9,4,64.6,55.2,65.8,73.9,51.6,2,General Knowledge
+9,Aspirant 9,SSC CGL,61.8,84.1,5.5,3,73.6,74.6,77.5,62.9,56.0,3,General Knowledge
+10,Aspirant 10,SSC CGL,52.6,79.5,3.8,1,48.3,63.1,53.2,52.9,41.3,6,General Knowledge
+11,Aspirant 11,UPSC,65.3,60.2,7.3,3,89.0,73.1,57.2,67.5,49.7,2,General Knowledge
+12,Aspirant 12,Banking,80.8,92.3,7.1,3,65.2,76.5,86.7,75.9,63.5,3,General Knowledge
+13,Aspirant 13,SSC CGL,71.0,69.0,5.6,5,75.5,77.6,65.7,54.7,55.2,3,English
+14,Aspirant 14,Banking,63.9,55.1,7.8,2,56.0,69.7,64.7,69.6,59.9,6,General Knowledge
+15,Aspirant 15,SSC CGL,63.6,62.5,6.4,2,67.8,81.7,64.2,51.0,52.0,4,English
+16,Aspirant 16,Railway,51.0,62.7,3.8,4,72.1,50.8,38.4,50.5,45.4,5,Reasoning
+17,Aspirant 17,SSC CGL,74.5,75.6,6.2,4,75.8,77.2,67.1,65.6,43.0,2,General Knowledge
+18,Aspirant 18,Banking,58.8,71.7,3.6,2,82.7,59.0,52.6,66.4,55.4,2,Reasoning
+19,Aspirant 19,SSC CGL,71.3,71.0,7.3,1,96.1,71.4,77.0,79.9,53.3,2,General Knowledge
+20,Aspirant 20,Banking,72.1,82.4,5.4,2,86.3,75.5,75.2,77.8,65.7,3,General Knowledge
+21,Aspirant 21,UPSC,64.9,79.1,5.1,1,89.5,65.7,69.9,66.8,68.9,7,Mathematics
+22,Aspirant 22,Railway,58.7,78.8,4.1,1,96.2,42.7,65.1,48.0,52.7,3,Mathematics
+23,Aspirant 23,SSC CHSL,67.7,79.9,7.9,2,84.0,55.1,65.5,78.8,55.1,4,Mathematics
+24,Aspirant 24,SSC CGL,79.8,82.4,5.2,2,75.5,79.8,71.6,79.8,58.3,7,General Knowledge
+25,Aspirant 25,SSC CGL,67.0,49.7,4.6,1,90.1,65.6,57.4,63.4,48.0,1,General Knowledge
+26,Aspirant 26,Railway,83.5,70.6,4.8,5,91.0,79.0,70.3,66.9,50.3,6,General Knowledge
+27,Aspirant 27,SSC CGL,66.7,48.8,6.6,6,85.1,63.3,74.5,51.7,44.5,7,General Knowledge
+28,Aspirant 28,Banking,62.1,75.4,6.2,3,55.6,60.8,56.5,65.8,63.5,7,Reasoning
+29,Aspirant 29,SSC CHSL,66.3,74.9,6.3,3,64.2,68.1,65.8,83.1,62.9,1,General Knowledge
+30,Aspirant 30,UPSC,71.3,87.5,6.4,0,72.2,76.3,68.5,65.0,60.3,2,General Knowledge
+31,Aspirant 31,Banking,81.8,89.3,9.8,4,86.9,82.4,87.4,77.1,57.7,2,General Knowledge
+32,Aspirant 32,Banking,74.0,77.4,4.7,2,75.7,79.1,64.0,72.7,59.5,5,General Knowledge
+33,Aspirant 33,UPSC,61.7,69.0,4.5,2,91.9,80.1,58.3,59.2,44.9,3,General Knowledge
+34,Aspirant 34,UPSC,71.1,80.8,3.9,4,94.4,67.7,69.5,57.0,56.6,1,General Knowledge
+35,Aspirant 35,Banking,72.6,68.7,6.7,3,92.8,70.8,59.8,78.9,58.5,3,General Knowledge
+36,Aspirant 36,Railway,69.3,75.0,7.8,2,92.9,67.1,66.5,77.1,45.2,6,General Knowledge
+37,Aspirant 37,Banking,68.4,86.8,5.3,3,61.5,84.0,62.4,68.9,61.1,5,General Knowledge
+38,Aspirant 38,SSC CHSL,66.9,68.3,3.8,5,82.8,59.7,54.7,51.9,54.4,6,English
+39,Aspirant 39,SSC CGL,75.5,84.7,3.9,3,67.5,62.9,55.2,81.1,61.8,4,Reasoning
+40,Aspirant 40,Railway,69.1,83.1,6.8,3,52.9,80.1,73.0,74.1,63.8,2,General Knowledge
+41,Aspirant 41,Railway,66.6,63.5,7.0,1,72.0,65.5,65.5,76.8,38.2,6,General Knowledge
+42,Aspirant 42,SSC CGL,67.4,86.7,6.6,2,94.5,77.9,68.5,81.4,75.1,4,Reasoning
+43,Aspirant 43,SSC CGL,68.5,83.4,4.2,2,82.5,54.5,70.5,63.5,60.1,7,Mathematics
+44,Aspirant 44,Railway,65.1,76.2,6.0,4,100.0,79.4,67.5,65.7,47.4,2,General Knowledge
+45,Aspirant 45,SSC CGL,65.4,65.9,5.7,2,78.5,65.0,70.4,74.4,46.5,2,General Knowledge
+46,Aspirant 46,Banking,66.8,64.7,5.9,2,100.0,75.5,61.9,74.6,55.8,4,General Knowledge
+47,Aspirant 47,Railway,68.6,68.5,7.2,3,78.5,71.2,69.1,56.4,64.5,2,English
+48,Aspirant 48,SSC CHSL,73.7,81.5,5.9,3,76.3,71.0,65.7,75.0,55.5,4,General Knowledge
+49,Aspirant 49,SSC CGL,58.2,63.5,6.9,3,58.1,60.1,66.2,65.9,63.2,5,Mathematics
+50,Aspirant 50,SSC CHSL,68.6,80.3,5.6,3,91.5,76.6,73.1,62.6,42.6,4,General Knowledge
+51,Aspirant 51,SSC CHSL,55.9,60.1,6.1,0,69.0,58.4,59.3,65.0,43.1,5,General Knowledge
+52,Aspirant 52,Banking,71.0,72.6,6.8,3,66.9,68.7,73.0,60.6,40.3,4,General Knowledge
+53,Aspirant 53,Railway,60.8,76.3,2.6,4,93.9,57.1,50.4,56.5,41.7,6,General Knowledge
+54,Aspirant 54,Railway,74.7,99.0,4.9,3,92.2,75.2,78.1,69.7,77.5,3,English
+55,Aspirant 55,SSC CGL,57.6,58.5,4.6,2,91.8,45.2,52.3,54.8,66.7,2,Mathematics
+56,Aspirant 56,Railway,76.7,92.7,4.2,2,70.9,67.4,73.9,70.3,61.9,6,General Knowledge
+57,Aspirant 57,SSC CHSL,69.8,76.8,4.9,4,75.3,72.8,64.8,59.3,49.9,4,General Knowledge
+58,Aspirant 58,Railway,80.3,79.9,8.5,5,75.2,78.9,88.8,88.8,63.8,4,General Knowledge
+59,Aspirant 59,SSC CGL,63.7,76.4,3.8,4,87.0,60.1,52.3,66.7,57.0,2,Reasoning
+60,Aspirant 60,Banking,74.3,80.3,7.4,3,97.7,79.0,64.1,87.4,49.1,3,General Knowledge
+61,Aspirant 61,Banking,56.7,73.2,2.1,7,81.2,53.0,48.9,56.0,42.2,6,General Knowledge
+62,Aspirant 62,SSC CHSL,65.8,92.4,4.8,4,100.0,63.3,60.2,68.6,74.1,9,Reasoning
+63,Aspirant 63,UPSC,63.1,69.5,5.8,2,88.6,67.2,55.0,78.3,45.8,3,General Knowledge
+64,Aspirant 64,SSC CGL,81.0,88.6,6.7,1,72.7,85.8,79.5,72.2,57.8,1,General Knowledge
+65,Aspirant 65,SSC CGL,67.1,67.3,6.9,3,87.6,62.7,67.7,67.0,57.3,1,General Knowledge
+66,Aspirant 66,Banking,75.4,74.3,7.1,4,99.9,71.4,67.7,76.6,62.8,6,General Knowledge
+67,Aspirant 67,Banking,56.2,62.1,4.8,0,100.0,49.9,55.7,51.6,44.4,4,General Knowledge
+68,Aspirant 68,SSC CGL,78.4,80.5,4.6,1,92.6,74.1,60.5,72.1,57.0,5,General Knowledge
+69,Aspirant 69,SSC CHSL,81.4,92.3,7.2,0,76.4,80.4,89.8,83.2,72.6,5,General Knowledge
+70,Aspirant 70,SSC CGL,75.6,74.1,5.1,6,73.0,59.5,58.9,74.8,72.8,6,Reasoning
+71,Aspirant 71,Railway,58.7,72.6,2.9,5,84.1,57.7,46.5,65.4,48.0,4,Reasoning
+72,Aspirant 72,Banking,58.2,61.6,3.2,2,99.4,44.7,58.2,64.7,45.4,1,Mathematics
+73,Aspirant 73,SSC CGL,62.1,72.2,3.7,2,82.1,51.8,56.9,60.5,64.7,4,Mathematics
+74,Aspirant 74,SSC CHSL,60.0,55.9,6.5,2,82.4,53.9,76.3,56.5,47.0,3,General Knowledge
+75,Aspirant 75,UPSC,60.6,64.0,5.8,1,76.7,57.1,58.9,78.6,41.3,2,General Knowledge
+76,Aspirant 76,UPSC,77.3,77.7,6.9,1,71.4,85.7,77.6,61.7,63.3,6,English
+77,Aspirant 77,SSC CGL,67.1,90.8,4.6,2,73.7,64.3,76.2,61.2,69.8,6,English
+78,Aspirant 78,Banking,80.5,99.0,5.8,5,77.9,81.6,72.3,81.8,69.4,0,General Knowledge
+79,Aspirant 79,SSC CGL,75.7,68.0,6.8,5,100.0,64.3,62.4,79.6,56.3,6,General Knowledge
+80,Aspirant 80,SSC CGL,67.5,92.2,4.9,1,72.6,77.9,75.4,73.9,48.3,3,General Knowledge
+81,Aspirant 81,Railway,76.6,77.9,6.4,3,76.7,64.7,74.0,78.1,59.3,3,General Knowledge
+82,Aspirant 82,UPSC,60.0,73.2,4.2,3,63.9,62.7,50.6,49.1,63.7,4,English
+83,Aspirant 83,SSC CGL,61.9,80.2,4.8,1,86.0,67.7,57.4,64.0,45.6,4,General Knowledge
+84,Aspirant 84,Railway,57.2,75.7,4.7,3,95.1,83.9,45.5,52.3,52.6,2,Reasoning
+85,Aspirant 85,Railway,65.1,76.3,3.1,3,98.7,64.1,62.0,66.7,47.5,4,General Knowledge
+86,Aspirant 86,Railway,64.7,70.1,6.5,1,78.8,65.8,65.6,57.4,50.9,3,General Knowledge
+87,Aspirant 87,Railway,69.1,58.2,4.6,5,84.0,64.3,55.1,49.2,50.3,3,English
+88,Aspirant 88,Banking,67.0,56.5,5.5,3,73.9,78.9,46.9,63.6,53.6,4,Reasoning
+89,Aspirant 89,UPSC,75.4,82.8,6.5,2,83.4,61.9,64.5,80.8,65.8,5,Mathematics
+90,Aspirant 90,SSC CGL,60.9,71.7,6.4,3,80.4,64.0,64.3,67.5,48.7,5,General Knowledge
+91,Aspirant 91,Banking,65.4,67.8,6.8,3,76.8,69.0,62.9,72.2,42.3,6,General Knowledge
+92,Aspirant 92,SSC CHSL,71.0,75.1,5.3,0,77.9,64.1,65.9,70.6,58.4,2,General Knowledge
+93,Aspirant 93,Railway,63.0,84.5,4.7,0,82.3,65.7,70.6,67.5,53.5,3,General Knowledge
+94,Aspirant 94,SSC CGL,74.3,77.2,5.3,2,71.9,57.8,81.8,60.1,73.4,4,Mathematics
+95,Aspirant 95,SSC CHSL,64.4,67.1,2.1,2,72.6,63.1,50.7,58.7,62.0,7,Reasoning
+96,Aspirant 96,Railway,71.0,89.7,2.6,2,99.9,50.4,69.0,69.5,72.6,4,Mathematics
+97,Aspirant 97,SSC CHSL,65.9,94.0,2.9,3,100.0,62.9,58.1,74.0,48.6,4,General Knowledge
+98,Aspirant 98,SSC CGL,58.6,80.9,3.5,2,59.1,70.7,49.3,66.3,58.8,2,Reasoning
+99,Aspirant 99,SSC CGL,81.6,86.7,6.3,6,58.4,75.3,70.5,66.1,70.7,9,English
+100,Aspirant 100,Railway,68.4,89.9,3.7,5,62.6,58.4,53.9,73.2,64.3,5,Reasoning
+101,Aspirant 101,SSC CHSL,67.6,88.6,4.7,2,74.6,59.0,68.2,70.6,56.3,6,General Knowledge
+102,Aspirant 102,SSC CHSL,76.2,82.4,8.1,1,88.5,79.4,72.2,74.3,77.3,2,Reasoning
+103,Aspirant 103,Banking,63.5,82.2,4.8,2,84.3,61.9,52.4,66.3,57.4,8,Reasoning
+104,Aspirant 104,UPSC,78.4,81.2,7.0,3,78.4,78.1,85.5,69.2,63.7,5,General Knowledge
+105,Aspirant 105,Railway,53.7,61.8,3.6,1,83.4,44.8,50.3,63.0,33.0,4,General Knowledge
+106,Aspirant 106,SSC CGL,72.2,83.4,5.1,6,66.3,76.1,56.1,59.7,64.4,1,Reasoning
+107,Aspirant 107,UPSC,56.1,58.7,3.6,6,72.6,55.9,59.2,48.6,43.4,6,General Knowledge
+108,Aspirant 108,Railway,56.6,65.5,4.8,3,75.7,63.6,54.6,59.3,55.4,3,Reasoning
+109,Aspirant 109,Railway,81.7,90.6,7.2,0,53.8,92.0,85.3,89.7,68.6,2,General Knowledge
+110,Aspirant 110,Banking,54.0,85.1,2.0,5,59.7,54.3,52.2,69.0,53.1,3,Reasoning
+111,Aspirant 111,SSC CGL,70.1,92.8,6.4,4,60.3,72.3,71.9,65.6,64.9,4,General Knowledge
+112,Aspirant 112,Railway,71.3,71.7,6.0,4,86.7,64.7,68.7,76.9,63.6,5,General Knowledge
+113,Aspirant 113,Banking,65.4,61.2,4.3,4,79.4,57.1,60.5,68.0,46.6,3,General Knowledge
+114,Aspirant 114,SSC CHSL,66.1,72.1,2.6,5,84.6,54.9,59.9,49.9,35.1,4,General Knowledge
+115,Aspirant 115,SSC CGL,52.7,76.2,5.6,1,50.2,62.4,65.9,50.5,62.3,1,English
+116,Aspirant 116,SSC CGL,66.1,75.9,4.4,1,55.2,48.0,65.9,64.2,46.8,5,General Knowledge
+117,Aspirant 117,Banking,73.7,88.6,6.0,3,85.3,70.5,77.9,82.1,50.9,1,General Knowledge
+118,Aspirant 118,SSC CGL,64.2,70.7,5.5,1,37.1,69.6,65.5,76.8,45.7,3,General Knowledge
+119,Aspirant 119,Banking,75.2,79.2,8.7,4,93.1,83.6,77.5,71.9,68.6,5,General Knowledge
+120,Aspirant 120,Railway,66.4,63.1,5.0,3,50.5,71.7,49.4,73.5,50.0,9,Reasoning
+121,Aspirant 121,SSC CHSL,65.2,80.4,3.5,5,87.8,77.8,65.0,48.4,34.3,3,General Knowledge
+122,Aspirant 122,SSC CGL,66.7,75.0,5.9,1,63.6,75.9,67.4,65.9,54.0,4,General Knowledge
+123,Aspirant 123,SSC CGL,64.5,66.0,5.9,4,90.7,77.8,60.8,62.0,64.7,3,Reasoning
+124,Aspirant 124,SSC CHSL,84.9,72.2,8.2,6,100.0,84.2,83.1,81.9,58.2,3,General Knowledge
+125,Aspirant 125,Railway,73.6,72.8,7.2,1,44.2,88.0,60.9,80.4,58.4,2,General Knowledge
+126,Aspirant 126,Banking,78.3,71.8,6.2,2,85.7,84.7,78.5,74.8,66.5,6,General Knowledge
+127,Aspirant 127,Railway,86.7,96.3,8.4,2,50.7,94.9,83.8,74.6,78.8,6,English
+128,Aspirant 128,UPSC,71.8,73.8,3.1,4,82.0,63.9,59.1,66.2,59.3,4,Reasoning
+129,Aspirant 129,SSC CGL,58.5,72.1,4.2,7,73.1,60.4,57.3,66.2,27.2,4,General Knowledge
+130,Aspirant 130,Banking,59.4,49.8,3.6,4,77.8,51.5,37.9,40.3,58.0,4,Reasoning
+131,Aspirant 131,SSC CHSL,58.6,64.3,4.7,3,63.2,58.6,57.9,46.4,56.3,5,English
+132,Aspirant 132,Banking,67.2,71.8,2.7,2,86.9,60.9,57.1,65.5,70.5,5,Reasoning
+133,Aspirant 133,SSC CHSL,65.8,66.8,6.8,3,55.7,64.8,71.9,66.5,49.7,3,General Knowledge
+134,Aspirant 134,SSC CHSL,69.8,91.6,5.1,4,93.4,70.9,69.3,63.9,45.8,3,General Knowledge
+135,Aspirant 135,Banking,37.6,73.0,2.6,1,70.3,37.1,39.5,57.0,48.6,2,Mathematics
+136,Aspirant 136,Banking,64.9,90.5,3.5,2,56.4,79.5,53.8,70.5,54.8,0,Reasoning
+137,Aspirant 137,SSC CHSL,72.9,75.7,6.1,5,98.3,69.1,82.5,68.8,64.1,4,General Knowledge
+138,Aspirant 138,SSC CGL,76.2,75.4,7.2,0,75.1,78.8,64.2,61.5,70.6,6,English
+139,Aspirant 139,Banking,96.3,73.9,9.5,3,100.0,95.5,89.3,91.4,65.3,3,General Knowledge
+140,Aspirant 140,Railway,93.6,75.0,11.3,7,93.1,93.9,79.5,90.7,68.8,3,General Knowledge
+141,Aspirant 141,Banking,76.9,95.6,6.3,1,64.8,90.2,75.1,75.5,70.8,5,General Knowledge
+142,Aspirant 142,SSC CGL,45.8,47.2,3.5,2,74.8,40.6,52.6,48.6,38.9,7,General Knowledge
+143,Aspirant 143,SSC CHSL,46.0,51.0,1.2,0,77.7,61.8,35.8,48.3,33.8,1,General Knowledge
+144,Aspirant 144,Railway,81.9,68.5,6.0,2,97.4,76.7,76.2,58.3,64.7,4,English
+145,Aspirant 145,Railway,66.4,75.2,3.9,5,82.1,63.6,60.8,65.3,63.9,3,Reasoning
+146,Aspirant 146,SSC CGL,62.5,83.3,4.7,2,78.5,79.4,69.3,59.2,67.3,6,English
+147,Aspirant 147,SSC CHSL,68.9,80.7,4.3,5,73.2,56.1,61.8,65.8,54.1,2,General Knowledge
+148,Aspirant 148,SSC CHSL,65.3,70.4,5.2,1,75.3,63.1,67.6,56.5,34.8,2,General Knowledge
+149,Aspirant 149,Banking,90.0,87.2,7.6,2,94.3,92.5,88.8,70.3,64.9,7,General Knowledge
+150,Aspirant 150,SSC CGL,76.9,87.4,5.8,6,76.1,58.9,70.6,84.7,55.0,4,General Knowledge
+151,Aspirant 151,Banking,79.6,77.2,5.2,7,70.5,72.3,77.6,67.9,55.4,4,General Knowledge
+152,Aspirant 152,UPSC,65.3,86.6,3.4,4,68.1,68.2,58.5,67.6,49.5,3,General Knowledge
+153,Aspirant 153,SSC CHSL,52.3,78.3,2.2,2,68.2,72.0,60.8,45.4,49.3,5,English
+154,Aspirant 154,SSC CHSL,57.8,68.3,4.5,5,56.4,49.2,63.1,57.7,42.2,4,General Knowledge
+155,Aspirant 155,SSC CGL,71.1,83.4,5.4,2,65.5,83.7,61.1,73.7,47.8,2,General Knowledge
+156,Aspirant 156,SSC CGL,85.5,76.3,9.0,7,97.0,78.2,80.0,79.1,76.7,2,General Knowledge
+157,Aspirant 157,UPSC,66.5,75.0,5.8,8,73.1,65.9,66.9,53.2,48.5,4,General Knowledge
+158,Aspirant 158,UPSC,72.8,92.7,7.5,2,85.9,72.7,73.5,81.5,68.1,4,General Knowledge
+159,Aspirant 159,SSC CGL,48.7,45.6,4.5,3,41.3,45.3,53.6,55.4,51.7,6,Mathematics
+160,Aspirant 160,UPSC,68.2,58.0,3.1,3,84.0,55.9,51.9,62.9,52.4,3,Reasoning
+161,Aspirant 161,SSC CGL,64.1,60.8,3.6,4,73.7,46.8,53.2,51.8,53.6,4,Mathematics
+162,Aspirant 162,Banking,62.0,70.6,4.0,5,69.3,66.6,58.3,45.7,53.8,7,English
+163,Aspirant 163,Banking,79.7,71.9,9.8,3,78.5,79.1,79.0,71.2,72.6,1,English
+164,Aspirant 164,SSC CHSL,50.8,56.9,3.9,3,69.1,45.8,50.7,48.0,58.2,3,Mathematics
+165,Aspirant 165,Banking,70.7,63.2,7.2,4,46.3,66.7,68.2,72.6,60.2,7,General Knowledge
+166,Aspirant 166,Banking,61.9,64.7,3.7,5,88.9,60.1,51.0,39.2,31.7,3,General Knowledge
+167,Aspirant 167,SSC CGL,79.4,99.0,7.4,4,79.4,82.0,100.0,79.2,65.4,1,General Knowledge
+168,Aspirant 168,UPSC,81.8,96.6,6.3,5,71.6,79.3,66.9,88.3,72.8,6,Reasoning
+169,Aspirant 169,SSC CGL,65.8,70.1,5.2,3,62.5,70.9,58.7,64.7,48.3,5,General Knowledge
+170,Aspirant 170,SSC CGL,71.2,70.6,5.4,2,55.4,75.0,60.2,71.6,69.2,5,Reasoning
+171,Aspirant 171,UPSC,66.4,61.2,4.2,2,79.1,55.7,70.2,46.7,47.6,3,English
+172,Aspirant 172,SSC CHSL,67.9,52.1,6.4,4,98.6,55.5,51.0,49.5,51.0,4,English
+173,Aspirant 173,SSC CHSL,69.5,73.6,4.6,3,78.8,64.8,65.0,74.4,63.9,7,General Knowledge
+174,Aspirant 174,SSC CGL,58.1,63.0,3.0,2,56.6,57.8,54.2,56.3,44.2,3,General Knowledge
+175,Aspirant 175,SSC CGL,59.1,74.0,2.9,3,79.2,45.8,58.6,60.4,51.2,2,Mathematics
+176,Aspirant 176,SSC CGL,59.7,55.8,5.8,2,75.3,55.6,68.2,52.7,58.2,3,English
+177,Aspirant 177,SSC CHSL,74.3,65.9,8.7,2,88.1,72.1,82.0,73.4,47.9,4,General Knowledge
+178,Aspirant 178,Banking,70.0,76.8,5.8,3,84.5,68.4,64.3,60.9,55.3,3,General Knowledge
+179,Aspirant 179,SSC CHSL,67.0,79.4,5.3,2,34.2,62.9,68.1,76.9,65.1,3,Mathematics
+180,Aspirant 180,Railway,69.5,80.0,6.1,1,83.6,78.1,56.7,90.2,60.4,3,Reasoning
+181,Aspirant 181,UPSC,67.6,59.2,8.1,3,62.0,60.3,69.5,71.7,70.4,4,Mathematics
+182,Aspirant 182,SSC CHSL,64.8,85.3,5.9,8,56.1,60.8,65.5,68.2,47.1,7,General Knowledge
+183,Aspirant 183,UPSC,49.9,65.4,4.7,1,73.4,59.0,58.0,43.6,35.7,7,General Knowledge
+184,Aspirant 184,Railway,76.4,82.6,7.7,5,81.8,78.3,64.5,64.8,71.7,3,Reasoning
+185,Aspirant 185,UPSC,71.0,74.9,6.4,2,53.0,60.2,71.7,80.8,66.5,5,Mathematics
+186,Aspirant 186,Railway,71.6,58.5,8.6,4,85.9,70.0,58.5,62.3,56.4,1,General Knowledge
+187,Aspirant 187,SSC CGL,63.9,71.2,5.9,1,86.7,65.3,66.7,64.4,59.7,3,General Knowledge
+188,Aspirant 188,SSC CGL,59.0,79.4,3.1,2,76.7,57.0,50.4,67.0,58.8,0,Reasoning
+189,Aspirant 189,UPSC,68.9,82.4,2.8,5,63.9,61.3,53.2,73.2,45.2,2,General Knowledge
+190,Aspirant 190,Banking,73.7,73.3,8.8,2,62.3,75.6,84.7,74.6,57.8,0,General Knowledge
+191,Aspirant 191,UPSC,93.7,93.4,8.9,8,90.4,100.0,88.8,81.4,73.5,6,General Knowledge
+192,Aspirant 192,Railway,71.5,87.1,5.1,1,54.8,74.8,77.0,71.6,68.1,7,General Knowledge
+193,Aspirant 193,SSC CGL,67.5,71.9,4.7,1,90.9,57.5,72.7,59.5,42.9,2,General Knowledge
+194,Aspirant 194,SSC CHSL,81.2,84.0,8.4,2,73.7,83.8,73.9,75.1,65.3,3,General Knowledge
+195,Aspirant 195,UPSC,75.4,98.2,3.3,1,74.7,68.6,77.4,73.4,57.4,7,General Knowledge
+196,Aspirant 196,SSC CGL,68.7,98.5,3.7,2,52.1,79.0,58.1,73.1,64.5,0,Reasoning
+197,Aspirant 197,Railway,64.1,60.3,6.8,0,73.9,63.5,69.9,80.1,54.2,4,General Knowledge
+198,Aspirant 198,UPSC,71.1,63.9,4.7,3,84.6,67.3,55.3,63.8,45.5,3,General Knowledge
+199,Aspirant 199,SSC CGL,78.1,92.8,5.5,3,57.3,74.8,66.0,82.6,74.3,7,Reasoning
+200,Aspirant 200,SSC CGL,66.0,62.3,5.2,6,83.0,74.5,64.2,54.0,46.2,4,General Knowledge
+201,Aspirant 201,Banking,74.4,59.1,6.2,2,77.2,75.8,68.8,66.7,49.7,7,General Knowledge
+202,Aspirant 202,Railway,71.2,69.2,8.3,5,67.0,79.0,79.8,67.9,47.0,1,General Knowledge
+203,Aspirant 203,Banking,74.1,80.0,5.7,0,88.0,68.7,69.9,72.7,52.4,2,General Knowledge
+204,Aspirant 204,SSC CGL,77.7,73.8,6.8,3,45.2,77.1,70.8,75.4,64.0,3,General Knowledge
+205,Aspirant 205,SSC CGL,50.8,67.2,1.4,2,80.9,47.7,52.1,53.1,46.2,5,General Knowledge
+206,Aspirant 206,SSC CHSL,76.6,66.9,5.4,1,98.7,78.5,64.4,80.7,58.6,1,General Knowledge
+207,Aspirant 207,SSC CHSL,70.5,66.5,3.8,4,96.2,59.1,60.4,69.2,54.1,1,General Knowledge
+208,Aspirant 208,SSC CGL,76.0,64.4,3.1,6,81.5,51.7,54.7,64.7,65.4,6,Mathematics
+209,Aspirant 209,Railway,67.2,99.0,3.7,2,71.8,65.8,74.5,77.3,54.1,6,General Knowledge
+210,Aspirant 210,SSC CGL,65.8,78.6,4.8,2,67.1,57.0,53.3,79.2,41.5,4,General Knowledge
+211,Aspirant 211,Railway,73.0,85.6,7.3,2,71.8,83.6,75.2,66.6,55.5,2,General Knowledge
+212,Aspirant 212,UPSC,50.0,69.1,2.8,2,83.6,48.8,44.4,67.1,41.2,4,General Knowledge
+213,Aspirant 213,Banking,64.2,72.8,5.6,1,64.7,76.7,67.2,59.9,47.2,3,General Knowledge
+214,Aspirant 214,Banking,62.4,66.4,4.5,2,86.6,50.9,70.5,57.2,51.7,4,Mathematics
+215,Aspirant 215,SSC CGL,54.5,43.2,4.8,1,100.0,55.3,47.9,56.6,54.3,8,Reasoning
+216,Aspirant 216,Banking,75.2,58.5,7.5,1,75.1,79.7,67.4,75.0,69.3,1,Reasoning
+217,Aspirant 217,SSC CHSL,62.5,53.3,6.6,3,57.2,47.8,66.6,53.7,55.8,4,Mathematics
+218,Aspirant 218,SSC CGL,67.3,48.0,8.2,0,57.2,85.7,50.5,60.6,72.5,4,Reasoning
+219,Aspirant 219,Banking,58.4,60.7,5.2,2,86.9,58.6,55.6,61.5,47.3,3,General Knowledge
+220,Aspirant 220,SSC CGL,68.1,90.9,4.1,5,75.2,69.3,69.4,68.5,44.2,5,General Knowledge
+221,Aspirant 221,SSC CGL,68.1,74.5,5.1,4,88.3,71.0,43.9,72.1,64.8,2,Reasoning
+222,Aspirant 222,Banking,77.1,90.5,6.0,4,68.5,81.5,66.6,99.1,46.9,2,General Knowledge
+223,Aspirant 223,SSC CHSL,78.4,79.9,5.9,3,87.6,73.8,76.7,73.4,52.5,2,General Knowledge
+224,Aspirant 224,SSC CGL,69.5,84.4,3.3,3,73.8,70.7,68.6,59.9,59.2,4,General Knowledge
+225,Aspirant 225,SSC CGL,57.5,64.2,5.7,2,65.7,69.4,65.0,54.6,52.1,2,General Knowledge
+226,Aspirant 226,SSC CGL,71.7,81.3,6.0,1,70.4,86.5,76.1,69.0,58.4,2,General Knowledge
+227,Aspirant 227,Banking,82.1,83.7,10.5,2,59.2,95.5,88.1,78.3,61.6,4,General Knowledge
+228,Aspirant 228,Banking,88.8,68.1,9.3,2,100.0,96.8,80.3,78.6,63.3,7,General Knowledge
+229,Aspirant 229,SSC CGL,75.9,81.7,3.8,5,74.7,71.0,60.1,68.5,63.8,5,Reasoning
+230,Aspirant 230,Banking,73.6,81.8,4.9,4,85.0,53.8,67.0,65.2,57.7,5,Mathematics
+231,Aspirant 231,UPSC,61.1,68.4,2.6,1,68.5,75.2,48.7,70.5,39.3,4,General Knowledge
+232,Aspirant 232,Banking,58.0,61.5,4.3,1,61.3,54.1,65.3,53.5,37.3,4,General Knowledge
+233,Aspirant 233,Banking,63.1,60.8,6.1,3,72.7,77.6,73.1,62.6,45.5,2,General Knowledge
+234,Aspirant 234,Banking,82.2,76.0,7.9,2,91.4,78.4,84.2,79.0,66.4,3,General Knowledge
+235,Aspirant 235,Railway,65.0,78.9,4.0,5,68.7,72.1,59.1,71.0,57.3,5,General Knowledge
+236,Aspirant 236,UPSC,57.1,65.5,4.2,3,63.8,54.2,50.9,68.9,42.5,1,General Knowledge
+237,Aspirant 237,SSC CGL,65.8,75.3,1.2,0,78.2,56.2,59.8,58.5,26.0,3,General Knowledge
+238,Aspirant 238,SSC CGL,75.1,81.8,5.2,4,83.0,67.4,71.1,76.6,62.0,2,General Knowledge
+239,Aspirant 239,SSC CGL,64.6,82.4,3.4,3,99.0,75.1,63.5,59.8,45.9,3,General Knowledge
+240,Aspirant 240,Railway,74.9,93.6,4.4,2,81.0,73.9,64.5,78.2,66.8,4,Reasoning
+241,Aspirant 241,SSC CGL,68.7,90.3,3.7,2,85.0,73.9,68.2,74.8,50.9,5,General Knowledge
+242,Aspirant 242,UPSC,58.9,63.0,5.3,8,86.1,45.9,52.9,72.6,42.7,6,General Knowledge
+243,Aspirant 243,SSC CGL,69.7,95.2,2.0,2,59.9,60.6,65.6,54.0,56.6,0,English
+244,Aspirant 244,Banking,65.1,68.6,2.6,1,62.5,57.7,62.8,50.4,68.1,11,English
+245,Aspirant 245,SSC CGL,90.8,87.5,9.8,3,60.8,91.6,97.0,90.2,78.6,0,General Knowledge
+246,Aspirant 246,SSC CHSL,58.0,75.8,2.9,4,57.3,65.8,61.9,41.9,51.5,3,English
+247,Aspirant 247,SSC CHSL,58.2,70.1,3.3,3,87.1,54.8,46.5,62.7,52.4,8,Reasoning
+248,Aspirant 248,Railway,78.0,53.3,9.2,4,80.1,75.8,71.8,76.5,42.0,4,General Knowledge
+249,Aspirant 249,Banking,89.1,72.9,11.3,3,77.1,100.0,100.0,78.8,60.1,3,General Knowledge
+250,Aspirant 250,SSC CHSL,29.7,56.3,3.2,5,39.7,34.3,44.5,50.5,21.2,2,General Knowledge
+251,Aspirant 251,Railway,84.9,86.6,4.8,3,100.0,74.2,67.3,62.6,74.6,1,English
+252,Aspirant 252,UPSC,79.7,93.2,6.2,3,63.5,74.7,85.0,73.0,78.7,6,English
+253,Aspirant 253,Railway,77.6,65.4,9.0,2,100.0,71.6,78.7,69.9,65.2,4,General Knowledge
+254,Aspirant 254,Railway,71.0,78.6,3.5,4,55.7,64.2,77.5,58.5,54.0,3,General Knowledge
+255,Aspirant 255,Banking,60.4,66.3,5.0,1,64.6,73.0,55.6,57.4,38.1,2,General Knowledge
+256,Aspirant 256,UPSC,70.7,67.5,7.1,4,45.2,80.3,61.6,67.0,55.8,1,General Knowledge
+257,Aspirant 257,Banking,76.8,84.3,6.4,2,81.1,74.0,81.0,71.7,78.3,1,English
+258,Aspirant 258,UPSC,65.8,74.5,4.7,8,60.6,71.9,54.4,78.1,55.5,11,Reasoning
+259,Aspirant 259,Railway,73.9,95.9,5.2,3,61.0,81.3,71.3,72.2,58.4,2,General Knowledge
+260,Aspirant 260,SSC CGL,59.2,69.2,2.8,3,56.8,54.7,53.6,59.9,31.8,1,General Knowledge
+261,Aspirant 261,SSC CGL,70.7,87.0,5.0,2,86.9,64.9,75.8,66.8,72.1,4,Mathematics
+262,Aspirant 262,Railway,64.2,76.2,5.0,3,86.0,61.6,68.8,62.4,55.1,3,General Knowledge
+263,Aspirant 263,Banking,76.4,84.5,6.0,2,100.0,80.3,74.3,60.7,45.5,2,General Knowledge
+264,Aspirant 264,Banking,55.0,69.6,4.4,2,66.4,61.6,57.0,51.2,43.4,7,General Knowledge
+265,Aspirant 265,UPSC,69.4,74.4,6.4,8,79.1,63.3,77.2,61.2,47.0,1,General Knowledge
+266,Aspirant 266,Banking,72.4,73.6,7.5,1,57.9,62.3,100.0,73.7,59.8,8,General Knowledge
+267,Aspirant 267,SSC CHSL,70.6,65.0,5.8,4,71.3,72.6,67.8,71.8,55.4,1,General Knowledge
+268,Aspirant 268,Banking,65.6,82.9,6.2,8,68.7,69.4,71.9,60.0,56.6,4,General Knowledge
+269,Aspirant 269,SSC CGL,67.1,82.8,5.6,1,82.5,74.0,60.0,67.0,66.6,4,Reasoning
+270,Aspirant 270,Banking,71.0,82.1,5.5,1,90.2,80.7,64.0,60.7,59.8,3,General Knowledge
+271,Aspirant 271,UPSC,73.6,93.4,4.1,6,89.9,58.6,66.3,69.0,69.4,4,Mathematics
+272,Aspirant 272,SSC CGL,79.2,92.4,6.1,3,64.2,76.4,70.7,83.6,61.2,4,General Knowledge
+273,Aspirant 273,Railway,80.2,70.5,5.3,4,90.0,64.5,63.2,61.9,81.7,6,English
+274,Aspirant 274,Railway,90.1,79.5,9.7,2,75.4,89.7,94.6,80.6,63.6,6,General Knowledge
+275,Aspirant 275,SSC CGL,81.5,67.5,8.6,1,71.5,87.9,82.5,83.3,53.3,5,General Knowledge
+276,Aspirant 276,Railway,65.0,75.3,6.3,3,66.1,60.9,67.6,73.0,49.4,2,General Knowledge
+277,Aspirant 277,Railway,55.0,67.8,4.0,2,68.2,64.3,49.3,55.0,48.2,5,General Knowledge
+278,Aspirant 278,Banking,73.2,94.4,3.3,4,100.0,74.5,74.8,70.1,42.7,3,General Knowledge
+279,Aspirant 279,SSC CGL,76.1,79.4,7.9,0,80.3,77.9,75.5,70.1,66.8,4,General Knowledge
+280,Aspirant 280,SSC CHSL,66.2,72.4,6.0,3,78.4,68.2,54.4,70.7,39.6,3,General Knowledge
+281,Aspirant 281,Banking,81.2,89.3,6.5,3,72.3,80.6,79.7,79.5,65.7,4,General Knowledge
+282,Aspirant 282,SSC CGL,49.3,49.0,2.0,3,100.0,47.9,50.8,37.6,26.0,3,General Knowledge
+283,Aspirant 283,SSC CHSL,68.0,50.8,7.4,4,94.3,72.0,46.2,64.3,48.9,3,Reasoning
+284,Aspirant 284,UPSC,78.0,84.6,6.4,2,65.9,79.7,66.8,72.9,67.7,7,Reasoning
+285,Aspirant 285,Railway,67.1,75.7,3.3,2,72.2,51.8,57.5,65.3,72.0,2,Mathematics
+286,Aspirant 286,Railway,67.9,78.0,4.6,2,73.0,73.6,68.9,71.9,45.7,5,General Knowledge
+287,Aspirant 287,UPSC,64.7,59.1,6.0,5,78.0,74.0,57.8,65.8,50.5,5,General Knowledge
+288,Aspirant 288,SSC CGL,59.6,74.7,5.6,1,66.2,70.0,60.2,65.4,50.1,4,General Knowledge
+289,Aspirant 289,SSC CGL,68.9,99.0,4.9,1,82.1,62.3,77.9,81.9,56.1,2,General Knowledge
+290,Aspirant 290,Banking,72.1,84.9,5.3,5,96.3,70.0,65.5,64.7,53.2,4,General Knowledge
+291,Aspirant 291,SSC CHSL,67.9,77.0,5.0,2,57.6,68.5,68.6,57.6,63.4,4,English
+292,Aspirant 292,SSC CGL,51.4,69.7,5.8,4,60.2,58.4,57.0,43.8,50.9,3,English
+293,Aspirant 293,Railway,71.8,70.3,8.4,1,69.2,75.3,64.6,73.1,82.3,5,Reasoning
+294,Aspirant 294,SSC CGL,44.9,49.4,1.0,3,69.9,30.0,45.6,38.8,39.5,2,Mathematics
+295,Aspirant 295,Banking,65.4,78.1,5.0,1,100.0,72.2,66.9,70.0,47.3,4,General Knowledge
+296,Aspirant 296,Banking,76.1,85.1,5.9,5,90.0,74.7,77.4,58.8,57.9,7,General Knowledge
+297,Aspirant 297,Banking,60.4,56.1,6.1,7,89.2,50.9,56.9,57.0,43.8,3,General Knowledge
+298,Aspirant 298,SSC CHSL,59.3,67.1,4.8,0,72.3,65.5,54.7,65.6,59.0,5,Reasoning
+299,Aspirant 299,SSC CGL,49.4,61.1,2.0,1,72.0,48.9,57.7,44.8,27.9,4,General Knowledge
+300,Aspirant 300,UPSC,60.9,63.4,6.2,1,55.7,71.1,53.1,67.6,41.9,4,General Knowledge
+301,Aspirant 301,UPSC,76.0,75.6,9.0,3,86.9,79.3,87.0,73.5,60.1,3,General Knowledge
+302,Aspirant 302,Banking,51.6,50.0,2.4,2,82.9,40.7,54.6,48.5,45.6,3,Mathematics
+303,Aspirant 303,SSC CGL,81.7,82.4,7.2,2,94.0,71.5,80.5,79.3,74.6,2,Mathematics
+304,Aspirant 304,Banking,68.2,84.0,4.8,4,73.0,64.3,61.9,75.7,70.5,8,Reasoning
+305,Aspirant 305,SSC CHSL,59.8,72.0,5.4,3,74.0,67.0,58.5,66.6,59.9,7,Reasoning
+306,Aspirant 306,SSC CGL,43.2,45.2,3.4,1,78.4,50.6,45.6,43.9,39.5,2,General Knowledge
+307,Aspirant 307,SSC CGL,59.1,63.0,4.8,2,88.5,59.7,49.7,57.4,57.5,4,Reasoning
+308,Aspirant 308,SSC CGL,69.1,89.8,8.1,2,55.4,80.4,73.7,85.1,58.2,4,General Knowledge
+309,Aspirant 309,SSC CHSL,57.5,41.7,6.7,5,86.3,58.6,61.8,50.3,30.6,3,General Knowledge
+310,Aspirant 310,SSC CHSL,89.4,70.8,9.0,2,75.7,100.0,80.9,74.3,67.6,0,General Knowledge
+311,Aspirant 311,Railway,59.4,60.8,7.9,5,61.2,66.7,61.4,65.7,48.2,8,General Knowledge
+312,Aspirant 312,Banking,68.4,84.7,6.4,1,46.8,70.8,77.3,73.1,61.8,2,General Knowledge
+313,Aspirant 313,SSC CHSL,88.1,66.9,9.0,2,74.1,100.0,78.1,66.9,63.3,5,General Knowledge
+314,Aspirant 314,SSC CGL,76.0,79.8,6.4,1,96.3,76.9,81.3,58.9,62.8,5,English
+315,Aspirant 315,Railway,76.3,81.8,7.2,2,99.4,66.4,78.3,78.5,71.7,4,Mathematics
+316,Aspirant 316,SSC CGL,79.4,97.0,4.9,2,81.0,80.3,79.4,81.3,70.6,0,General Knowledge
+317,Aspirant 317,SSC CGL,68.7,72.6,5.6,3,100.0,60.5,68.5,54.2,57.6,3,English
+318,Aspirant 318,Banking,78.9,79.5,4.1,7,75.4,71.5,69.4,67.9,50.7,3,General Knowledge
+319,Aspirant 319,Railway,64.8,57.2,7.5,1,89.3,68.3,57.0,73.5,55.9,4,General Knowledge
+320,Aspirant 320,Railway,59.4,89.3,3.1,1,69.7,60.1,61.9,70.6,50.4,3,General Knowledge
+321,Aspirant 321,SSC CHSL,64.3,65.9,7.1,1,68.8,84.3,67.6,65.3,55.4,4,General Knowledge
+322,Aspirant 322,SSC CHSL,68.4,68.3,5.1,3,66.5,68.8,60.1,57.0,76.6,4,English
+323,Aspirant 323,SSC CHSL,68.0,74.7,7.8,1,47.2,85.1,76.8,74.3,63.8,8,General Knowledge
+324,Aspirant 324,Banking,70.2,56.2,7.0,4,94.0,71.1,68.3,65.8,57.3,4,General Knowledge
+325,Aspirant 325,SSC CHSL,74.7,77.7,9.1,4,67.0,80.0,82.1,79.2,60.1,2,General Knowledge
+326,Aspirant 326,SSC CHSL,83.9,86.6,7.0,5,64.8,83.2,74.2,75.0,73.7,1,General Knowledge
+327,Aspirant 327,SSC CGL,56.0,78.5,2.4,1,59.5,66.7,51.1,52.5,56.9,4,Reasoning
+328,Aspirant 328,UPSC,65.4,55.9,5.4,1,73.1,62.2,65.8,62.4,56.1,2,General Knowledge
+329,Aspirant 329,SSC CGL,63.9,73.5,3.2,5,100.0,72.9,59.6,63.7,52.1,2,General Knowledge
+330,Aspirant 330,SSC CGL,72.5,83.9,4.5,2,100.0,74.2,58.5,69.6,66.6,2,Reasoning
+331,Aspirant 331,UPSC,63.3,52.5,8.5,1,52.7,74.1,66.3,67.6,67.1,2,Reasoning
+332,Aspirant 332,Railway,68.2,62.1,6.8,6,71.0,70.9,53.2,77.6,57.5,3,Reasoning
+333,Aspirant 333,Banking,74.4,85.5,4.1,3,61.5,67.4,65.1,63.3,55.9,2,General Knowledge
+334,Aspirant 334,Banking,66.8,78.2,3.5,0,89.8,51.4,58.6,72.1,60.7,3,Mathematics
+335,Aspirant 335,SSC CGL,65.4,79.9,5.6,2,80.0,69.6,63.9,64.5,50.4,5,General Knowledge
+336,Aspirant 336,Railway,84.9,97.3,3.1,4,67.1,68.2,76.9,77.4,52.3,2,General Knowledge
+337,Aspirant 337,SSC CGL,60.7,80.6,4.2,2,77.0,61.7,55.2,74.6,54.8,7,General Knowledge
+338,Aspirant 338,UPSC,76.7,82.9,6.1,5,69.3,76.1,75.8,70.2,45.3,1,General Knowledge
+339,Aspirant 339,SSC CGL,84.5,99.0,7.8,0,98.6,86.0,98.2,95.1,78.6,7,General Knowledge
+340,Aspirant 340,Banking,71.5,72.4,6.7,1,83.7,78.3,76.5,73.0,49.9,9,General Knowledge
+341,Aspirant 341,Banking,46.6,65.4,1.0,3,85.4,52.2,46.1,44.8,37.5,5,General Knowledge
+342,Aspirant 342,SSC CGL,67.3,80.1,6.1,4,38.7,73.8,61.8,68.5,58.0,5,General Knowledge
+343,Aspirant 343,SSC CHSL,67.0,80.3,5.6,3,75.1,59.6,58.6,77.7,59.1,4,Reasoning
+344,Aspirant 344,Railway,73.2,68.7,6.3,3,100.0,83.6,63.3,73.6,53.1,5,General Knowledge
+345,Aspirant 345,SSC CGL,75.0,62.6,8.7,1,94.6,75.6,67.4,64.0,59.3,5,General Knowledge
+346,Aspirant 346,UPSC,57.7,99.0,1.4,3,50.1,59.6,55.5,64.5,54.6,6,General Knowledge
+347,Aspirant 347,SSC CHSL,62.7,78.9,4.3,0,71.6,62.1,60.7,67.0,50.9,4,General Knowledge
+348,Aspirant 348,Banking,70.4,66.2,6.7,7,59.2,66.1,65.9,63.7,49.3,5,General Knowledge
+349,Aspirant 349,Banking,69.0,86.0,2.3,4,100.0,71.7,62.1,79.3,62.3,2,Reasoning
+350,Aspirant 350,SSC CHSL,71.1,73.7,8.5,3,79.4,90.9,67.1,76.9,44.6,4,General Knowledge
+351,Aspirant 351,Banking,67.7,72.0,6.2,3,65.3,73.6,62.3,67.7,55.3,2,General Knowledge
+352,Aspirant 352,Railway,77.6,81.7,7.2,2,76.5,76.5,73.1,83.2,59.0,1,General Knowledge
+353,Aspirant 353,Banking,65.4,59.5,4.4,6,39.5,63.4,54.6,55.6,51.8,5,General Knowledge
+354,Aspirant 354,Banking,73.4,79.2,7.1,2,60.8,76.7,85.8,80.6,49.0,8,General Knowledge
+355,Aspirant 355,Banking,77.0,98.0,7.6,2,76.5,83.2,83.5,70.8,65.8,4,General Knowledge
+356,Aspirant 356,SSC CHSL,65.5,80.6,6.0,2,87.8,74.9,58.3,67.9,58.9,1,Reasoning
+357,Aspirant 357,SSC CGL,68.4,70.5,6.0,1,48.8,65.1,68.7,74.3,65.7,1,Mathematics
+358,Aspirant 358,SSC CGL,71.8,68.9,6.0,5,70.7,70.1,69.0,77.4,58.5,7,General Knowledge
+359,Aspirant 359,Banking,57.4,70.1,3.8,1,90.1,61.4,57.1,55.3,39.8,5,General Knowledge
+360,Aspirant 360,UPSC,64.1,72.0,5.2,7,55.7,70.8,55.1,59.1,50.3,4,General Knowledge
+361,Aspirant 361,SSC CGL,72.6,70.5,5.2,3,79.2,60.5,75.3,68.7,62.1,3,Mathematics
+362,Aspirant 362,Banking,67.9,86.0,6.3,2,76.9,81.0,65.2,69.7,51.8,7,General Knowledge
+363,Aspirant 363,SSC CGL,62.9,54.2,7.5,0,100.0,61.7,69.5,62.8,53.1,2,General Knowledge
+364,Aspirant 364,Banking,69.0,85.3,3.4,5,72.8,58.9,63.7,71.8,55.0,5,General Knowledge
+365,Aspirant 365,Railway,52.1,70.4,5.2,3,73.6,61.2,67.2,60.9,50.6,5,General Knowledge
+366,Aspirant 366,Railway,77.9,79.5,8.5,0,88.0,73.2,89.9,63.8,89.9,4,English
+367,Aspirant 367,Railway,54.1,61.5,4.0,4,57.4,65.7,59.3,48.7,44.0,6,General Knowledge
+368,Aspirant 368,Railway,71.3,90.9,3.9,3,72.9,59.7,62.3,69.3,62.4,6,Mathematics
+369,Aspirant 369,SSC CGL,69.4,89.9,5.9,4,69.6,69.5,80.6,61.4,56.1,4,General Knowledge
+370,Aspirant 370,Banking,77.5,86.5,7.2,4,74.1,89.1,71.7,74.7,69.8,2,General Knowledge
+371,Aspirant 371,SSC CGL,64.3,56.8,5.5,6,87.9,57.3,60.0,50.4,57.6,6,English
+372,Aspirant 372,UPSC,79.7,84.9,8.2,7,83.8,81.0,69.9,90.4,61.6,4,General Knowledge
+373,Aspirant 373,Railway,71.4,79.9,7.2,3,65.5,68.7,66.3,89.3,62.1,8,General Knowledge
+374,Aspirant 374,SSC CGL,66.8,55.7,7.2,4,77.9,75.0,64.7,57.0,45.6,6,General Knowledge
+375,Aspirant 375,SSC CGL,74.1,74.7,6.6,5,96.9,79.3,72.1,72.2,48.8,8,General Knowledge
+376,Aspirant 376,SSC CHSL,82.1,79.4,10.2,6,64.4,94.5,72.0,75.6,79.2,2,Reasoning
+377,Aspirant 377,UPSC,69.2,81.7,5.1,7,78.0,73.3,70.4,66.8,53.0,2,General Knowledge
+378,Aspirant 378,SSC CGL,50.1,77.1,1.5,4,73.3,53.6,46.8,69.7,25.6,9,General Knowledge
+379,Aspirant 379,Banking,82.7,78.5,8.7,3,75.1,78.1,87.2,74.5,81.7,5,English
+380,Aspirant 380,SSC CHSL,66.5,92.7,4.6,3,53.2,64.3,66.9,70.0,53.6,7,General Knowledge
+381,Aspirant 381,Banking,66.5,89.7,5.7,0,95.8,84.5,64.2,67.2,60.2,1,General Knowledge
+382,Aspirant 382,Banking,72.5,40.6,8.1,3,65.2,72.7,62.3,68.9,65.0,6,Reasoning
+383,Aspirant 383,SSC CGL,53.5,71.2,2.3,2,90.4,48.6,46.7,34.1,45.8,5,English
+384,Aspirant 384,Railway,65.5,73.0,3.0,4,67.3,57.9,65.1,56.5,48.0,4,General Knowledge
+385,Aspirant 385,SSC CGL,50.1,54.0,2.3,4,67.2,45.7,46.6,49.7,29.7,4,General Knowledge
+386,Aspirant 386,Railway,63.4,76.1,3.9,5,93.0,53.2,59.5,58.7,38.2,5,General Knowledge
+387,Aspirant 387,SSC CGL,90.8,90.0,6.4,6,89.9,78.5,78.7,82.0,62.8,1,General Knowledge
+388,Aspirant 388,Banking,68.1,62.0,6.5,6,78.9,64.4,57.3,73.4,57.5,11,Reasoning
+389,Aspirant 389,SSC CHSL,61.9,79.0,6.1,2,86.7,64.4,60.3,60.8,62.2,4,Reasoning
+390,Aspirant 390,Banking,48.8,64.0,2.7,2,72.0,41.4,54.6,69.8,41.1,6,General Knowledge
+391,Aspirant 391,SSC CGL,53.1,66.9,1.0,4,75.9,34.9,39.2,41.6,42.4,5,Mathematics
+392,Aspirant 392,Banking,79.7,92.7,5.6,7,66.7,71.9,65.1,83.8,46.8,7,General Knowledge
+393,Aspirant 393,SSC CGL,64.2,68.5,4.6,4,88.7,61.7,66.0,63.3,56.0,6,General Knowledge
+394,Aspirant 394,SSC CHSL,66.1,80.5,6.4,1,66.3,66.8,74.7,68.6,62.2,5,General Knowledge
+395,Aspirant 395,Railway,70.1,52.5,6.9,6,96.8,71.2,53.3,59.5,69.4,3,Reasoning
+396,Aspirant 396,SSC CHSL,79.9,97.3,5.8,3,71.6,76.7,70.9,76.9,65.6,3,General Knowledge
+397,Aspirant 397,Banking,66.5,82.2,7.0,1,76.3,81.4,67.4,75.9,54.4,9,General Knowledge
+398,Aspirant 398,Banking,62.0,72.8,6.0,1,86.6,68.0,79.1,61.5,56.5,3,General Knowledge
+399,Aspirant 399,SSC CHSL,83.3,81.9,6.6,5,76.3,68.8,78.6,71.6,58.9,3,General Knowledge
+400,Aspirant 400,Railway,57.7,58.1,4.1,2,71.8,57.6,51.5,51.3,50.7,4,General Knowledge
+401,Aspirant 401,SSC CHSL,72.1,89.2,5.1,5,75.6,61.5,73.8,63.5,61.0,2,General Knowledge
+402,Aspirant 402,UPSC,64.7,71.1,5.9,4,88.5,72.8,56.2,61.2,44.7,4,General Knowledge
+403,Aspirant 403,Railway,65.5,72.6,7.1,3,66.7,66.3,65.7,62.9,44.9,5,General Knowledge
+404,Aspirant 404,SSC CHSL,58.0,69.1,4.7,1,74.2,70.3,61.4,59.9,54.7,6,General Knowledge
+405,Aspirant 405,SSC CHSL,69.5,68.0,6.5,4,76.1,67.1,69.8,70.4,68.9,5,Mathematics
+406,Aspirant 406,Banking,71.1,83.3,5.0,0,88.1,77.7,66.5,70.2,59.0,3,General Knowledge
+407,Aspirant 407,Railway,61.2,78.1,5.3,2,74.6,59.6,68.0,81.9,64.5,4,Mathematics
+408,Aspirant 408,SSC CGL,74.6,82.8,7.2,3,100.0,72.4,75.2,59.8,72.8,6,English
+409,Aspirant 409,SSC CGL,56.5,74.9,1.5,3,73.8,55.3,50.6,59.4,48.9,9,General Knowledge
+410,Aspirant 410,SSC CGL,60.8,81.2,2.9,2,72.7,69.4,56.9,62.6,45.0,6,General Knowledge
+411,Aspirant 411,Railway,59.4,70.0,2.5,3,73.6,67.8,50.4,62.7,48.9,6,General Knowledge
+412,Aspirant 412,Railway,61.8,99.0,1.0,4,57.6,59.0,60.7,69.4,65.0,10,Mathematics
+413,Aspirant 413,SSC CGL,53.4,56.2,4.1,2,61.5,70.8,56.6,54.8,50.8,6,General Knowledge
+414,Aspirant 414,Banking,78.9,90.1,7.0,3,68.6,77.2,78.1,78.8,72.6,5,General Knowledge
+415,Aspirant 415,Railway,71.5,91.4,4.9,4,91.9,80.4,61.6,67.1,56.9,2,General Knowledge
+416,Aspirant 416,UPSC,56.5,64.8,5.9,2,75.5,58.7,56.3,68.7,51.9,5,General Knowledge
+417,Aspirant 417,SSC CGL,81.1,99.0,7.7,3,69.2,88.8,85.4,70.0,69.8,3,General Knowledge
+418,Aspirant 418,SSC CHSL,78.0,86.9,8.2,1,93.2,64.5,90.0,85.2,67.2,8,Mathematics
+419,Aspirant 419,SSC CHSL,73.1,86.7,5.4,4,97.7,63.0,70.9,71.6,71.1,8,Mathematics
+420,Aspirant 420,Banking,63.9,75.3,8.2,2,93.6,82.9,72.4,71.7,42.2,3,General Knowledge
+421,Aspirant 421,SSC CGL,67.0,72.4,5.7,3,64.1,57.6,67.0,65.3,56.3,4,General Knowledge
+422,Aspirant 422,SSC CGL,52.9,72.5,3.8,0,69.1,64.0,50.9,60.5,50.6,1,General Knowledge
+423,Aspirant 423,Railway,73.2,79.7,4.3,4,100.0,72.3,72.5,75.0,42.9,6,General Knowledge
+424,Aspirant 424,Banking,65.7,91.8,2.5,1,79.4,58.1,62.9,88.4,61.3,4,Mathematics
+425,Aspirant 425,SSC CGL,60.7,77.2,3.7,5,72.3,54.1,55.6,71.8,46.3,3,General Knowledge
+426,Aspirant 426,SSC CHSL,70.3,64.1,4.8,9,86.1,57.8,58.0,57.1,47.5,3,General Knowledge
+427,Aspirant 427,SSC CGL,83.6,84.9,7.1,6,90.1,70.4,71.4,80.2,80.8,1,Mathematics
+428,Aspirant 428,SSC CHSL,92.2,86.1,8.9,5,68.0,84.9,91.0,86.1,78.2,5,General Knowledge
+429,Aspirant 429,SSC CHSL,65.5,82.9,2.7,5,79.1,60.6,57.5,56.2,57.6,0,English
+430,Aspirant 430,SSC CGL,75.1,83.9,6.3,3,89.0,72.1,73.0,64.4,65.2,4,English
+431,Aspirant 431,SSC CGL,56.2,71.7,3.4,3,59.8,72.1,61.2,59.8,48.5,2,General Knowledge
+432,Aspirant 432,UPSC,66.3,63.9,6.4,1,76.2,62.2,59.5,71.1,72.6,5,Reasoning
+433,Aspirant 433,UPSC,64.5,64.6,5.2,4,60.4,74.5,62.1,51.1,59.1,5,English
+434,Aspirant 434,SSC CGL,50.4,55.4,1.8,3,62.2,38.3,47.3,44.2,33.3,8,General Knowledge
+435,Aspirant 435,Banking,66.9,77.8,7.4,2,68.1,77.4,62.6,77.8,49.7,4,General Knowledge
+436,Aspirant 436,SSC CGL,68.4,74.0,4.3,1,82.7,72.6,62.9,63.9,58.2,4,General Knowledge
+437,Aspirant 437,Railway,71.0,69.7,4.4,7,71.5,71.0,59.6,72.1,51.3,6,General Knowledge
+438,Aspirant 438,Railway,49.5,39.5,3.4,4,66.9,44.1,45.8,37.4,25.3,3,General Knowledge
+439,Aspirant 439,Banking,65.0,60.0,4.2,4,76.7,62.2,55.7,74.2,51.6,7,General Knowledge
+440,Aspirant 440,Banking,76.6,88.5,6.4,4,59.9,79.9,75.8,64.6,61.3,3,General Knowledge
+441,Aspirant 441,SSC CHSL,57.6,67.0,5.1,3,82.0,59.5,70.7,48.9,57.3,4,English
+442,Aspirant 442,SSC CGL,64.4,79.3,6.2,0,91.8,77.5,61.6,70.7,63.8,7,Reasoning
+443,Aspirant 443,Banking,55.9,58.3,6.2,3,74.9,80.1,59.5,54.7,46.6,3,General Knowledge
+444,Aspirant 444,SSC CGL,87.8,92.3,8.1,3,73.2,88.5,86.1,81.3,75.1,4,General Knowledge
+445,Aspirant 445,Banking,69.0,73.3,4.8,2,81.2,69.4,66.0,64.2,49.6,1,General Knowledge
+446,Aspirant 446,SSC CHSL,60.1,78.5,2.5,0,47.6,62.9,59.8,59.0,46.4,3,General Knowledge
+447,Aspirant 447,SSC CGL,80.8,99.0,7.6,4,83.5,73.4,100.0,77.0,65.8,4,General Knowledge
+448,Aspirant 448,Banking,76.3,93.2,4.8,2,100.0,75.5,74.5,75.7,71.7,2,General Knowledge
+449,Aspirant 449,Railway,70.2,71.3,7.7,1,74.3,67.6,80.0,69.9,58.1,3,General Knowledge
+450,Aspirant 450,Banking,75.3,67.9,6.3,2,74.3,64.2,63.7,74.5,68.2,5,Reasoning
+451,Aspirant 451,Banking,81.1,71.1,5.2,5,86.4,83.0,56.3,63.7,70.4,3,Reasoning
+452,Aspirant 452,Railway,74.1,81.1,6.2,3,99.0,71.2,68.3,65.0,53.9,4,General Knowledge
+453,Aspirant 453,SSC CGL,75.7,73.7,9.4,5,89.6,77.5,83.9,66.0,39.5,7,General Knowledge
+454,Aspirant 454,Banking,86.0,70.3,9.7,3,45.8,92.6,81.5,76.1,74.7,3,General Knowledge
+455,Aspirant 455,SSC CHSL,72.3,92.6,5.6,5,83.9,67.2,75.6,65.8,60.2,5,General Knowledge
+456,Aspirant 456,SSC CGL,66.4,73.6,5.8,5,100.0,65.4,64.8,58.2,48.9,2,General Knowledge
+457,Aspirant 457,UPSC,83.9,99.0,7.7,2,84.7,95.4,80.0,86.9,65.6,2,General Knowledge
+458,Aspirant 458,SSC CHSL,54.7,76.1,3.8,3,59.8,62.2,59.0,50.6,48.9,6,General Knowledge
+459,Aspirant 459,SSC CHSL,78.9,96.4,6.2,2,79.9,66.0,81.4,87.8,77.8,3,Mathematics
+460,Aspirant 460,SSC CGL,64.7,79.3,5.4,1,58.1,73.7,72.9,70.0,59.3,7,General Knowledge
+461,Aspirant 461,UPSC,80.2,86.6,6.1,4,93.3,71.5,65.2,73.4,73.8,2,Reasoning
+462,Aspirant 462,Railway,65.0,66.3,3.8,3,62.6,70.7,61.8,51.9,53.5,2,English
+463,Aspirant 463,SSC CGL,57.8,64.8,2.3,1,77.0,47.0,46.1,59.7,41.9,6,General Knowledge
+464,Aspirant 464,Banking,51.8,80.5,1.4,2,64.0,62.2,56.8,58.1,44.8,4,General Knowledge
+465,Aspirant 465,SSC CGL,73.5,86.9,3.3,0,68.3,77.8,61.2,61.2,60.5,3,General Knowledge
+466,Aspirant 466,Railway,62.8,75.5,4.6,1,96.8,58.0,73.8,66.5,61.8,4,Mathematics
+467,Aspirant 467,Banking,57.4,59.6,4.9,6,77.4,58.9,54.9,47.8,58.3,4,English
+468,Aspirant 468,SSC CGL,70.1,58.7,9.4,4,68.2,81.3,74.5,60.4,57.9,2,General Knowledge
+469,Aspirant 469,Banking,72.3,57.9,7.7,5,60.0,64.2,71.2,58.9,57.2,8,General Knowledge
+470,Aspirant 470,UPSC,53.6,53.8,3.6,2,49.8,55.4,44.9,56.0,49.2,4,Reasoning
+471,Aspirant 471,SSC CHSL,66.8,76.3,6.2,3,58.5,69.7,68.2,69.9,55.3,5,General Knowledge
+472,Aspirant 472,SSC CGL,68.3,88.5,4.7,6,77.6,67.8,66.2,77.9,49.3,3,General Knowledge
+473,Aspirant 473,UPSC,59.6,74.8,4.9,4,89.7,66.2,60.0,59.2,47.7,3,General Knowledge
+474,Aspirant 474,SSC CGL,64.6,47.9,5.9,4,68.2,60.9,53.8,61.7,45.3,1,General Knowledge
+475,Aspirant 475,SSC CHSL,80.5,72.7,6.7,4,98.0,73.6,76.9,69.0,64.6,4,General Knowledge
+476,Aspirant 476,Banking,69.5,73.0,4.8,4,66.0,60.0,58.4,58.0,65.3,7,English
+477,Aspirant 477,SSC CGL,81.0,99.0,7.6,2,72.7,80.6,86.2,85.6,58.4,3,General Knowledge
+478,Aspirant 478,SSC CGL,41.9,57.5,3.2,2,60.9,52.0,53.3,53.5,38.9,7,General Knowledge
+479,Aspirant 479,SSC CGL,58.2,70.3,5.5,2,89.9,66.2,54.2,61.1,51.5,6,General Knowledge
+480,Aspirant 480,SSC CGL,94.6,95.5,10.7,1,100.0,92.7,95.4,90.5,84.2,6,General Knowledge
+481,Aspirant 481,Banking,63.6,80.4,5.9,2,51.3,74.3,59.3,69.8,54.7,4,General Knowledge
+482,Aspirant 482,Railway,72.1,81.8,8.4,2,71.2,67.7,82.9,77.2,62.4,2,General Knowledge
+483,Aspirant 483,SSC CGL,63.6,76.4,5.7,6,93.7,63.7,63.4,65.6,44.8,7,General Knowledge
+484,Aspirant 484,Railway,74.2,79.0,6.7,4,55.7,72.2,71.5,63.2,65.3,2,English
+485,Aspirant 485,SSC CHSL,68.0,84.3,5.4,1,83.9,64.3,59.9,71.4,58.2,10,General Knowledge
+486,Aspirant 486,SSC CGL,69.0,65.3,5.2,3,93.1,76.7,61.9,57.1,46.3,3,General Knowledge
+487,Aspirant 487,Banking,63.7,85.5,3.9,2,77.1,65.7,70.6,60.0,54.0,1,General Knowledge
+488,Aspirant 488,SSC CGL,66.7,58.5,6.4,2,83.7,67.5,57.0,61.6,62.8,1,Reasoning
+489,Aspirant 489,Banking,58.0,78.9,3.8,2,100.0,58.9,57.0,69.3,44.6,3,General Knowledge
+490,Aspirant 490,SSC CHSL,72.6,77.1,6.8,1,100.0,74.1,74.3,73.2,53.0,2,General Knowledge
+491,Aspirant 491,Banking,61.2,67.6,7.7,2,75.1,64.7,74.0,66.9,70.5,5,Mathematics
+492,Aspirant 492,UPSC,56.3,74.7,6.2,1,68.5,69.6,51.0,65.2,58.8,4,Reasoning
+493,Aspirant 493,SSC CGL,65.2,67.5,4.9,3,63.1,55.7,74.9,67.2,58.3,4,Mathematics
+494,Aspirant 494,UPSC,76.8,62.1,6.4,5,89.7,65.1,67.7,48.0,57.6,3,English
+495,Aspirant 495,SSC CGL,51.5,70.8,4.9,1,56.8,43.9,66.9,69.6,53.1,3,Mathematics
+496,Aspirant 496,SSC CGL,56.7,61.8,7.4,1,72.5,62.2,66.4,54.3,53.2,5,General Knowledge
+497,Aspirant 497,SSC CGL,57.3,78.9,1.8,1,77.4,66.5,41.3,48.7,56.2,7,Reasoning
+498,Aspirant 498,Railway,71.4,61.2,4.8,2,69.0,67.3,62.8,56.3,60.1,4,English
+499,Aspirant 499,Banking,67.2,83.5,1.5,3,79.9,65.8,51.0,74.8,59.4,9,Reasoning
+500,Aspirant 500,UPSC,63.1,60.8,2.5,2,100.0,62.4,53.7,65.1,33.1,4,General Knowledge
+501,Aspirant 501,Railway,75.9,68.2,8.2,2,74.3,82.1,71.1,77.2,72.5,3,Reasoning
+502,Aspirant 502,SSC CHSL,67.0,67.5,7.3,2,69.9,69.2,70.9,71.9,55.0,7,General Knowledge
+503,Aspirant 503,UPSC,63.9,90.9,4.1,3,90.2,59.9,61.5,56.8,52.1,3,General Knowledge
+504,Aspirant 504,UPSC,61.4,79.0,2.5,2,79.4,66.8,62.8,61.7,49.0,6,General Knowledge
+505,Aspirant 505,Railway,57.9,72.5,1.0,3,96.2,49.9,40.7,50.0,51.8,7,Reasoning
+506,Aspirant 506,Banking,72.0,81.0,4.4,6,78.3,85.9,79.9,61.0,60.8,5,General Knowledge
+507,Aspirant 507,Railway,79.2,49.7,10.3,2,72.5,75.7,88.6,71.8,56.8,2,General Knowledge
+508,Aspirant 508,SSC CGL,76.1,74.5,6.4,3,51.0,87.5,80.1,66.4,66.1,5,General Knowledge
+509,Aspirant 509,UPSC,73.4,99.0,4.4,3,53.3,71.0,79.9,80.0,63.9,2,General Knowledge
+510,Aspirant 510,UPSC,61.1,76.6,6.4,3,50.3,83.1,68.9,57.0,54.2,3,General Knowledge
+511,Aspirant 511,Banking,61.1,75.8,2.4,4,81.3,69.7,63.4,59.6,42.7,3,General Knowledge
+512,Aspirant 512,SSC CGL,70.5,81.6,4.9,5,56.9,60.0,65.5,62.2,61.1,4,Mathematics
+513,Aspirant 513,SSC CGL,69.8,85.7,5.7,4,93.6,68.9,59.6,69.4,60.2,6,Reasoning
+514,Aspirant 514,UPSC,59.3,51.0,5.3,3,76.4,50.8,66.5,59.4,34.7,6,General Knowledge
+515,Aspirant 515,Railway,61.8,54.8,7.1,3,72.6,57.7,71.6,56.0,60.7,4,English
+516,Aspirant 516,Railway,69.7,77.5,6.2,2,64.2,77.3,68.9,71.5,54.9,6,General Knowledge
+517,Aspirant 517,UPSC,62.2,66.4,6.8,0,84.7,68.9,58.5,66.1,70.9,1,Reasoning
+518,Aspirant 518,Banking,64.4,90.7,4.1,3,64.7,68.6,62.7,65.1,46.2,4,General Knowledge
+519,Aspirant 519,UPSC,68.5,71.2,7.3,2,62.2,78.6,57.9,67.6,58.0,4,Reasoning
+520,Aspirant 520,SSC CGL,71.2,51.8,8.8,5,92.6,58.5,75.1,66.3,49.9,2,General Knowledge
+521,Aspirant 521,SSC CGL,49.8,59.8,3.6,1,81.0,65.6,42.1,50.6,37.3,5,General Knowledge
+522,Aspirant 522,Banking,49.1,42.0,3.7,3,72.7,46.7,48.9,49.2,35.4,5,General Knowledge
+523,Aspirant 523,SSC CHSL,79.9,72.2,8.2,2,85.0,82.3,68.2,71.9,78.1,3,Reasoning
+524,Aspirant 524,SSC CHSL,65.2,72.7,5.1,5,76.1,70.8,53.5,61.1,55.9,5,Reasoning
+525,Aspirant 525,Railway,77.3,69.9,8.3,2,81.4,88.6,75.3,84.3,54.5,9,General Knowledge
+526,Aspirant 526,SSC CGL,76.1,87.9,4.6,7,64.6,68.3,65.2,72.9,42.6,5,General Knowledge
+527,Aspirant 527,Railway,74.6,89.4,8.4,4,100.0,67.9,87.2,78.6,53.6,2,General Knowledge
+528,Aspirant 528,SSC CGL,71.6,73.0,5.8,6,67.9,69.2,57.2,68.5,51.7,4,General Knowledge
+529,Aspirant 529,Railway,57.6,49.4,6.0,6,97.8,62.9,52.5,51.4,42.6,3,General Knowledge
+530,Aspirant 530,SSC CGL,74.2,82.4,8.6,2,73.4,75.0,62.7,76.0,65.0,4,Reasoning
+531,Aspirant 531,Railway,66.8,81.7,4.8,6,87.3,69.0,50.6,65.9,36.8,3,General Knowledge
+532,Aspirant 532,Banking,62.7,78.7,3.6,2,86.3,59.1,73.1,54.8,52.3,1,General Knowledge
+533,Aspirant 533,SSC CHSL,67.3,86.8,4.6,0,92.1,58.0,81.7,72.3,67.9,4,Mathematics
+534,Aspirant 534,SSC CGL,60.9,61.0,6.4,3,64.2,72.3,64.2,60.8,68.2,9,English
+535,Aspirant 535,SSC CGL,60.6,99.0,2.4,4,91.1,59.7,58.3,65.8,40.6,4,General Knowledge
+536,Aspirant 536,SSC CHSL,68.4,63.5,6.8,2,100.0,66.2,63.8,62.5,48.3,2,General Knowledge
+537,Aspirant 537,SSC CGL,65.8,84.0,4.4,2,72.4,63.3,71.4,88.6,49.4,3,General Knowledge
+538,Aspirant 538,SSC CGL,70.4,54.8,7.8,4,76.5,80.3,62.5,61.1,56.1,0,General Knowledge
+539,Aspirant 539,Railway,42.3,63.8,1.0,6,68.7,46.0,47.4,35.8,30.1,1,General Knowledge
+540,Aspirant 540,SSC CGL,72.4,93.2,3.9,7,71.1,68.9,67.0,59.0,74.4,3,English
+541,Aspirant 541,SSC CGL,55.1,71.9,2.1,4,100.0,50.0,48.7,62.0,47.2,4,General Knowledge
+542,Aspirant 542,SSC CHSL,65.0,85.1,3.8,1,61.9,68.7,60.0,76.0,54.9,1,General Knowledge
+543,Aspirant 543,SSC CHSL,70.9,77.8,6.0,1,62.8,82.0,70.6,65.1,73.1,6,English
+544,Aspirant 544,Banking,66.3,73.7,5.1,4,98.6,71.4,57.0,74.7,54.9,6,General Knowledge
+545,Aspirant 545,Banking,73.7,91.4,5.0,2,84.7,77.5,73.4,77.8,64.9,4,General Knowledge
+546,Aspirant 546,Banking,62.3,72.2,5.2,1,100.0,70.9,60.3,64.1,48.0,2,General Knowledge
+547,Aspirant 547,Banking,51.0,53.6,5.9,3,69.7,51.3,59.9,58.1,37.2,2,General Knowledge
+548,Aspirant 548,SSC CHSL,62.7,65.4,3.5,2,77.8,49.9,64.8,59.2,42.5,3,General Knowledge
+549,Aspirant 549,SSC CGL,76.7,81.6,6.9,3,66.8,74.5,72.0,80.1,82.1,7,Reasoning
+550,Aspirant 550,Railway,66.1,79.7,6.8,2,78.0,69.3,78.5,75.7,67.2,4,General Knowledge
+551,Aspirant 551,SSC CHSL,52.8,56.2,6.3,2,51.2,56.4,48.9,57.4,54.0,2,Reasoning
+552,Aspirant 552,Railway,66.6,66.3,6.6,3,85.6,54.6,63.0,65.8,47.2,1,General Knowledge
+553,Aspirant 553,Banking,66.0,68.0,6.1,2,80.5,57.4,65.4,80.1,63.6,6,Mathematics
+554,Aspirant 554,Banking,86.3,70.6,9.6,4,75.2,81.1,91.9,78.9,52.9,5,General Knowledge
+555,Aspirant 555,Banking,51.4,58.5,5.3,1,70.5,61.1,45.1,66.3,35.8,2,General Knowledge
+556,Aspirant 556,UPSC,62.0,67.5,4.9,2,63.5,56.9,60.1,66.5,47.2,8,General Knowledge
+557,Aspirant 557,SSC CHSL,72.7,66.3,4.0,3,86.2,59.8,67.4,61.6,67.1,4,Mathematics
+558,Aspirant 558,SSC CHSL,69.1,84.3,3.4,6,59.6,59.6,56.4,66.0,71.8,3,Reasoning
+559,Aspirant 559,UPSC,60.1,84.7,3.0,1,83.2,70.4,59.2,70.6,49.8,2,General Knowledge
+560,Aspirant 560,Banking,61.1,73.3,3.7,3,100.0,59.2,61.1,66.7,45.3,3,General Knowledge
+561,Aspirant 561,SSC CHSL,72.3,70.3,5.4,3,96.8,71.8,64.9,67.1,39.7,4,General Knowledge
+562,Aspirant 562,SSC CGL,65.5,76.7,6.2,0,54.9,73.3,79.8,65.2,59.6,1,General Knowledge
+563,Aspirant 563,SSC CGL,68.8,65.2,5.6,5,68.5,54.0,65.5,66.5,54.6,6,Mathematics
+564,Aspirant 564,Railway,65.6,61.2,4.0,8,81.9,56.7,64.6,57.2,54.8,2,General Knowledge
+565,Aspirant 565,SSC CGL,68.3,63.7,7.3,3,75.0,61.6,65.2,65.8,65.0,5,Mathematics
+566,Aspirant 566,SSC CGL,65.3,67.4,7.0,4,56.4,70.7,62.9,87.3,55.7,3,General Knowledge
+567,Aspirant 567,SSC CGL,57.0,61.0,5.2,2,81.4,56.2,57.8,50.2,55.6,3,English
+568,Aspirant 568,UPSC,60.4,76.9,4.2,3,75.9,66.8,53.8,71.2,47.6,6,General Knowledge
+569,Aspirant 569,Banking,75.7,83.8,6.6,3,100.0,65.0,76.3,68.0,67.3,6,Mathematics
+570,Aspirant 570,Banking,60.1,56.0,5.9,1,72.5,63.3,57.2,61.8,45.9,3,General Knowledge
+571,Aspirant 571,UPSC,68.5,75.3,2.6,4,92.4,61.3,51.0,77.4,53.5,3,Reasoning
+572,Aspirant 572,SSC CHSL,67.0,72.4,5.4,5,58.3,74.2,67.9,59.3,58.7,4,General Knowledge
+573,Aspirant 573,Railway,60.8,79.1,6.0,2,61.6,65.6,61.1,65.4,59.9,7,General Knowledge
+574,Aspirant 574,Railway,69.9,74.8,3.7,6,86.1,61.1,64.8,62.2,59.1,5,General Knowledge
+575,Aspirant 575,SSC CHSL,59.7,57.6,5.9,7,91.2,65.2,57.2,55.6,36.9,10,General Knowledge
+576,Aspirant 576,Railway,60.5,59.9,2.6,1,62.6,63.7,58.0,59.4,34.1,5,General Knowledge
+577,Aspirant 577,UPSC,69.4,75.4,8.2,1,76.3,67.3,72.6,71.4,61.0,3,General Knowledge
+578,Aspirant 578,SSC CGL,75.7,87.3,8.0,5,56.7,75.3,83.6,83.9,54.3,4,General Knowledge
+579,Aspirant 579,SSC CGL,62.0,48.4,5.0,2,73.5,79.4,55.1,46.1,41.7,4,General Knowledge
+580,Aspirant 580,Railway,67.7,79.1,6.2,0,87.7,70.3,75.0,58.4,56.4,6,General Knowledge
+581,Aspirant 581,SSC CHSL,48.7,89.3,1.0,0,69.9,40.1,56.2,58.9,62.3,8,Mathematics
+582,Aspirant 582,Banking,50.3,73.2,3.2,3,72.5,53.8,45.4,49.3,51.4,5,Reasoning
+583,Aspirant 583,SSC CGL,74.0,81.6,4.9,6,60.2,46.0,73.2,79.0,66.7,1,Mathematics
+584,Aspirant 584,Railway,56.7,66.6,3.4,2,66.9,58.8,54.6,47.5,50.9,3,English
+585,Aspirant 585,Railway,66.6,73.6,6.9,1,100.0,79.8,75.6,63.5,54.7,3,General Knowledge
+586,Aspirant 586,UPSC,77.6,55.5,9.5,6,77.0,70.1,77.2,73.7,60.5,3,General Knowledge
+587,Aspirant 587,SSC CHSL,47.1,46.9,3.1,4,62.0,45.0,41.3,45.3,46.7,11,Reasoning
+588,Aspirant 588,UPSC,62.6,86.3,3.8,2,71.6,72.8,57.7,56.5,67.2,4,English
+589,Aspirant 589,Banking,58.4,63.2,6.0,2,53.6,52.1,67.6,78.4,52.2,4,Mathematics
+590,Aspirant 590,Banking,70.8,69.5,8.7,3,61.8,68.6,72.7,67.1,47.6,1,General Knowledge
+591,Aspirant 591,Banking,47.5,58.4,3.1,3,95.0,51.0,57.6,52.7,28.9,5,General Knowledge
+592,Aspirant 592,Banking,57.0,58.1,6.0,2,74.0,58.3,59.8,60.6,48.6,3,General Knowledge
+593,Aspirant 593,Banking,79.8,72.9,9.1,4,100.0,79.6,84.7,81.6,43.7,4,General Knowledge
+594,Aspirant 594,SSC CGL,64.7,66.2,2.2,4,74.7,41.9,53.8,57.9,61.1,4,Mathematics
+595,Aspirant 595,SSC CHSL,65.2,79.5,2.9,3,75.5,61.1,60.4,56.1,57.0,7,English
+596,Aspirant 596,Railway,64.3,80.4,4.7,5,85.0,65.7,62.4,65.0,50.8,3,General Knowledge
+597,Aspirant 597,SSC CGL,69.0,78.9,4.5,4,38.6,70.0,65.4,64.6,45.5,4,General Knowledge
+598,Aspirant 598,Railway,74.2,77.9,7.1,3,78.9,77.3,80.8,78.3,70.8,5,General Knowledge
+599,Aspirant 599,SSC CHSL,73.0,93.9,6.0,2,75.3,78.5,74.3,68.2,54.7,3,General Knowledge
+600,Aspirant 600,SSC CGL,56.0,62.2,2.0,2,96.8,38.2,52.4,66.6,33.8,3,General Knowledge
+601,Aspirant 601,Banking,65.0,74.3,6.5,0,89.5,75.9,69.3,64.6,51.8,5,General Knowledge
+602,Aspirant 602,SSC CGL,69.5,88.6,4.3,2,60.1,65.6,67.6,69.4,59.6,3,General Knowledge
+603,Aspirant 603,UPSC,82.6,90.2,8.0,3,93.4,82.2,92.3,72.4,74.0,3,English
+604,Aspirant 604,UPSC,64.1,57.9,4.2,1,72.3,65.5,63.1,47.8,57.7,5,English
+605,Aspirant 605,SSC CHSL,52.3,71.3,4.2,1,63.3,56.0,60.3,56.2,61.3,2,Mathematics
+606,Aspirant 606,SSC CHSL,81.1,91.3,6.6,4,78.8,89.2,77.3,70.2,65.3,4,General Knowledge
+607,Aspirant 607,SSC CGL,75.7,81.1,7.0,3,73.2,87.9,68.4,71.1,71.7,6,Reasoning
+608,Aspirant 608,Railway,75.5,77.3,6.4,1,97.5,78.7,68.6,64.0,53.6,2,General Knowledge
+609,Aspirant 609,SSC CGL,54.0,72.4,2.1,3,80.8,45.9,55.0,61.7,30.7,4,General Knowledge
+610,Aspirant 610,UPSC,70.1,70.4,6.6,3,78.9,53.5,73.8,63.2,51.5,2,General Knowledge
+611,Aspirant 611,UPSC,65.0,78.5,3.4,0,88.6,69.7,65.0,56.7,45.3,5,General Knowledge
+612,Aspirant 612,SSC CGL,68.8,72.0,6.0,6,91.3,70.1,58.6,64.8,51.0,2,General Knowledge
+613,Aspirant 613,Banking,62.4,74.5,2.7,1,87.0,50.9,62.6,66.3,40.7,7,General Knowledge
+614,Aspirant 614,SSC CHSL,78.1,75.9,6.4,3,95.9,81.6,68.6,71.8,54.9,2,General Knowledge
+615,Aspirant 615,Banking,60.3,66.9,3.9,2,84.5,52.1,50.2,59.0,55.1,1,Reasoning
+616,Aspirant 616,SSC CGL,56.4,81.4,2.9,3,78.3,56.7,68.4,52.6,67.8,4,English
+617,Aspirant 617,Railway,77.2,99.0,6.9,3,93.3,86.4,90.0,72.9,53.4,2,General Knowledge
+618,Aspirant 618,SSC CGL,62.1,53.7,6.0,3,74.7,53.9,61.3,51.3,38.3,3,General Knowledge
+619,Aspirant 619,UPSC,64.1,78.9,4.3,5,76.5,63.9,68.0,74.7,47.8,6,General Knowledge
+620,Aspirant 620,SSC CHSL,85.3,65.9,8.4,3,100.0,85.4,77.8,75.6,67.3,5,General Knowledge
+621,Aspirant 621,Banking,76.0,81.9,4.6,5,98.7,68.8,75.0,61.6,55.0,2,General Knowledge
+622,Aspirant 622,UPSC,66.7,75.6,5.6,2,75.9,78.8,71.4,64.0,50.5,5,General Knowledge
+623,Aspirant 623,Railway,64.3,84.1,6.0,3,69.7,82.5,61.7,66.7,67.6,3,Reasoning
+624,Aspirant 624,Banking,73.3,89.1,4.3,3,96.5,68.4,81.0,63.5,67.3,5,English
+625,Aspirant 625,SSC CHSL,78.1,77.3,6.4,2,87.2,54.0,77.2,74.1,59.4,7,Mathematics
+626,Aspirant 626,SSC CHSL,63.2,88.6,4.4,5,80.4,59.8,63.5,67.7,51.4,6,General Knowledge
+627,Aspirant 627,SSC CHSL,54.4,46.9,4.7,1,71.5,61.3,45.1,68.5,46.5,4,Reasoning
+628,Aspirant 628,UPSC,78.2,94.1,8.2,3,80.6,73.3,86.0,91.4,68.2,2,General Knowledge
+629,Aspirant 629,SSC CGL,67.1,79.5,3.4,1,75.7,58.8,58.2,72.5,50.7,2,General Knowledge
+630,Aspirant 630,SSC CHSL,61.2,87.9,1.0,6,66.7,57.5,57.2,64.7,45.4,4,General Knowledge
+631,Aspirant 631,Railway,76.6,60.4,8.7,4,77.8,87.7,76.6,67.6,67.4,2,General Knowledge
+632,Aspirant 632,SSC CHSL,83.4,65.0,10.6,1,79.7,80.5,75.8,81.9,67.8,3,General Knowledge
+633,Aspirant 633,UPSC,66.4,76.8,4.7,3,70.7,60.5,55.8,63.4,64.5,8,Reasoning
+634,Aspirant 634,SSC CGL,57.2,74.8,1.6,0,88.7,52.2,54.7,67.8,58.7,5,Mathematics
+635,Aspirant 635,SSC CGL,63.3,78.4,4.9,0,94.0,69.8,61.2,69.9,60.4,4,General Knowledge
+636,Aspirant 636,Banking,76.3,88.0,4.9,3,89.6,69.2,69.6,72.8,55.3,3,General Knowledge
+637,Aspirant 637,Banking,62.2,53.8,5.1,4,72.1,67.6,46.9,58.7,57.0,1,Reasoning
+638,Aspirant 638,UPSC,60.3,86.7,3.3,1,86.6,57.2,60.7,78.1,59.5,4,Mathematics
+639,Aspirant 639,SSC CHSL,70.6,75.1,6.7,5,77.1,74.0,75.0,60.8,83.0,5,English
+640,Aspirant 640,SSC CGL,69.3,72.6,6.5,3,58.7,75.0,72.6,82.1,60.9,7,General Knowledge
+641,Aspirant 641,SSC CHSL,49.1,57.3,2.5,4,85.4,46.9,43.0,50.6,48.7,4,Reasoning
+642,Aspirant 642,SSC CHSL,65.4,81.0,6.9,4,78.0,82.7,64.8,63.9,64.8,3,English
+643,Aspirant 643,Banking,67.6,46.0,9.6,3,100.0,75.7,69.2,62.0,55.1,2,General Knowledge
+644,Aspirant 644,SSC CGL,68.3,82.8,5.8,1,96.4,78.5,73.7,59.8,57.8,2,General Knowledge
+645,Aspirant 645,Banking,61.1,57.1,4.8,2,86.0,60.7,59.3,62.9,50.8,2,General Knowledge
+646,Aspirant 646,UPSC,78.1,75.6,5.2,8,79.5,70.3,61.3,59.5,60.7,4,English
+647,Aspirant 647,SSC CHSL,72.1,73.6,6.7,3,78.3,67.5,71.5,71.4,69.4,6,Mathematics
+648,Aspirant 648,Banking,64.1,89.0,2.0,3,61.9,54.1,69.3,71.1,55.7,3,Mathematics
+649,Aspirant 649,SSC CGL,71.5,72.9,5.8,6,51.7,78.5,67.4,62.7,52.3,4,General Knowledge
+650,Aspirant 650,Railway,57.6,66.7,4.7,2,63.8,67.2,48.4,60.0,48.5,5,Reasoning
+651,Aspirant 651,SSC CGL,74.3,68.9,9.2,5,75.3,72.7,77.8,66.2,51.6,8,General Knowledge
+652,Aspirant 652,Banking,75.5,90.3,5.2,1,46.5,73.9,84.8,70.0,76.4,5,English
+653,Aspirant 653,SSC CHSL,75.5,81.4,8.8,3,68.4,64.7,70.7,97.2,62.2,5,General Knowledge
+654,Aspirant 654,SSC CGL,73.5,70.4,3.3,4,72.5,53.2,56.5,64.8,58.0,2,Mathematics
+655,Aspirant 655,SSC CHSL,75.9,72.2,6.7,3,73.0,79.8,67.3,67.8,61.0,2,General Knowledge
+656,Aspirant 656,SSC CGL,57.3,56.2,6.1,2,66.7,63.1,61.4,57.3,53.8,4,General Knowledge
+657,Aspirant 657,UPSC,65.3,79.7,3.8,2,71.2,64.0,62.9,64.2,52.9,5,General Knowledge
+658,Aspirant 658,SSC CGL,55.5,53.9,5.9,2,100.0,38.3,67.1,61.0,42.6,5,Mathematics
+659,Aspirant 659,UPSC,76.5,84.0,7.9,1,85.3,77.9,78.2,74.8,57.1,2,General Knowledge
+660,Aspirant 660,Banking,65.1,76.5,4.9,0,68.2,69.1,73.2,70.0,71.1,5,Mathematics
+661,Aspirant 661,SSC CGL,59.8,99.0,2.1,1,75.0,66.8,62.1,60.8,57.9,3,General Knowledge
+662,Aspirant 662,SSC CHSL,68.0,61.8,5.5,4,75.6,71.3,58.3,55.4,61.7,3,English
+663,Aspirant 663,SSC CGL,66.9,73.8,3.7,3,65.2,58.9,54.3,64.5,64.0,4,Reasoning
+664,Aspirant 664,Railway,67.7,96.6,4.8,2,65.2,71.7,58.8,65.9,59.0,7,Reasoning
+665,Aspirant 665,SSC CGL,76.9,89.3,5.3,3,90.1,61.8,72.4,77.7,65.1,6,Mathematics
+666,Aspirant 666,Railway,59.6,66.6,2.1,3,70.1,50.1,65.0,54.4,45.3,6,General Knowledge
+667,Aspirant 667,SSC CGL,54.2,77.7,2.3,5,60.7,46.3,58.8,46.7,39.1,3,General Knowledge
+668,Aspirant 668,SSC CHSL,64.9,75.0,6.5,1,75.4,57.5,74.1,71.0,57.3,6,General Knowledge
+669,Aspirant 669,SSC CGL,63.3,78.4,4.5,0,77.7,56.8,60.7,54.2,60.5,3,English
+670,Aspirant 670,Banking,55.5,66.6,1.0,2,48.4,59.4,45.1,56.3,37.7,2,General Knowledge
+671,Aspirant 671,Banking,70.9,73.9,7.1,1,75.4,72.1,77.8,69.7,57.2,2,General Knowledge
+672,Aspirant 672,UPSC,70.3,55.8,6.0,3,88.2,65.3,74.3,74.1,49.1,6,General Knowledge
+673,Aspirant 673,SSC CHSL,80.2,76.6,4.1,5,82.3,59.1,71.9,71.6,72.6,2,Mathematics
+674,Aspirant 674,SSC CGL,59.4,80.4,2.9,5,100.0,45.4,64.3,54.9,35.5,2,General Knowledge
+675,Aspirant 675,Railway,75.2,72.3,7.2,4,93.5,81.6,70.9,56.9,64.3,5,English
+676,Aspirant 676,Banking,63.1,55.6,6.2,4,96.3,46.9,62.3,56.3,48.8,3,Mathematics
+677,Aspirant 677,Railway,81.5,86.9,10.3,1,100.0,87.2,81.8,77.1,67.1,4,General Knowledge
+678,Aspirant 678,SSC CHSL,67.7,79.4,6.3,1,86.6,72.6,60.1,84.2,57.6,8,General Knowledge
+679,Aspirant 679,Railway,68.3,66.3,6.3,2,78.3,70.2,57.4,66.1,61.3,2,Reasoning
+680,Aspirant 680,SSC CGL,69.5,71.6,5.2,4,89.6,60.0,63.8,71.7,61.0,3,Mathematics
+681,Aspirant 681,UPSC,69.3,57.0,7.1,3,68.2,53.6,62.5,62.7,55.5,4,Mathematics
+682,Aspirant 682,SSC CGL,68.8,62.7,6.8,3,77.5,62.7,55.3,64.9,65.0,4,Reasoning
+683,Aspirant 683,Railway,69.2,68.5,8.0,1,66.9,70.0,71.8,71.6,71.8,6,Mathematics
+684,Aspirant 684,SSC CGL,75.5,89.7,4.5,4,81.6,63.2,65.6,78.2,66.8,4,Mathematics
+685,Aspirant 685,Railway,64.3,67.3,4.6,5,66.9,69.7,51.5,64.0,46.5,5,General Knowledge
+686,Aspirant 686,Railway,66.1,82.7,4.5,0,66.4,57.2,62.6,60.3,61.3,5,Mathematics
+687,Aspirant 687,Railway,71.7,68.5,7.1,2,81.8,74.8,66.6,80.6,62.6,7,General Knowledge
+688,Aspirant 688,SSC CHSL,76.0,78.0,8.5,3,74.1,82.6,73.1,75.0,57.8,2,General Knowledge
+689,Aspirant 689,SSC CHSL,59.6,73.3,4.6,0,49.0,71.7,68.4,61.0,39.5,8,General Knowledge
+690,Aspirant 690,Railway,56.5,85.5,4.7,3,55.6,67.7,53.6,49.6,40.2,5,General Knowledge
+691,Aspirant 691,Banking,61.1,68.6,6.1,2,59.9,74.7,51.5,71.0,56.3,3,Reasoning
+692,Aspirant 692,Banking,63.4,56.1,5.0,5,63.6,58.3,56.8,59.1,50.9,1,General Knowledge
+693,Aspirant 693,SSC CGL,71.2,58.4,7.4,5,81.8,73.5,66.8,66.8,44.5,4,General Knowledge
+694,Aspirant 694,SSC CHSL,57.4,68.6,1.0,3,79.1,36.0,50.4,49.4,52.3,3,Mathematics
+695,Aspirant 695,SSC CHSL,52.9,60.0,3.8,3,90.9,35.1,50.3,52.6,48.1,0,Mathematics
+696,Aspirant 696,Banking,64.1,79.9,3.9,1,86.5,66.6,55.6,62.3,66.5,3,Reasoning
+697,Aspirant 697,SSC CGL,58.4,69.4,1.0,1,91.0,51.7,47.8,55.8,46.5,1,General Knowledge
+698,Aspirant 698,SSC CHSL,66.0,99.0,3.6,1,84.5,72.9,65.1,76.2,51.0,5,General Knowledge
+699,Aspirant 699,Railway,66.0,54.1,3.7,7,78.9,49.5,62.4,52.4,48.4,4,General Knowledge
+700,Aspirant 700,Banking,78.7,77.4,5.1,3,91.4,79.4,63.0,73.9,62.4,3,General Knowledge
+701,Aspirant 701,UPSC,72.0,61.5,7.7,0,88.9,68.6,67.9,67.6,52.1,2,General Knowledge
+702,Aspirant 702,SSC CGL,68.8,69.1,5.0,3,81.3,67.6,79.1,60.1,40.1,3,General Knowledge
+703,Aspirant 703,SSC CHSL,64.6,76.7,3.4,4,93.8,65.2,57.7,63.6,52.8,4,General Knowledge
+704,Aspirant 704,Banking,54.8,47.1,5.4,1,43.2,71.8,58.7,46.4,36.9,6,General Knowledge
+705,Aspirant 705,SSC CHSL,80.9,77.8,7.6,5,71.9,75.1,78.7,76.0,72.9,5,General Knowledge
+706,Aspirant 706,Banking,66.1,97.8,3.5,5,71.7,63.0,72.5,60.1,56.3,2,General Knowledge
+707,Aspirant 707,SSC CGL,64.9,69.6,3.7,0,92.1,47.2,59.4,53.0,65.5,2,Mathematics
+708,Aspirant 708,Banking,73.9,78.1,6.6,3,98.0,86.2,72.1,57.6,41.3,5,General Knowledge
+709,Aspirant 709,SSC CGL,67.5,87.3,5.1,4,55.7,74.3,69.7,70.0,61.3,4,General Knowledge
+710,Aspirant 710,Banking,84.9,73.0,6.8,2,95.8,76.4,65.5,81.5,71.9,9,Reasoning
+711,Aspirant 711,Railway,72.1,68.0,5.5,6,59.6,90.7,65.4,63.8,45.9,6,General Knowledge
+712,Aspirant 712,SSC CGL,61.3,47.7,6.9,2,60.0,66.9,74.5,64.9,48.5,3,General Knowledge
+713,Aspirant 713,SSC CHSL,61.5,82.7,3.4,1,72.7,52.1,69.8,81.1,50.5,1,General Knowledge
+714,Aspirant 714,Banking,72.8,73.6,5.5,3,71.5,66.2,67.3,69.7,49.8,4,General Knowledge
+715,Aspirant 715,Railway,66.2,62.8,5.1,2,54.2,54.6,65.7,56.0,53.2,4,General Knowledge
+716,Aspirant 716,SSC CGL,61.2,76.5,3.1,3,85.1,56.0,51.8,56.9,39.4,3,General Knowledge
+717,Aspirant 717,SSC CHSL,61.6,68.0,2.4,3,85.5,50.2,50.4,55.9,45.2,5,General Knowledge
+718,Aspirant 718,Railway,77.1,68.7,6.9,3,90.8,66.9,74.9,64.4,62.3,5,General Knowledge
+719,Aspirant 719,Banking,69.0,82.3,4.8,3,69.9,56.9,76.5,64.5,55.5,4,General Knowledge
+720,Aspirant 720,Railway,59.7,58.9,3.5,3,75.4,67.4,47.2,62.3,36.5,0,General Knowledge
+721,Aspirant 721,SSC CHSL,77.1,87.6,5.3,3,75.6,74.3,66.5,79.1,69.9,6,Reasoning
+722,Aspirant 722,UPSC,77.9,58.2,7.8,4,99.6,69.8,82.7,55.6,62.6,4,English
+723,Aspirant 723,SSC CGL,44.1,67.0,1.0,3,36.3,53.5,47.6,45.9,32.9,8,General Knowledge
+724,Aspirant 724,SSC CGL,70.0,98.1,2.5,3,62.6,68.1,76.8,65.0,45.9,5,General Knowledge
+725,Aspirant 725,Banking,74.2,88.5,3.7,4,76.1,68.0,66.0,72.0,48.4,4,General Knowledge
+726,Aspirant 726,SSC CHSL,79.2,76.2,8.4,3,60.8,85.7,78.1,84.0,69.1,3,General Knowledge
+727,Aspirant 727,Banking,68.6,63.7,6.1,3,72.4,67.8,61.4,83.5,56.3,4,General Knowledge
+728,Aspirant 728,SSC CGL,77.6,68.6,7.0,5,74.2,77.4,75.2,65.8,65.0,5,General Knowledge
+729,Aspirant 729,SSC CGL,61.8,75.9,3.2,4,66.8,65.4,67.5,58.4,48.1,2,General Knowledge
+730,Aspirant 730,Railway,53.7,75.5,3.3,2,76.9,60.9,51.0,65.6,42.9,5,General Knowledge
+731,Aspirant 731,SSC CHSL,76.5,73.9,6.4,4,84.8,69.7,66.0,64.7,66.6,0,English
+732,Aspirant 732,Railway,71.4,74.6,5.6,5,72.7,80.8,72.4,66.5,51.6,4,General Knowledge
+733,Aspirant 733,Banking,68.6,72.4,6.6,3,69.7,67.9,67.7,66.5,60.0,4,General Knowledge
+734,Aspirant 734,SSC CGL,52.0,57.7,5.1,3,73.7,63.7,54.3,41.0,35.1,3,General Knowledge
+735,Aspirant 735,Railway,76.4,68.8,6.1,5,75.9,71.8,72.6,67.5,50.6,4,General Knowledge
+736,Aspirant 736,Railway,76.1,86.0,5.8,3,51.6,68.4,78.7,71.4,70.4,7,Mathematics
+737,Aspirant 737,Railway,63.6,58.6,7.1,1,82.5,62.4,62.0,74.2,48.0,2,General Knowledge
+738,Aspirant 738,SSC CGL,72.0,72.7,7.1,8,69.7,71.0,72.0,71.0,67.0,1,General Knowledge
+739,Aspirant 739,Banking,46.9,65.2,2.3,3,93.7,48.1,42.4,45.7,23.9,8,General Knowledge
+740,Aspirant 740,UPSC,52.0,76.3,1.0,2,84.3,39.0,44.2,53.5,40.7,1,Mathematics
+741,Aspirant 741,Banking,69.8,70.3,7.5,2,92.4,69.4,71.8,56.5,58.2,4,English
+742,Aspirant 742,SSC CHSL,81.5,92.7,7.9,2,61.8,86.2,81.1,72.7,84.7,3,English
+743,Aspirant 743,SSC CGL,62.8,81.1,3.5,1,70.8,72.5,54.3,68.7,43.2,6,General Knowledge
+744,Aspirant 744,Banking,53.3,59.3,1.8,2,58.6,52.4,41.8,49.0,47.5,5,Reasoning
+745,Aspirant 745,Railway,65.8,83.1,5.7,2,66.1,51.1,62.1,77.7,69.5,2,Mathematics
+746,Aspirant 746,UPSC,73.1,65.7,7.4,4,93.5,77.7,72.1,55.2,51.3,6,General Knowledge
+747,Aspirant 747,UPSC,69.9,68.1,9.1,4,96.8,75.8,62.0,73.0,59.6,3,General Knowledge
+748,Aspirant 748,SSC CHSL,79.0,78.8,6.5,2,59.9,77.2,63.6,68.4,61.7,5,General Knowledge
+749,Aspirant 749,Banking,57.0,69.1,4.8,2,69.6,63.3,48.0,69.8,39.2,6,General Knowledge
+750,Aspirant 750,SSC CGL,67.0,85.7,3.7,2,74.9,63.3,66.4,71.3,51.9,6,General Knowledge
+751,Aspirant 751,SSC CGL,68.9,65.7,5.5,4,84.2,64.2,49.6,68.2,64.5,2,Reasoning
+752,Aspirant 752,SSC CGL,62.2,67.6,4.9,2,51.4,63.1,61.1,73.5,57.0,4,General Knowledge
+753,Aspirant 753,UPSC,63.1,67.1,3.5,4,53.6,68.2,67.2,56.1,47.2,6,General Knowledge
+754,Aspirant 754,SSC CGL,81.3,68.2,9.6,0,82.9,82.1,89.2,85.5,65.3,6,General Knowledge
+755,Aspirant 755,Banking,77.1,88.2,9.1,5,48.7,96.0,70.7,75.5,75.6,4,Reasoning
+756,Aspirant 756,SSC CHSL,81.0,82.5,7.8,3,69.7,87.6,78.7,69.3,72.0,4,English
+757,Aspirant 757,SSC CHSL,63.2,95.5,3.7,3,78.3,73.6,60.3,75.8,54.6,2,General Knowledge
+758,Aspirant 758,Banking,87.1,99.0,7.2,7,81.8,69.2,72.5,71.2,83.4,4,Mathematics
+759,Aspirant 759,SSC CGL,75.3,62.6,6.8,2,74.0,78.0,64.8,70.1,67.0,3,Reasoning
+760,Aspirant 760,SSC CHSL,73.4,75.8,6.4,0,70.9,68.5,77.8,70.9,65.1,5,General Knowledge
+761,Aspirant 761,SSC CHSL,65.9,60.9,8.0,1,87.8,79.0,73.3,76.3,49.9,4,General Knowledge
+762,Aspirant 762,Railway,61.9,65.7,6.8,4,80.0,62.4,61.8,66.9,47.1,5,General Knowledge
+763,Aspirant 763,Railway,73.1,67.4,7.0,3,66.9,62.1,73.0,69.0,54.5,4,General Knowledge
+764,Aspirant 764,Railway,84.5,62.3,6.8,2,76.5,84.8,49.8,69.5,55.6,3,Reasoning
+765,Aspirant 765,SSC CHSL,64.1,62.4,6.2,3,81.4,59.0,58.1,59.7,37.7,5,General Knowledge
+766,Aspirant 766,SSC CGL,65.2,73.3,1.9,4,100.0,62.4,46.7,51.7,51.3,3,Reasoning
+767,Aspirant 767,SSC CHSL,71.3,60.4,5.7,4,87.0,64.9,61.5,65.4,63.2,0,Reasoning
+768,Aspirant 768,UPSC,65.0,85.1,4.4,1,93.0,64.0,64.3,68.2,62.7,4,General Knowledge
+769,Aspirant 769,SSC CGL,56.3,64.0,2.9,1,67.5,53.6,51.5,52.9,39.8,6,General Knowledge
+770,Aspirant 770,SSC CGL,76.7,99.0,8.9,3,68.7,79.8,85.5,85.9,66.7,5,General Knowledge
+771,Aspirant 771,UPSC,73.5,69.6,9.0,2,72.7,80.2,76.1,86.2,66.0,3,General Knowledge
+772,Aspirant 772,UPSC,68.3,75.9,8.2,2,74.0,70.7,79.3,72.2,62.2,6,General Knowledge
+773,Aspirant 773,SSC CGL,67.5,59.5,6.0,4,61.9,61.7,62.7,59.3,56.0,4,General Knowledge
+774,Aspirant 774,Railway,83.9,95.5,8.2,2,93.7,93.6,81.0,71.2,76.3,2,English
+775,Aspirant 775,SSC CHSL,76.8,88.4,5.5,2,88.4,75.0,73.7,72.5,71.3,3,General Knowledge
+776,Aspirant 776,Banking,69.1,78.6,5.9,5,71.7,59.3,74.3,74.6,48.6,2,General Knowledge
+777,Aspirant 777,Banking,55.1,58.8,3.3,3,85.0,60.6,48.0,60.6,47.0,4,General Knowledge
+778,Aspirant 778,UPSC,71.7,77.5,6.3,7,79.1,72.3,69.1,71.4,56.2,6,General Knowledge
+779,Aspirant 779,SSC CGL,62.3,61.5,5.6,0,86.1,59.6,69.1,69.0,50.9,1,General Knowledge
+780,Aspirant 780,Railway,61.2,92.5,2.9,3,57.2,69.9,55.6,72.2,64.3,6,Reasoning
+781,Aspirant 781,SSC CGL,75.2,84.7,5.4,3,74.0,69.9,81.7,78.8,68.6,3,General Knowledge
+782,Aspirant 782,Banking,63.7,76.1,5.3,4,75.2,58.5,56.1,74.2,69.0,0,Reasoning
+783,Aspirant 783,Banking,77.4,45.8,9.1,2,84.7,87.2,64.8,76.8,58.5,12,General Knowledge
+784,Aspirant 784,Railway,69.2,63.2,7.3,3,67.2,71.2,60.9,66.5,55.6,4,General Knowledge
+785,Aspirant 785,UPSC,62.9,83.3,5.5,2,41.0,70.5,84.2,61.4,57.3,4,General Knowledge
+786,Aspirant 786,Railway,68.9,89.6,6.0,4,60.9,72.1,69.5,79.3,47.5,5,General Knowledge
+787,Aspirant 787,Railway,83.7,88.3,5.6,1,75.1,82.7,67.6,78.5,73.7,8,Reasoning
+788,Aspirant 788,SSC CGL,56.8,55.9,5.1,3,76.9,55.8,54.5,69.6,45.5,7,General Knowledge
+789,Aspirant 789,UPSC,64.5,78.6,3.3,0,99.6,48.4,60.1,71.6,56.9,4,Mathematics
+790,Aspirant 790,SSC CHSL,75.6,87.2,5.2,4,84.2,65.9,67.0,85.1,66.4,1,Mathematics
+791,Aspirant 791,SSC CHSL,65.1,55.1,4.0,6,77.1,65.9,52.0,59.6,34.2,1,General Knowledge
+792,Aspirant 792,Banking,55.4,74.9,3.0,2,75.5,64.9,32.3,62.0,41.9,4,Reasoning
+793,Aspirant 793,SSC CHSL,71.0,78.3,6.5,1,91.5,71.4,70.9,61.8,74.1,2,English
+794,Aspirant 794,Banking,70.2,71.4,6.3,0,67.7,81.2,67.3,70.4,59.8,6,General Knowledge
+795,Aspirant 795,SSC CHSL,51.9,52.8,1.9,3,74.0,52.1,52.0,44.6,34.1,0,General Knowledge
+796,Aspirant 796,SSC CGL,66.3,71.1,5.3,3,60.8,64.0,72.7,66.8,53.4,4,General Knowledge
+797,Aspirant 797,UPSC,71.7,71.1,7.5,4,95.9,73.6,70.0,71.8,69.8,2,General Knowledge
+798,Aspirant 798,UPSC,84.6,73.2,7.6,4,81.5,78.7,78.1,75.9,69.5,2,General Knowledge
+799,Aspirant 799,Banking,67.5,68.2,7.6,1,66.1,67.6,62.8,69.9,46.0,6,General Knowledge
+800,Aspirant 800,UPSC,66.5,69.7,5.6,1,74.4,66.8,69.5,72.1,69.5,8,Mathematics
+801,Aspirant 801,SSC CHSL,61.0,74.5,3.8,4,83.1,63.7,55.6,43.4,60.8,6,English
+802,Aspirant 802,SSC CHSL,55.3,80.3,3.3,1,72.5,47.8,51.8,64.7,51.6,1,Mathematics
+803,Aspirant 803,UPSC,60.9,71.3,6.2,1,68.5,68.2,65.5,76.3,46.2,6,General Knowledge
+804,Aspirant 804,Banking,68.6,70.1,6.3,5,66.8,67.3,76.5,80.8,66.2,4,General Knowledge
+805,Aspirant 805,Railway,80.7,76.1,8.1,6,80.7,87.3,76.5,80.2,67.7,4,General Knowledge
+806,Aspirant 806,SSC CHSL,62.1,51.9,7.7,1,71.0,54.2,75.1,76.1,40.3,4,General Knowledge
+807,Aspirant 807,SSC CHSL,59.9,80.7,5.2,2,69.6,66.0,61.6,70.0,55.8,1,General Knowledge
+808,Aspirant 808,SSC CGL,63.9,75.0,3.0,0,57.3,54.4,64.3,60.4,78.4,2,Mathematics
+809,Aspirant 809,UPSC,71.4,75.5,4.9,1,77.1,73.7,59.3,69.6,55.3,3,General Knowledge
+810,Aspirant 810,SSC CGL,73.8,86.5,5.9,1,73.5,73.5,73.1,73.1,55.1,6,General Knowledge
+811,Aspirant 811,Banking,60.1,51.6,5.1,4,71.5,72.8,57.0,51.4,37.8,2,General Knowledge
+812,Aspirant 812,SSC CGL,53.9,51.3,4.3,2,78.8,60.5,57.2,51.0,60.7,3,English
+813,Aspirant 813,Banking,72.7,78.3,6.0,1,86.5,68.1,70.5,62.3,66.6,4,English
+814,Aspirant 814,SSC CHSL,68.5,74.9,4.5,2,85.8,66.1,57.0,68.3,66.6,9,Reasoning
+815,Aspirant 815,Railway,67.3,77.0,4.2,1,83.7,60.9,68.1,64.6,56.2,1,General Knowledge
+816,Aspirant 816,Banking,81.3,69.5,6.1,2,72.6,75.6,77.9,64.4,67.3,5,English
+817,Aspirant 817,SSC CGL,56.9,83.0,4.7,1,68.1,57.2,61.9,64.4,49.8,6,General Knowledge
+818,Aspirant 818,SSC CGL,59.1,86.2,6.0,6,61.4,67.6,58.9,76.8,63.4,3,Reasoning
+819,Aspirant 819,SSC CGL,68.5,80.8,6.0,1,67.7,75.9,73.2,76.6,62.5,6,General Knowledge
+820,Aspirant 820,Railway,64.4,71.9,3.2,2,76.3,67.8,54.2,51.8,62.0,3,English
+821,Aspirant 821,Railway,49.2,49.7,4.5,2,65.0,37.8,51.7,45.5,47.5,6,Mathematics
+822,Aspirant 822,SSC CHSL,79.1,84.2,8.4,3,77.3,94.1,83.3,85.9,61.5,7,General Knowledge
+823,Aspirant 823,Banking,55.8,89.7,3.2,2,62.5,63.1,60.1,57.2,56.8,4,General Knowledge
+824,Aspirant 824,SSC CGL,49.9,82.7,1.3,5,52.7,39.1,52.1,62.6,33.8,4,General Knowledge
+825,Aspirant 825,UPSC,41.9,64.4,1.8,3,87.5,25.7,48.1,64.1,22.4,4,General Knowledge
+826,Aspirant 826,UPSC,76.0,83.1,5.6,3,69.4,59.2,79.5,82.3,67.2,3,Mathematics
+827,Aspirant 827,Railway,73.6,85.3,5.6,8,64.3,72.1,70.2,77.0,57.2,4,General Knowledge
+828,Aspirant 828,SSC CGL,69.0,93.7,5.3,4,60.7,73.5,63.5,79.3,60.6,1,General Knowledge
+829,Aspirant 829,SSC CHSL,74.0,64.5,7.9,4,81.9,79.2,61.8,85.7,66.1,2,Reasoning
+830,Aspirant 830,UPSC,54.7,72.3,1.0,2,95.2,44.9,49.9,37.4,56.8,5,English
+831,Aspirant 831,SSC CGL,69.4,84.0,6.3,3,70.4,65.7,64.1,70.0,66.6,8,Reasoning
+832,Aspirant 832,Banking,81.6,75.7,8.6,6,73.0,77.6,65.9,82.3,81.9,3,Reasoning
+833,Aspirant 833,UPSC,60.0,61.6,3.2,2,91.0,54.6,57.1,53.2,50.3,5,General Knowledge
+834,Aspirant 834,Railway,67.9,80.0,4.7,2,50.7,68.6,69.6,75.8,59.1,5,General Knowledge
+835,Aspirant 835,Banking,62.6,81.9,4.0,3,100.0,58.4,60.5,65.7,57.5,3,General Knowledge
+836,Aspirant 836,Banking,62.2,76.1,3.7,2,100.0,68.6,61.9,63.7,40.8,4,General Knowledge
+837,Aspirant 837,UPSC,62.2,77.6,4.8,3,38.1,61.4,65.6,64.6,64.3,2,Mathematics
+838,Aspirant 838,SSC CHSL,75.6,71.9,8.4,0,74.6,71.8,78.9,70.6,40.6,9,General Knowledge
+839,Aspirant 839,UPSC,76.8,92.7,9.2,3,65.9,84.9,89.7,81.0,67.0,7,General Knowledge
+840,Aspirant 840,SSC CHSL,57.8,64.2,4.8,2,72.3,70.3,41.0,63.0,51.0,5,Reasoning
+841,Aspirant 841,Railway,72.1,68.0,9.3,1,70.1,79.9,74.7,69.8,56.3,4,General Knowledge
+842,Aspirant 842,UPSC,70.2,75.1,5.6,5,87.4,63.1,69.8,74.4,52.7,6,General Knowledge
+843,Aspirant 843,Banking,90.0,85.5,9.0,1,74.4,93.3,79.1,86.0,85.7,4,Reasoning
+844,Aspirant 844,SSC CHSL,68.6,57.0,5.3,5,63.2,78.3,58.5,67.3,59.3,1,Reasoning
+845,Aspirant 845,SSC CGL,60.0,59.3,5.8,1,73.6,65.6,66.1,54.1,45.3,2,General Knowledge
+846,Aspirant 846,Railway,65.5,50.5,6.2,3,83.2,72.3,59.5,47.7,45.0,3,General Knowledge
+847,Aspirant 847,Banking,97.0,75.4,11.9,6,59.4,100.0,98.9,85.5,61.2,6,General Knowledge
+848,Aspirant 848,SSC CGL,79.8,61.6,7.2,5,53.0,65.5,74.5,87.1,62.1,5,General Knowledge
+849,Aspirant 849,Railway,64.9,70.4,4.1,2,100.0,61.3,58.3,70.5,49.1,1,General Knowledge
+850,Aspirant 850,UPSC,69.0,82.9,7.4,4,67.0,68.4,74.0,72.0,46.5,4,General Knowledge
+851,Aspirant 851,UPSC,59.0,67.3,4.8,3,74.1,61.1,40.4,65.3,52.8,6,Reasoning
+852,Aspirant 852,Banking,64.7,77.8,4.5,1,70.4,60.2,61.0,70.8,59.0,1,General Knowledge
+853,Aspirant 853,UPSC,67.2,71.4,7.3,4,83.7,71.0,61.2,61.4,68.3,4,Reasoning
+854,Aspirant 854,Railway,77.3,83.1,5.6,2,100.0,65.5,70.7,80.5,59.1,3,General Knowledge
+855,Aspirant 855,SSC CGL,72.4,80.7,6.1,3,84.1,70.3,71.1,70.2,56.8,5,General Knowledge
+856,Aspirant 856,UPSC,68.1,66.7,5.5,2,54.7,69.6,67.5,63.4,71.3,6,English
+857,Aspirant 857,Banking,66.5,73.0,6.2,5,56.6,69.4,77.2,68.7,57.6,5,General Knowledge
+858,Aspirant 858,UPSC,73.6,87.5,6.3,3,70.4,60.9,73.1,82.7,69.6,6,Mathematics
+859,Aspirant 859,Railway,49.3,79.7,1.6,1,72.2,48.3,69.8,53.1,43.6,4,General Knowledge
+860,Aspirant 860,Banking,57.9,58.2,6.8,3,51.9,55.4,65.5,52.4,59.7,6,English
+861,Aspirant 861,SSC CHSL,60.0,82.9,3.5,3,87.5,65.0,52.6,67.2,41.3,1,General Knowledge
+862,Aspirant 862,SSC CGL,50.5,62.0,2.6,2,60.8,56.1,46.7,39.8,40.3,1,English
+863,Aspirant 863,SSC CGL,79.8,92.0,5.4,2,96.9,75.9,69.3,71.8,51.7,5,General Knowledge
+864,Aspirant 864,Banking,76.9,87.3,5.7,2,100.0,67.1,75.3,81.2,56.1,5,General Knowledge
+865,Aspirant 865,Railway,72.6,78.5,4.1,3,72.5,65.8,55.5,68.9,65.5,4,Reasoning
+866,Aspirant 866,SSC CGL,75.2,76.9,7.2,2,82.1,72.0,70.3,80.2,55.9,4,General Knowledge
+867,Aspirant 867,SSC CGL,65.1,72.5,2.8,7,58.8,47.5,54.2,63.2,55.3,6,Mathematics
+868,Aspirant 868,Banking,83.8,83.1,4.7,3,84.7,73.8,62.9,85.3,71.2,3,Reasoning
+869,Aspirant 869,SSC CHSL,61.9,70.6,4.3,3,69.0,68.5,65.6,58.2,51.6,5,General Knowledge
+870,Aspirant 870,SSC CGL,71.2,77.8,5.4,5,60.8,76.4,71.0,71.0,66.2,7,General Knowledge
+871,Aspirant 871,SSC CGL,77.8,85.5,6.1,4,71.9,69.5,80.0,70.2,66.7,8,General Knowledge
+872,Aspirant 872,Banking,63.6,68.3,3.5,4,69.5,67.3,53.9,65.8,50.1,4,General Knowledge
+873,Aspirant 873,Banking,71.9,67.6,6.9,2,71.4,67.3,76.3,67.9,64.0,3,General Knowledge
+874,Aspirant 874,Railway,67.1,60.7,5.6,1,89.3,68.9,51.1,74.0,68.0,6,Reasoning
+875,Aspirant 875,SSC CHSL,42.4,62.2,1.7,1,65.0,44.5,37.9,47.9,36.5,4,General Knowledge
+876,Aspirant 876,SSC CGL,54.4,53.1,1.6,1,100.0,43.2,35.3,57.6,30.0,2,General Knowledge
+877,Aspirant 877,Railway,59.2,83.8,5.5,3,57.4,52.0,69.2,75.1,50.6,3,General Knowledge
+878,Aspirant 878,UPSC,81.8,96.7,5.1,2,98.6,71.8,81.0,74.7,72.5,6,Mathematics
+879,Aspirant 879,SSC CHSL,76.1,92.1,5.3,3,61.8,74.2,67.3,77.5,72.5,3,Reasoning
+880,Aspirant 880,Railway,53.6,55.5,5.4,4,76.0,57.7,54.7,61.1,44.2,1,General Knowledge
+881,Aspirant 881,Railway,66.0,83.7,6.0,0,69.1,87.3,69.3,74.8,41.7,1,General Knowledge
+882,Aspirant 882,UPSC,75.2,92.1,7.4,5,71.2,72.5,82.9,78.1,61.5,5,General Knowledge
+883,Aspirant 883,SSC CHSL,62.2,69.5,3.3,4,87.2,53.0,52.6,54.1,53.9,3,Reasoning
+884,Aspirant 884,SSC CGL,60.0,76.2,3.2,4,97.0,52.2,54.4,59.1,50.6,7,General Knowledge
+885,Aspirant 885,SSC CGL,47.1,50.9,3.3,0,92.7,46.5,39.5,39.8,43.7,3,Reasoning
+886,Aspirant 886,Railway,64.4,78.2,6.1,1,70.3,80.0,65.1,76.3,54.5,4,General Knowledge
+887,Aspirant 887,Railway,85.2,62.2,8.0,2,78.6,85.6,77.9,60.6,67.1,2,English
+888,Aspirant 888,SSC CHSL,64.7,77.4,4.6,3,65.1,59.9,64.1,64.3,58.2,2,General Knowledge
+889,Aspirant 889,SSC CGL,47.8,56.3,1.0,2,62.1,37.9,37.7,51.9,43.6,6,Reasoning
+890,Aspirant 890,SSC CGL,58.1,81.5,2.1,3,60.0,47.7,65.0,66.4,51.8,5,Mathematics
+891,Aspirant 891,Banking,63.4,87.3,3.8,2,69.9,76.2,60.4,55.1,61.5,1,English
+892,Aspirant 892,UPSC,74.5,65.6,4.4,2,79.5,69.5,68.3,59.9,54.4,1,General Knowledge
+893,Aspirant 893,SSC CHSL,52.2,61.4,4.7,3,49.2,59.4,67.6,62.9,41.1,2,General Knowledge
+894,Aspirant 894,Banking,59.8,49.1,5.6,4,75.4,48.4,56.7,57.7,50.5,3,Mathematics
+895,Aspirant 895,Banking,61.6,71.8,4.9,4,97.2,54.3,51.9,73.8,60.9,6,Reasoning
+896,Aspirant 896,UPSC,78.1,68.0,7.6,4,91.7,75.6,86.5,64.7,69.6,3,English
+897,Aspirant 897,Railway,55.8,56.4,4.1,5,67.8,60.5,56.5,41.7,49.9,4,English
+898,Aspirant 898,SSC CGL,55.5,80.4,3.8,5,56.4,46.8,59.6,70.5,45.6,2,General Knowledge
+899,Aspirant 899,Banking,68.2,69.6,6.5,2,82.4,67.8,73.9,64.3,49.7,2,General Knowledge
+900,Aspirant 900,Railway,43.4,62.1,2.4,4,43.6,64.3,54.9,41.3,40.1,3,General Knowledge
+901,Aspirant 901,UPSC,69.9,68.3,6.3,2,91.5,67.4,75.2,65.9,57.7,8,General Knowledge
+902,Aspirant 902,Banking,75.1,87.9,5.7,2,73.0,85.5,66.7,81.7,60.7,2,General Knowledge
+903,Aspirant 903,SSC CGL,64.1,82.2,5.2,2,100.0,74.8,69.7,60.6,48.3,3,General Knowledge
+904,Aspirant 904,Banking,76.9,73.4,8.7,2,51.8,71.8,68.0,92.1,53.7,1,General Knowledge
+905,Aspirant 905,Banking,61.8,82.4,4.3,3,88.9,63.7,69.0,61.1,37.4,1,General Knowledge
+906,Aspirant 906,SSC CGL,71.2,61.1,9.6,6,74.6,78.8,74.7,73.9,33.5,5,General Knowledge
+907,Aspirant 907,UPSC,62.4,75.4,5.0,5,71.4,58.8,66.1,57.6,54.2,5,General Knowledge
+908,Aspirant 908,SSC CGL,61.8,76.8,2.9,4,56.8,50.7,56.3,61.1,71.5,5,Mathematics
+909,Aspirant 909,UPSC,79.9,69.4,5.6,5,84.3,78.7,62.2,64.5,70.8,5,Reasoning
+910,Aspirant 910,SSC CHSL,65.5,80.2,3.3,1,85.5,53.5,53.9,52.9,44.1,3,General Knowledge
+911,Aspirant 911,SSC CGL,74.7,65.6,4.0,4,100.0,67.6,62.5,79.2,50.6,4,General Knowledge
+912,Aspirant 912,Banking,76.9,81.1,6.3,3,90.1,70.1,81.3,68.6,47.6,6,General Knowledge
+913,Aspirant 913,Banking,76.5,81.6,6.6,4,67.7,74.8,68.2,69.7,49.9,7,General Knowledge
+914,Aspirant 914,Railway,53.9,40.0,4.3,3,61.9,55.7,52.1,56.8,29.8,6,General Knowledge
+915,Aspirant 915,Banking,85.8,89.3,7.5,4,56.8,76.5,81.2,91.4,64.8,5,General Knowledge
+916,Aspirant 916,SSC CGL,70.3,38.4,7.8,3,96.6,69.2,59.9,67.1,47.1,3,General Knowledge
+917,Aspirant 917,UPSC,65.0,67.6,8.4,2,65.1,60.9,62.4,64.2,63.3,4,Mathematics
+918,Aspirant 918,Banking,77.6,87.3,6.6,1,96.7,80.5,65.2,76.9,69.8,4,Reasoning
+919,Aspirant 919,SSC CGL,58.0,71.2,8.2,2,83.4,58.0,68.3,60.3,58.8,4,Mathematics
+920,Aspirant 920,UPSC,48.4,57.4,1.7,1,80.6,45.1,30.8,56.0,40.8,2,Reasoning
+921,Aspirant 921,SSC CGL,57.0,61.9,4.9,5,71.7,68.1,68.5,49.0,40.3,4,General Knowledge
+922,Aspirant 922,SSC CGL,59.4,87.3,3.8,2,85.2,70.7,67.0,61.9,44.7,4,General Knowledge
+923,Aspirant 923,Banking,56.5,51.9,5.7,3,75.8,50.6,57.5,58.7,35.0,4,General Knowledge
+924,Aspirant 924,Banking,60.2,88.5,4.4,3,70.8,59.2,51.7,72.8,64.6,10,Reasoning
+925,Aspirant 925,Banking,63.4,74.3,5.2,4,85.7,61.3,51.7,64.5,52.4,4,Reasoning
+926,Aspirant 926,UPSC,71.7,60.7,9.3,0,74.0,79.9,73.6,83.0,43.9,5,General Knowledge
+927,Aspirant 927,SSC CGL,64.1,68.0,5.2,2,64.8,48.3,75.8,68.8,52.6,5,Mathematics
+928,Aspirant 928,UPSC,63.5,62.8,6.3,6,84.4,67.1,59.0,69.3,42.7,4,General Knowledge
+929,Aspirant 929,SSC CGL,78.0,85.4,5.0,4,75.1,72.4,74.0,61.6,74.0,5,English
+930,Aspirant 930,SSC CGL,73.7,83.8,5.7,5,82.8,69.9,66.4,83.4,55.0,7,General Knowledge
+931,Aspirant 931,SSC CGL,62.9,54.4,5.5,2,69.6,65.2,58.3,53.5,55.0,2,English
+932,Aspirant 932,SSC CGL,68.2,70.2,6.4,1,59.1,72.0,75.6,80.2,66.8,1,General Knowledge
+933,Aspirant 933,SSC CHSL,72.6,64.6,7.8,3,100.0,69.5,67.4,83.8,49.8,3,General Knowledge
+934,Aspirant 934,Railway,86.3,90.5,8.8,4,97.7,71.4,78.4,86.4,71.2,2,General Knowledge
+935,Aspirant 935,Railway,74.1,58.8,6.1,2,88.4,66.0,71.6,69.8,57.0,7,General Knowledge
+936,Aspirant 936,Railway,67.8,94.3,6.7,2,70.6,72.2,77.6,56.9,67.7,4,English
+937,Aspirant 937,SSC CGL,61.5,74.6,3.2,5,71.8,54.3,65.2,59.4,53.9,4,General Knowledge
+938,Aspirant 938,Railway,61.5,61.1,5.3,5,95.4,66.4,55.0,69.0,38.9,9,General Knowledge
+939,Aspirant 939,SSC CHSL,75.6,66.9,7.4,3,71.0,84.4,79.2,76.0,63.2,6,General Knowledge
+940,Aspirant 940,Railway,60.6,65.4,7.2,2,67.1,71.4,70.0,59.8,52.8,2,General Knowledge
+941,Aspirant 941,Railway,67.4,59.7,5.9,2,100.0,68.9,64.4,60.3,55.0,4,General Knowledge
+942,Aspirant 942,SSC CGL,73.4,76.1,7.3,5,75.3,64.3,73.4,55.1,69.7,7,English
+943,Aspirant 943,Banking,68.5,60.3,6.5,5,100.0,69.1,60.1,67.2,59.6,4,General Knowledge
+944,Aspirant 944,UPSC,66.1,48.8,7.9,8,56.4,68.2,64.2,50.5,55.9,2,English
+945,Aspirant 945,SSC CGL,73.6,70.4,6.1,4,83.3,78.9,63.0,75.2,62.1,3,General Knowledge
+946,Aspirant 946,Railway,69.1,53.4,4.8,3,100.0,53.6,61.8,65.1,53.0,5,General Knowledge
+947,Aspirant 947,UPSC,65.3,66.0,6.2,2,76.4,66.0,63.4,62.4,68.4,4,English
+948,Aspirant 948,SSC CHSL,47.3,64.1,1.0,1,72.3,54.9,35.4,54.1,40.9,4,Reasoning
+949,Aspirant 949,SSC CHSL,59.7,64.5,6.3,4,59.7,67.0,52.8,63.9,56.1,6,Reasoning
+950,Aspirant 950,SSC CHSL,56.9,99.0,1.0,3,91.2,49.8,47.0,66.1,62.5,2,Reasoning
+951,Aspirant 951,Railway,64.8,75.7,2.1,5,65.2,75.3,58.4,50.1,43.8,2,General Knowledge
+952,Aspirant 952,SSC CHSL,63.1,77.9,6.4,0,74.7,64.2,61.9,75.4,47.8,4,General Knowledge
+953,Aspirant 953,Banking,61.5,53.7,6.5,3,58.7,64.3,63.3,50.2,55.6,3,English
+954,Aspirant 954,SSC CGL,68.2,67.2,3.2,8,97.8,59.1,55.7,45.0,46.0,3,English
+955,Aspirant 955,UPSC,70.1,77.6,4.1,3,92.2,65.7,61.4,63.7,43.1,6,General Knowledge
+956,Aspirant 956,UPSC,66.4,62.7,8.2,3,75.6,73.2,73.6,68.6,63.2,4,General Knowledge
+957,Aspirant 957,Banking,74.5,85.9,4.5,5,59.8,66.6,67.5,70.9,70.9,6,Mathematics
+958,Aspirant 958,UPSC,72.3,60.6,10.0,5,97.5,79.3,57.1,69.7,47.8,3,General Knowledge
+959,Aspirant 959,Banking,65.6,71.6,5.5,2,70.9,58.1,62.2,79.2,64.4,0,Mathematics
+960,Aspirant 960,UPSC,70.4,68.0,6.3,5,60.5,86.2,68.9,68.0,33.1,2,General Knowledge
+961,Aspirant 961,SSC CGL,72.6,77.0,8.7,5,51.3,80.0,89.2,78.8,61.6,6,General Knowledge
+962,Aspirant 962,SSC CGL,78.5,67.3,5.8,2,67.0,71.5,75.7,66.5,71.0,2,English
+963,Aspirant 963,UPSC,59.9,71.7,3.5,4,55.6,56.4,48.0,67.5,47.3,7,General Knowledge
+964,Aspirant 964,SSC CHSL,62.1,72.2,5.3,3,67.3,63.6,61.5,69.8,55.8,8,General Knowledge
+965,Aspirant 965,SSC CHSL,62.1,66.2,5.4,3,86.4,61.1,51.1,66.7,59.9,6,Reasoning
+966,Aspirant 966,Railway,51.6,80.8,2.8,2,70.7,47.1,69.1,67.3,36.4,3,General Knowledge
+967,Aspirant 967,Banking,66.9,77.9,5.0,4,81.0,66.0,72.2,54.4,57.0,7,English
+968,Aspirant 968,SSC CHSL,58.8,73.9,4.0,4,65.9,58.6,62.5,50.3,52.9,0,English
+969,Aspirant 969,SSC CHSL,70.9,69.8,7.3,1,76.9,83.0,71.2,69.8,75.8,6,English
+970,Aspirant 970,SSC CHSL,75.6,84.6,5.6,4,100.0,62.4,79.4,70.1,49.2,5,General Knowledge
+971,Aspirant 971,SSC CGL,69.7,72.2,4.9,1,71.1,60.3,71.1,68.7,50.5,1,General Knowledge
+972,Aspirant 972,SSC CGL,67.9,71.3,5.3,6,81.4,59.0,71.8,65.5,46.3,3,General Knowledge
+973,Aspirant 973,Banking,68.3,76.3,5.9,2,54.1,81.8,70.8,73.1,48.7,6,General Knowledge
+974,Aspirant 974,Railway,78.9,95.4,6.7,1,97.3,73.2,75.3,70.2,77.2,2,English
+975,Aspirant 975,SSC CHSL,57.9,58.9,3.5,2,69.3,59.1,58.0,55.3,45.8,3,General Knowledge
+976,Aspirant 976,SSC CHSL,62.0,84.2,3.4,2,90.7,70.8,67.6,55.8,49.7,3,General Knowledge
+977,Aspirant 977,Banking,64.1,52.3,7.7,4,74.3,67.9,63.5,67.2,48.9,4,General Knowledge
+978,Aspirant 978,SSC CGL,57.1,77.6,4.7,0,84.6,54.9,61.5,53.1,50.4,4,General Knowledge
+979,Aspirant 979,SSC CHSL,65.7,93.9,2.7,1,85.4,52.8,71.1,69.6,52.2,5,General Knowledge
+980,Aspirant 980,SSC CGL,72.6,80.9,6.4,3,69.7,80.8,82.8,62.0,49.6,2,General Knowledge
+981,Aspirant 981,Banking,68.3,77.0,6.4,2,91.3,62.5,64.4,68.0,57.2,0,General Knowledge
+982,Aspirant 982,SSC CGL,50.7,68.3,2.4,3,65.4,56.6,50.5,62.3,43.0,5,General Knowledge
+983,Aspirant 983,SSC CHSL,72.6,75.4,6.0,2,86.9,71.3,70.1,70.6,51.1,5,General Knowledge
+984,Aspirant 984,Banking,70.7,72.0,7.0,3,70.5,76.2,73.3,58.9,60.5,4,English
+985,Aspirant 985,Railway,77.4,65.6,6.2,3,80.9,71.5,61.0,60.9,56.9,3,General Knowledge
+986,Aspirant 986,Railway,67.0,71.5,6.8,3,69.5,64.8,82.2,59.1,53.4,2,General Knowledge
+987,Aspirant 987,UPSC,60.0,77.4,2.7,5,76.7,50.1,59.8,48.7,49.1,4,English
+988,Aspirant 988,Banking,81.9,65.8,6.2,1,61.0,73.5,68.4,66.5,74.3,6,English
+989,Aspirant 989,SSC CHSL,70.8,65.3,4.9,3,79.5,57.4,72.3,65.8,70.5,5,Mathematics
+990,Aspirant 990,SSC CGL,52.1,58.7,4.5,3,76.6,36.5,52.9,61.2,38.5,0,Mathematics
+991,Aspirant 991,SSC CGL,70.5,79.7,7.2,3,68.4,81.9,72.9,78.3,54.3,3,General Knowledge
+992,Aspirant 992,SSC CGL,78.3,81.5,8.5,2,75.2,74.2,69.9,78.3,56.9,3,General Knowledge
+993,Aspirant 993,SSC CGL,79.1,77.8,9.1,5,77.9,87.4,78.2,76.7,76.0,5,General Knowledge
+994,Aspirant 994,SSC CHSL,77.0,86.6,8.1,1,67.4,93.9,68.8,71.8,63.7,6,General Knowledge
+995,Aspirant 995,Railway,65.6,76.1,5.3,1,74.2,68.0,70.7,64.2,58.6,3,General Knowledge
+996,Aspirant 996,Banking,75.0,79.7,6.2,4,61.9,80.7,72.9,62.0,78.0,7,English
+997,Aspirant 997,SSC CHSL,67.6,78.6,7.0,1,100.0,76.7,70.4,67.1,61.5,5,General Knowledge
+998,Aspirant 998,Banking,79.7,73.9,5.7,3,90.8,81.4,65.3,68.1,62.9,4,General Knowledge
+999,Aspirant 999,SSC CGL,65.5,68.6,5.8,2,79.8,58.7,69.7,64.9,59.6,4,Mathematics
+1000,Aspirant 1000,Banking,77.7,99.0,7.1,2,92.4,83.0,72.5,100.0,64.1,6,General Knowledge

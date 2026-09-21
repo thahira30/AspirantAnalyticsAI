@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Exam Strategy Lab | Aspirant Analytics AI</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+    <style>
+
+        body {
+            background: #f5f7ef;
+            font-family: Arial, sans-serif;
+        }
+
+        .main-container {
+            max-width: 950px;
+            margin: 45px auto;
+        }
+
+        .main-card {
+            background: white;
+            border-radius: 22px;
+            padding: 35px;
+            border: 1px solid #dfe6d5;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .title {
+            color: #30382a;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #70786a;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #30382a;
+        }
+
+        .form-control {
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        .btn-olive {
+            background: #66754a;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 12px 28px;
+        }
+
+        .btn-olive:hover {
+            background: #52613a;
+            color: white;
+        }
+
+        .result {
+            display: none;
+            margin-top: 30px;
+        }
+
+        .strategy-card {
+            background: #f5f7ef;
+            border-left: 6px solid #66754a;
+            border-radius: 15px;
+            padding: 25px;
+        }
+
+        .strategy-title {
+            color: #4f6038;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .recommendation {
+            background: white;
+            border: 1px solid #dfe6d5;
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 12px;
+        }
+
+        .score-box {
+            text-align: center;
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            border: 1px solid #dfe6d5;
+        }
+
+        .score-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #66754a;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            margin-top: 20px;
+            color: #66754a;
+            font-weight: bold;
+        }
+
+        .error-box {
+            display: none;
+            margin-top: 20px;
+        }
+
+        .weekly-day {
+            background: #f5f7ef;
+            border-left: 4px solid #66754a;
+            border-radius: 10px;
+            padding: 12px 15px;
+            margin-bottom: 10px;
+        }
+
+        .weekly-day strong {
+            color: #4f6038;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="main-container">
+
+
+    <!-- HEADER -->
+
+    <div class="text-center mb-5">
+
+        <h1 class="title">
+            🎯 Exam Strategy Lab
+        </h1>
+
+        <p class="subtitle">
+            Discover the preparation strategy that best matches your current performance.
+        </p>
+
+    </div>
+
+
+    <!-- INPUT CARD -->
+
+    <div class="main-card">
+
+
+        <form id="strategyForm">
+
+
+            <div class="row">
+
+
+                <!-- CURRENT SCORE -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        📊 Current Score
+                    </label>
+
+                    <input
+                        type="number"
+                        id="score"
+                        class="form-control"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        placeholder="Example: 66"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- ACCURACY -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        🎯 Accuracy (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="accuracy"
+                        class="form-control"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        placeholder="Example: 72"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- STUDY HOURS -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        📚 Study Hours Per Day
+                    </label>
+
+                    <input
+                        type="number"
+                        id="hours"
+                        class="form-control"
+                        min="0"
+                        max="24"
+                        step="0.5"
+                        placeholder="Example: 4"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- MOCK TESTS -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        📝 Mock Tests Per Week
+                    </label>
+
+                    <input
+                        type="number"
+                        id="mocks"
+                        class="form-control"
+                        min="0"
+                        max="50"
+                        placeholder="Example: 2"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CONSISTENCY -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        🔄 Consistency (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="consistency"
+                        class="form-control"
+                        min="0"
+                        max="100"
+                        step="0.1"
+                        placeholder="Example: 80"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- TIME MANAGEMENT -->
+
+                <div class="col-md-6 mb-4">
+
+                    <label class="form-label">
+                        ⏱️ Time Management Level
+                    </label>
+
+                    <select
+                        id="timeManagement"
+                        class="form-control"
+                        required
+                    >
+
+                        <option value="">
+                            Select your level
+                        </option>
+
+                        <option value="good">
+                            Good
+                        </option>
+
+                        <option value="average">
+                            Average
+                        </option>
+
+                        <option value="poor">
+                            Needs Improvement
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="text-center">
+
+                <button
+                    type="submit"
+                    class="btn btn-olive"
+                >
+                    🧪 Analyze My Strategy
+                </button>
+
+            </div>
+
+
+        </form>
+
+
+        <!-- LOADING -->
+
+        <div id="loading" class="loading">
+
+            ⏳ AI is analyzing your preparation...
+
+        </div>
+
+
+        <!-- ERROR -->
+
+        <div
+            id="errorBox"
+            class="alert alert-danger error-box">
+        </div>
+
+
+        <!-- RESULT -->
+
+        <div id="result" class="result">
+
+
+            <!-- STRATEGY -->
+
+            <div class="strategy-card">
+
+
+                <div class="text-center">
+
+                    <div
+                        class="strategy-title"
+                        id="strategyTitle">
+                    </div>
+
+                    <p id="strategyDescription"></p>
+
+                </div>
+
+
+                <hr>
+
+
+                <h5>📌 Recommended Actions</h5>
+
+
+                <div id="recommendations"></div>
+
+
+            </div>
+
+
+            <!-- ANALYSIS SCORES -->
+
+            <div class="row mt-4">
+
+
+                <div class="col-md-4">
+
+                    <div class="score-box">
+
+                        <div>
+                            Performance
+                        </div>
+
+                        <div
+                            class="score-number"
+                            id="performanceScore">
+                            0%
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="score-box">
+
+                        <div>
+                            Practice
+                        </div>
+
+                        <div
+                            class="score-number"
+                            id="practiceScore">
+                            0%
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="score-box">
+
+                        <div>
+                            Overall Strategy
+                        </div>
+
+                        <div
+                            class="score-number"
+                            id="overallScore">
+                            0%
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- PRIORITY -->
+
+            <div class="recommendation mt-4">
+
+                <h5>🔥 Main Priority</h5>
+
+                <p
+                    id="priority"
+                    class="mb-0">
+                    -
+                </p>
+
+            </div>
+
+
+            <!-- DAILY PLAN -->
+
+            <div class="recommendation">
+
+                <h5>📅 Daily Plan</h5>
+
+                <p
+                    id="dailyPlan"
+                    class="mb-0">
+                    -
+                </p>
+
+            </div>
+
+
+            <!-- WEEKLY PLAN -->
+
+            <div class="recommendation">
+
+                <h5>🗓️ Weekly Plan</h5>
+
+                <div id="weeklyPlan">
+
+                    <div class="weekly-day">
+                        Weekly plan will appear here.
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+<script>
+
+
+document.getElementById("strategyForm").addEventListener(
+    "submit",
+    async function(event) {
+
+
+        event.preventDefault();
+
+
+        // =====================================================
+        // GET USER INPUTS
+        // =====================================================
+
+        const score =
+            parseFloat(
+                document.getElementById("score").value
+            );
+
+
+        const accuracy =
+            parseFloat(
+                document.getElementById("accuracy").value
+            );
+
+
+        const hours =
+            parseFloat(
+                document.getElementById("hours").value
+            );
+
+
+        const mocks =
+            parseFloat(
+                document.getElementById("mocks").value
+            );
+
+
+        const consistency =
+            parseFloat(
+                document.getElementById("consistency").value
+            );
+
+
+        const timeManagement =
+            document.getElementById("timeManagement").value;
+
+
+        const loading =
+            document.getElementById("loading");
+
+
+        const resultBox =
+            document.getElementById("result");
+
+
+        const errorBox =
+            document.getElementById("errorBox");
+
+
+        // =====================================================
+        // RESET
+        // =====================================================
+
+        loading.style.display = "block";
+
+        resultBox.style.display = "none";
+
+        errorBox.style.display = "none";
+
+
+        // =====================================================
+        // SEND DATA TO FLASK
+        // =====================================================
+
+        try {
+
+
+            const response = await fetch(
+                "/api/strategy-lab",
+                {
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+
+                    body: JSON.stringify({
+
+                        current_score: score,
+
+                        study_hours: hours,
+
+                        accuracy: accuracy,
+
+                        mock_tests: mocks,
+
+                        consistency: consistency,
+
+                        time_management: timeManagement
+
+                    })
+                }
+            );
+
+
+            const data =
+                await response.json();
+
+
+            loading.style.display = "none";
+
+
+            // =====================================================
+            // ERROR
+            // =====================================================
+
+            if (!response.ok || data.error) {
+
+                errorBox.textContent =
+                    data.error ||
+                    "Unable to analyze your strategy.";
+
+                errorBox.style.display =
+                    "block";
+
+                return;
+            }
+
+
+            // =====================================================
+            // GET BACKEND RESULT
+            // =====================================================
+
+            const result =
+                data.result;
+
+
+            // =====================================================
+            // SHOW RESULT
+            // =====================================================
+
+            resultBox.style.display =
+                "block";
+
+
+            // =====================================================
+            // STRATEGY
+            // =====================================================
+
+            document.getElementById(
+                "strategyTitle"
+            ).textContent =
+                result.strategy ||
+                result.strategy_name ||
+                "Personalized Strategy";
+
+
+            document.getElementById(
+                "strategyDescription"
+            ).textContent =
+                result.description ||
+                result.strategy_description ||
+                "Your personalized preparation strategy is ready.";
+
+
+            // =====================================================
+            // RECOMMENDATIONS
+            // =====================================================
+
+            const recommendationBox =
+                document.getElementById(
+                    "recommendations"
+                );
+
+
+            recommendationBox.innerHTML = "";
+
+
+            let recommendations =
+                result.recommendations ||
+                result.strategies ||
+                [];
+
+
+            if (!Array.isArray(recommendations)) {
+
+                recommendations =
+                    [recommendations];
+
+            }
+
+
+            recommendations.forEach(function(item) {
+
+
+                const div =
+                    document.createElement("div");
+
+
+                div.className =
+                    "recommendation";
+
+
+                div.textContent =
+                    "✅ " + item;
+
+
+                recommendationBox.appendChild(
+                    div
+                );
+
+            });
+
+
+            // =====================================================
+            // SCORES
+            // =====================================================
+
+            document.getElementById(
+                "performanceScore"
+            ).textContent =
+                (result.performance_score ??
+                 result.performance ??
+                 score) + "%";
+
+
+            document.getElementById(
+                "practiceScore"
+            ).textContent =
+                (result.practice_score ??
+                 result.practice ??
+                 0) + "%";
+
+
+            document.getElementById(
+                "overallScore"
+            ).textContent =
+                (result.overall_score ??
+                 result.overall ??
+                 0) + "%";
+
+
+            // =====================================================
+            // PRIORITY
+            // =====================================================
+
+            document.getElementById(
+                "priority"
+            ).textContent =
+                result.priority ||
+                result.main_priority ||
+                result.weakest_factor ||
+                "Focus on your weakest preparation area.";
+
+
+            // =====================================================
+            // DAILY PLAN
+            // =====================================================
+
+            const dailyPlan =
+                result.daily_plan;
+
+
+            if (Array.isArray(dailyPlan)) {
+
+                document.getElementById(
+                    "dailyPlan"
+                ).textContent =
+                    dailyPlan.join(" • ");
+
+            }
+
+            else if (typeof dailyPlan === "object" && dailyPlan !== null) {
+
+                document.getElementById(
+                    "dailyPlan"
+                ).textContent =
+                    Object.entries(dailyPlan)
+                    .map(
+                        ([key, value]) =>
+                            `${key}: ${value}`
+                    )
+                    .join(" • ");
+
+            }
+
+            else {
+
+                document.getElementById(
+                    "dailyPlan"
+                ).textContent =
+                    dailyPlan ||
+                    "Follow a consistent daily study routine.";
+
+            }
+
+
+            // =====================================================
+            // WEEKLY PLAN
+            // =====================================================
+
+            const weeklyPlan =
+                result.weekly_plan;
+
+
+            const weeklyPlanBox =
+                document.getElementById(
+                    "weeklyPlan"
+                );
+
+
+            weeklyPlanBox.innerHTML = "";
+
+
+            // -----------------------------------------------------
+            // IF WEEKLY PLAN IS AN OBJECT / DICTIONARY
+            // -----------------------------------------------------
+
+            if (
+                weeklyPlan &&
+                typeof weeklyPlan === "object" &&
+                !Array.isArray(weeklyPlan)
+            ) {
+
+
+                Object.entries(weeklyPlan).forEach(
+                    function([day, plan]) {
+
+
+                        const dayBox =
+                            document.createElement("div");
+
+
+                        dayBox.className =
+                            "weekly-day";
+
+
+                        dayBox.innerHTML =
+                            `<strong>📌 ${day}</strong><br>${plan}`;
+
+
+                        weeklyPlanBox.appendChild(
+                            dayBox
+                        );
+
+
+                    }
+                );
+
+            }
+
+
+            // -----------------------------------------------------
+            // IF WEEKLY PLAN IS AN ARRAY
+            // -----------------------------------------------------
+
+            else if (Array.isArray(weeklyPlan)) {
+
+
+                weeklyPlan.forEach(
+                    function(plan, index) {
+
+
+                        const dayBox =
+                            document.createElement("div");
+
+
+                        dayBox.className =
+                            "weekly-day";
+
+
+                        dayBox.textContent =
+                            "📌 " + plan;
+
+
+                        weeklyPlanBox.appendChild(
+                            dayBox
+                        );
+
+
+                    }
+                );
+
+            }
+
+
+            // -----------------------------------------------------
+            // IF WEEKLY PLAN IS TEXT
+            // -----------------------------------------------------
+
+            else {
+
+
+                const dayBox =
+                    document.createElement("div");
+
+
+                dayBox.className =
+                    "weekly-day";
+
+
+                dayBox.textContent =
+                    weeklyPlan ||
+                    "Complete regular mock tests and analyze mistakes.";
+
+
+                weeklyPlanBox.appendChild(
+                    dayBox
+                );
+
+            }
+
+
+            // =====================================================
+            // SCROLL TO RESULT
+            // =====================================================
+
+            resultBox.scrollIntoView({
+                behavior: "smooth"
+            });
+
+
+        }
+
+
+        catch (error) {
+
+
+            console.error(error);
+
+
+            loading.style.display =
+                "none";
+
+
+            errorBox.textContent =
+                "Unable to connect to Flask. Make sure python app.py is running.";
+
+
+            errorBox.style.display =
+                "block";
+
+
+        }
+
+
+    }
+
+);
+
+</script>
+
+
+</body>
+
+</html>

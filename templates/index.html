@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspirant Analytics AI | Intelligent Exam Preparation Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand" href="/">
+            <span class="logo-badge">🎓</span>
+            Aspirant Analytics AI
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#landingNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="landingNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="#features">AI Engines</a></li>
+                <li class="nav-item"><a class="nav-link" href="#methodology">Model & Science</a></li>
+                {% if session.get('logged_in') %}
+                <li class="nav-item"><a class="nav-link" href="/dashboard">Dashboard</a></li>
+                <li class="nav-item ms-lg-2"><a class="btn btn-nav-action" href="/control-room">🕹️ Control Room</a></li>
+                {% else %}
+                <li class="nav-item"><a class="nav-link" href="/login">Sign In</a></li>
+                <li class="nav-item ms-lg-2"><a class="btn btn-nav-action" href="/signup">Get Started Free →</a></li>
+                {% endif %}
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <div class="badge-olive mb-3">
+                    <span>✨</span> Machine Learning • Spaced Repetition • Exam Strategy
+                </div>
+                <h1>Prepare Smarter. Predict Performance. <span>Ace Your Exam.</span></h1>
+                <p class="hero-text">
+                    A data-driven preparation command center built with Scikit-learn and real aspirant performance data. Calibrate your <strong>Digital Twin</strong>, run <strong>What-If simulations</strong>, and generate a clinically personalized <strong>Study Prescription</strong>.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    {% if session.get('logged_in') %}
+                    <a href="/control-room" class="btn btn-primary py-3 px-4">🕹️ Open Control Room</a>
+                    <a href="/dashboard" class="btn btn-outline-olive py-3 px-4">📊 View Dashboard</a>
+                    {% else %}
+                    <a href="/signup" class="btn btn-primary py-3 px-4">🚀 Start Preparation Free</a>
+                    <a href="/login" class="btn btn-outline-olive py-3 px-4">🔐 Sign In</a>
+                    {% endif %}
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="ai-card">
+                    <div class="ai-icon">🧠</div>
+                    <h3 class="fw-bold mb-2">Aspirant Digital Twin</h3>
+                    <p class="text-muted mb-4">
+                        A dynamic virtual model that analyzes your study hours, consistency, accuracy, and mock frequency to calculate exam readiness.
+                    </p>
+                    <div class="row g-2 text-center pt-3 border-top">
+                        <div class="col-4">
+                            <strong class="d-block" style="color: var(--primary-olive); font-size: 1.5rem;">0.715</strong>
+                            <small class="text-muted">ML R² Score</small>
+                        </div>
+                        <div class="col-4">
+                            <strong class="d-block" style="color: var(--primary-olive); font-size: 1.5rem;">1,000</strong>
+                            <small class="text-muted">Aspirants Data</small>
+                        </div>
+                        <div class="col-4">
+                            <strong class="d-block" style="color: var(--primary-olive); font-size: 1.5rem;">6</strong>
+                            <small class="text-muted">AI Engines</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LIVE STATS BANNER -->
+<section class="py-4 bg-white border-top border-bottom">
+    <div class="container">
+        <div class="row text-center g-4">
+            <div class="col-6 col-md-3">
+                <h4 class="fw-bold mb-0" style="color: var(--primary-olive);">±4.11 MAE</h4>
+                <small class="text-muted">High-precision score estimation</small>
+            </div>
+            <div class="col-6 col-md-3">
+                <h4 class="fw-bold mb-0" style="color: var(--primary-olive);">Ebbinghaus Model</h4>
+                <small class="text-muted">Spaced retention decay tracker</small>
+            </div>
+            <div class="col-6 col-md-3">
+                <h4 class="fw-bold mb-0" style="color: var(--primary-olive);">Zero Cost</h4>
+                <small class="text-muted">100% Free & Open-source Stack</small>
+            </div>
+            <div class="col-6 col-md-3">
+                <h4 class="fw-bold mb-0" style="color: var(--primary-olive);">Target Milestones</h4>
+                <small class="text-muted">Data-backed backtrack roadmaps</small>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CORE ENGINES / FEATURES -->
+<section id="features" class="py-5">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <span class="badge-olive mb-2">Integrated Platform</span>
+            <h2 class="fw-bold">Everything an Aspirant Needs to Succeed</h2>
+            <p class="text-muted mx-auto" style="max-width: 650px;">
+                Combining regression modeling, behavioral analytics, and cognitive science into an actionable student cockpit.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Feature 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">🕹️</div>
+                    <h5>Aspirant Control Room</h5>
+                    <p>
+                        Your central command cockpit. Computes an overall <strong>Readiness Score (0-100%)</strong>, monitors score gaps, and highlights your highest-priority focus area.
+                    </p>
+                    <a href="/control-room" class="feature-btn">Launch Cockpit →</a>
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">🔮</div>
+                    <h5>Aspirant Digital Twin</h5>
+                    <p>
+                        Calibrate your personalized virtual twin. Computes archetype profiles, radar breakdowns across 5 preparation pillars, and compares against 1,000 peers.
+                    </p>
+                    <a href="/digital-twin" class="feature-btn">Calibrate Twin →</a>
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">🧪</div>
+                    <h5>What-If Simulator</h5>
+                    <p>
+                        Interactive scenario planning. Adjust study hours, accuracy, mock frequency, and consistency to calculate exactly how much your score will improve.
+                    </p>
+                    <a href="/what-if" class="feature-btn">Simulate Scenarios →</a>
+                </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h5>Target Score Backtracker</h5>
+                    <p>
+                        Tell the system your dream exam score and exam deadline. The algorithm reverse-engineers a realistic milestone plan with feasibility warnings.
+                    </p>
+                    <a href="/target-score" class="feature-btn">Backtrack Target →</a>
+                </div>
+            </div>
+
+            <!-- Feature 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">♟️</div>
+                    <h5>Exam Strategy Lab</h5>
+                    <p>
+                        Tactical exam execution advice. Generates 3-pass attempt tactics (Easy $\rightarrow$ Moderate $\rightarrow$ Hard), time-allocation budgeting, and mistake review protocols.
+                    </p>
+                    <a href="/strategy-lab" class="feature-btn">Design Strategy →</a>
+                </div>
+            </div>
+
+            <!-- Feature 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h5>Forgetting-Risk Predictor</h5>
+                    <p>
+                        Cognitive decay alerts based on Ebbinghaus memory science. Generates specific spaced-repetition dates (Day 1, 3, 7, 14) to maintain long-term retention.
+                    </p>
+                    <a href="/forgetting-risk" class="feature-btn">Check Retention →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- METHODOLOGY SECTION -->
+<section id="methodology" class="py-5 bg-white border-top border-bottom">
+    <div class="container py-4">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="badge-olive mb-2">Transparent Methodology</span>
+                <h2 class="fw-bold mb-3">Honest, Academic-Grade Data Science</h2>
+                <p class="text-muted mb-4" style="line-height: 1.7;">
+                    Unlike generic apps that promise magical AI predictions, Aspirant Analytics AI is fully transparent. Our machine learning model is trained on verified quantitative features from 1,000 aspirant profiles:
+                </p>
+                <ul class="list-unstyled">
+                    <li class="mb-3 d-flex align-items-start gap-2">
+                        <span class="text-success fw-bold">✓</span>
+                        <div><strong>Daily Study Hours:</strong> High impact coefficient (+2.94 pts per hr)</div>
+                    </li>
+                    <li class="mb-3 d-flex align-items-start gap-2">
+                        <span class="text-success fw-bold">✓</span>
+                        <div><strong>Weekly Mock Tests:</strong> Crucial for exam speed & endurance (+0.79 pts per test)</div>
+                    </li>
+                    <li class="mb-3 d-flex align-items-start gap-2">
+                        <span class="text-success fw-bold">✓</span>
+                        <div><strong>Topic Accuracy:</strong> Precision multiplier (+0.33 pts per % accuracy)</div>
+                    </li>
+                    <li class="mb-3 d-flex align-items-start gap-2">
+                        <span class="text-success fw-bold">✓</span>
+                        <div><strong>Preparation Consistency:</strong> Foundational habits (+0.10 pts per % consistency)</div>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <div class="app-card p-4">
+                    <h5 class="fw-bold mb-3">Sample Aspirant Assessment</h5>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="small fw-bold">Study Volume (6.5 hrs/day)</span>
+                            <span class="small text-muted">Good</span>
+                        </div>
+                        <div class="progress"><div class="progress-bar" style="width: 75%;"></div></div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="small fw-bold">Question Accuracy (78%)</span>
+                            <span class="small text-muted">Above Average</span>
+                        </div>
+                        <div class="progress"><div class="progress-bar" style="width: 78%;"></div></div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span class="small fw-bold">Mock Frequency (4 tests/wk)</span>
+                            <span class="small text-muted">Optimal</span>
+                        </div>
+                        <div class="progress"><div class="progress-bar" style="width: 80%;"></div></div>
+                    </div>
+                    <div class="p-3 bg-light rounded mt-4 border">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <small class="text-muted d-block">Estimated Score</small>
+                                <strong class="fs-4" style="color: var(--primary-olive);">74.2 / 100</strong>
+                            </div>
+                            <span class="badge-risk-low">High Readiness</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container text-center">
+        <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+            <span class="fs-4">🎓</span>
+            <h4 class="mb-0">Aspirant Analytics AI</h4>
+        </div>
+        <p class="mb-2">Empowering exam aspirants with machine learning, behavioral analytics & structured preparation schedules.</p>
+        <small>© 2026 Aspirant Analytics AI • Academic Capstone Project • Python, Flask, Scikit-learn, SQLite & Plotly</small>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
